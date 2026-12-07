@@ -22,7 +22,7 @@
 
 backend:
   name: github
-  repo: kevinks92/kevinkohl-site     # <-- must match the GitHub repo name
+  repo: kevinks92/kevinkohlphotography  # <-- must match the GitHub repo name
   branch: main
   auth_methods: [token]               # PAT sign-in; no Cloudflare Worker
   commit_messages:
