@@ -1,0 +1,19 @@
+label: Contact
+heading: Books are open.
+intro: Tell me the date, the place and what the pictures are for. You will have a price inside one business day, usually the same afternoon.
+availability: '[I take about [N] sessions a month alongside listing work. [N] dates left in [MONTH].]'
+promise: A price inside one business day.
+subjects:
+- Portrait
+- Couple, maternity or family
+- Event
+- Prints
+- Something else
+next_steps:
+- A reply with a flat price and the dates I have.
+- A short call or email thread if anything needs settling.
+- A retainer holds the date. Everything after that is email.
+include: Number of people for a session. Where the pictures will run, if it is a business — that is what the licence is priced on.
+success: Thank you — that's arrived. You'll have a price inside one business day.
+helper_heading: Not sure which booking you need?
+helper_body: Describe the job in a sentence and I will tell you what it should cost, even if the answer is that someone else is a better fit.

@@ -1,0 +1,66 @@
+---
+layout: base.njk
+section: home
+---
+{%- set h = cms.home -%}
+<section class="wrap" style="padding-top:18px;padding-bottom:34px">
+{#- The board has no h1; the eyebrow line becomes it (one h1 per page). -#}
+<h1 class="label" style="color:var(--ink2)">{{ cms.settings.eyebrow }}</h1>
+</section>
+
+<section class="wrap" style="padding-bottom:96px">
+{%- set images = h.gallery %}{% set eagerCount = 2 %}
+{% include "partials/gallery.njk" %}
+<div style="display:flex;justify-content:center;margin-top:48px">
+<a class="btn b-ghost" href="/portfolio/">See the full portfolio</a>
+</div>
+</section>
+
+<section class="on-dark" style="background:var(--moss);color:var(--paper)">
+<div class="wrap" style="padding-top:92px;padding-bottom:96px">
+<div style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;margin-bottom:56px">
+<p class="label" style="color:var(--ochre-light)">{{ h.quotes_label }}</p>
+<h2 class="d2" style="color:var(--paper);max-width:22ch">{{ h.quotes_heading }}</h2>
+</div>
+<div class="g24 thirds" style="gap:44px 24px">
+{%- for q in h.quotes %}
+<blockquote style="grid-column:{{ [1, 9, 17][loop.index0] }} / span 7;margin:0;display:flex;flex-direction:column;gap:18px">
+<span aria-hidden="true" style="display:block;width:38px;height:1.5px;background:var(--ochre-light)"></span>
+<p class="disp" style="font-size:21px;line-height:1.5;font-weight:400;color:var(--paper)">{{ q.quote }}</p>
+<p class="micro" style="color:rgba(255,255,255,.72)">{{ q.name }}{% if q.role %} · {{ q.role }}{% endif %}</p>
+</blockquote>
+{%- endfor %}
+</div>
+<div class="g24 thirds" style="gap:30px 24px;margin-top:72px;border-top:1px solid rgba(255,255,255,.22);padding-top:44px">
+{%- set lists = [["Selected clients", h.clients], ["Published in", h.publications], ["Credentials", h.credentials]] %}
+{%- for l in lists %}{% if l[1] and l[1].length %}
+<div style="grid-column:{{ [1, 9, 17][loop.index0] }} / span 7;display:flex;flex-direction:column;gap:12px">
+<p class="label" style="color:var(--ochre-light)">{{ l[0] }}</p>
+<p style="color:rgba(255,255,255,.92);line-height:2">{% for x in l[1] %}{{ x }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+</div>
+{%- endif %}{% endfor %}
+</div>
+</div>
+</section>
+
+<section style="background:var(--sand)">
+<div class="wrap" style="padding-top:80px;padding-bottom:88px">
+<div class="g24" style="gap:40px 24px">
+{%- for r in h.routes %}
+<div style="grid-column:{{ [1, 14][loop.index0] }} / span 11;display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--rule);padding-top:26px">
+<p class="label" style="color:var(--{{ 'persimmon' if loop.first else 'clay' }})">{{ r.label }}</p>
+<h3 class="d3">{{ r.heading }}</h3>
+<p class="small" style="color:var(--ink2)">{{ r.blurb }}</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
+{%- for b in r.buttons %}
+<a class="btn b-{{ b.style or 'ghost' }}" href="{{ b.href }}">{{ b.text }}</a>
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+
+{%- set cta = h.cta %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = true %}{% set maxch = 17 %}{% set showContact = true %}
+{% include "partials/cta.njk" %}

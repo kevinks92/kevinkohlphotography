@@ -1,0 +1,64 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; a newer push (e.g. a burst of CMS saves) replaces a
+# queued one rather than racing it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # Image derivatives are expensive. Restore last run's _site/img so only
+      # new or changed photographs are processed (eleventy-img skips files
+      # that already exist). Keyed on the uploads folder so a new upload
+      # saves a fresh cache, falling back to the most recent one.
+      - uses: actions/cache@v4
+        with:
+          path: _site/img
+          key: img-${{ hashFiles('src/images/uploads/**') }}
+          restore-keys: img-
+
+      - run: npm ci
+
+      # base_path is "" on a custom domain and "/<repo>" on
+      # kevinks92.github.io/<repo>, so the same build works for both.
+      - run: npx @11ty/eleventy
+        env:
+          ELEVENTY_PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

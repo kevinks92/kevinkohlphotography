@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contact</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Karla:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#FFFFFF;color:#1A1A17;font-family:Karla,system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:Jost,system-ui,sans-serif;font-weight:200;text-wrap:balance;margin:0;letter-spacing:-0.02em}
+p{margin:0}
+a{color:#4E6154;text-decoration:none}a:hover{color:#1A1A17}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4E6154;outline-offset:3px;box-shadow:0 0 0 6px #FFFFFF}
+.slot{background:linear-gradient(158deg,#EFEDE7 0%,#DAD6CA 52%,#C3BFB2 100%);position:relative;overflow:hidden}
+.slot::after{content:attr(data-label);position:absolute;left:16px;bottom:14px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#3F4C42;font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6B6B63;font-weight:600}
+.btn{display:inline-block;padding:16px 30px;border-radius:2px;font-size:14px;letter-spacing:.06em;font-weight:600}
+.wrap{max-width:1240px;margin:0 auto;padding:0 44px;box-sizing:border-box}
+input,select,textarea{font-family:Karla,sans-serif;font-size:17px;padding:14px 15px;border:1px solid #8A8070;background:#FFFFFF;color:#1A1A17;border-radius:2px;width:100%;box-sizing:border-box;min-height:50px}
+label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#4A4A45;font-weight:600;display:block;margin-bottom:8px}
+</style>
+</helmet>
+
+<div style="width:100%;overflow-x:hidden">
+
+<header style="position:relative;z-index:6;background:#2C382F">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px">
+<a href="Main.dc.html" class="disp" style="font-size:42px;font-weight:300;letter-spacing:.17em;line-height:1;color:#FFFFFF">KEVIN KOHL</a>
+<nav aria-label="Primary" style="display:flex;align-items:center;gap:2px;flex-wrap:wrap">
+<a href="Main.dc.html" style="font-family:Karla,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:#FFFFFF;display:flex;align-items:center;min-height:48px;padding:0 15px">Home</a>
+<a href="Services.dc.html" style="font-family:Karla,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:#FFFFFF;display:flex;align-items:center;min-height:48px;padding:0 15px">Services</a>
+<a href="Portfolio.dc.html" style="font-family:Karla,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:#FFFFFF;display:flex;align-items:center;min-height:48px;padding:0 15px">Portfolio</a>
+<a href="About.dc.html" style="font-family:Karla,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:#FFFFFF;display:flex;align-items:center;min-height:48px;padding:0 15px">About</a>
+<a href="Contact.dc.html" aria-current="page" style="font-family:Karla,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:#E0D8BE;font-weight:700;display:flex;align-items:center;min-height:48px;padding:0 15px">Contact</a>
+<a href="Contact.dc.html" style="margin-left:14px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 26px;border-radius:999px;background:#FFFFFF;color:#1A1A17;font-family:Karla,sans-serif;font-size:14px;font-weight:700;letter-spacing:.05em">Inquire</a>
+</nav>
+</div>
+</header>
+
+<section class="wrap" style="padding-top:60px;padding-bottom:50px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<p class="eyebrow">Contact</p>
+<h1 style="font-size:76px;line-height:1">Books are open.</h1>
+<p style="font-size:21px;color:#4A4A45;max-width:38ch">Tell me the date, the place and what the pictures are for. You will have a price inside one business day, usually the same afternoon.</p>
+</div>
+<p style="flex:0 1 280px;font-size:16px;color:#6B6B63">[I take about [N] sessions a month alongside listing work. [N] dates left in [MONTH].] — keep this line only while it is true.</p>
+</section>
+
+<section id="form" class="wrap" style="padding-bottom:90px;display:flex;flex-wrap:wrap;gap:60px">
+
+<form style="flex:999 1 460px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px">
+<div><label for="f-name">Name</label><input id="f-name" name="name" type="text"></div>
+<div><label for="f-email">Email</label><input id="f-email" name="email" type="email"></div>
+<div><label for="f-type">What are we shooting</label>
+<select id="f-type" name="type"><option>Property or interiors</option><option>Interiors for a design firm</option><option>Portrait</option><option>Couple, maternity or family</option><option>Event</option><option>Something else</option></select></div>
+<div><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
+<div style="grid-column:1 / -1"><label for="f-place">Where</label><input id="f-place" name="place" type="text" placeholder="City, address, or not settled yet"></div>
+<div style="grid-column:1 / -1"><label for="f-note">Anything else</label><textarea id="f-note" name="note" rows="5" placeholder="Square footage, how many people, where the pictures will be used."></textarea></div>
+<div style="grid-column:1 / -1"><button type="submit" class="btn" style="background:#3F4C42;color:#FFFFFF;border:0;cursor:pointer;font-family:Karla,sans-serif;font-size:15px;padding:18px 36px">Send inquiry</button></div>
+</form>
+
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:34px">
+<div>
+<p class="eyebrow">Or just write to me</p>
+<p style="font-size:18px;color:#1A1A17;margin-top:14px;line-height:1.9"><a href="Contact.dc.html">[booking@yourdomain.com]</a><br>[your business line]<br><span style="color:#4A4A45">[street address]<br>Culver City, CA [zip]</span></p>
+</div>
+<div>
+<p class="eyebrow">What happens next</p>
+<ol style="margin:14px 0 0;padding-left:20px;font-size:17px;color:#4A4A45;display:flex;flex-direction:column;gap:10px">
+<li>A reply with a flat price and the dates I have.</li>
+<li>A short call or email thread if anything needs settling.</li>
+<li>A retainer holds the date. Everything after that is email.</li>
+</ol>
+</div>
+<div>
+<p class="eyebrow">Useful to include</p>
+<p style="font-size:17px;color:#4A4A45;margin-top:14px">Square footage for property. Number of people for a session. Where the pictures will run, if it is a business — that is what the licence is priced on.</p>
+</div>
+</div>
+
+</section>
+
+<section style="background:#F2F2EE;border-top:1px solid #E7E7E1">
+<div class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<h2 style="font-size:40px;line-height:1.05">Not sure which booking you need?</h2>
+<p style="color:#4A4A45;max-width:34ch">Describe the job in a sentence and I will tell you what it should cost, even if the answer is that someone else is a better fit.</p>
+</div>
+<a href="Services.dc.html" class="btn" style="border:1px solid #1A1A17;color:#1A1A17">See the rate card</a>
+</div>
+</section>
+
+<footer style="background:#121210;color:#8E8B81">
+<div class="wrap" style="padding-top:34px;padding-bottom:34px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px">
+<p>© 2026 Kevin Kohl · [street address], Culver City, CA [zip]</p>
+<p>[your business line] · [booking@yourdomain.com]</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":2300}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

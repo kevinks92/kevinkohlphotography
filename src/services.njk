@@ -1,0 +1,80 @@
+---
+layout: base.njk
+section: services
+title: Services
+permalink: /services/
+---
+{%- set sv = cms.services -%}
+<section class="wrap" style="padding-top:56px;padding-bottom:64px">
+<div class="g24" style="align-items:end;row-gap:30px">
+<div style="grid-column:1 / span 13;display:flex;flex-direction:column;gap:22px">
+<p class="label" style="color:var(--ink2)">{{ sv.label }}</p>
+<h1 class="d0">{{ sv.heading }}</h1>
+</div>
+<p class="lead" style="grid-column:15 / span 10;color:var(--ink2)">{{ sv.intro }}</p>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom:40px">
+{%- asyncEach c in sv.categories %}
+<article class="cat" id="{{ c.id }}"{% if loop.first %} style="border-top:1.5px solid var(--ink)"{% endif %}>
+<div class="g24 cat-grid" style="align-items:center;gap:40px 24px">
+<div class="cat-img" style="grid-column:1 / span 10">{% plate c.image, { cls: "pr", span: 10, eager: loop.first } %}</div>
+<div style="grid-column:12 / span {{ 12 if c.represented else 9 }};display:flex;flex-direction:column;gap:14px">
+<p class="label" style="color:var(--{{ 'clay' if c.represented else 'persimmon' }})">{{ c.label }}</p>
+<h2 class="d2">{{ c.title }}</h2>
+<div class="prose" style="color:var(--ink2)">{{ c.blurb | md | safe }}</div>
+{%- if c.note %}<p class="small" style="color:var(--ink2)">{{ c.note }}</p>{% endif %}
+{%- if c.represented %}
+<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
+{%- for b in c.buttons %}
+<a class="btn b-{{ b.style or 'ghost' }}" href="{{ b.href or cms.settings.agency_url or '/contact/' }}"{% if (b.href or cms.settings.agency_url) | isExternal %} rel="noopener"{% endif %}>{{ b.text }}</a>
+{%- endfor %}
+</div>
+{%- endif %}
+</div>
+{%- if not c.represented and c.from_price %}
+<div class="cat-price" style="grid-column:22 / span 3;display:flex;flex-direction:column;gap:8px;align-items:flex-end;text-align:right">
+<p class="micro" style="color:var(--ink2)">{{ c.from_label or "Sessions from" }}</p>
+<p class="disp d1">{{ c.from_price }}</p>
+<a class="ui" href="/contact/?type={{ c.title | urlencode }}">Inquire →</a>
+</div>
+{%- endif %}
+</div>
+</article>
+{%- endeach %}
+</section>
+
+<section class="on-dark" style="background:var(--moss);color:var(--paper)">
+<div class="wrap" style="padding-top:92px;padding-bottom:96px">
+<div style="display:flex;flex-direction:column;gap:16px;margin-bottom:52px;align-items:center;text-align:center">
+<p class="label" style="color:var(--ochre-light)">{{ sv.how_label }}</p>
+<h2 class="d2" style="color:var(--paper);max-width:22ch">{{ sv.how_heading }}</h2>
+</div>
+<div class="g24 thirds" style="gap:40px 24px">
+{%- for item in sv.how %}
+<div style="grid-column:{{ [1, 9, 17][loop.index0 % 3] }} / span 7;display:flex;flex-direction:column;gap:10px">
+<h3 class="d4" style="color:var(--paper)">{{ item.title }}</h3>
+<p class="small" style="color:rgba(255,255,255,.88)">{{ item.body }}</p>
+</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+
+{%- set pr = sv.prints %}
+<section class="wrap" style="padding-top:80px;padding-bottom:88px">
+<div class="g24" style="gap:40px 24px;align-items:center">
+<div style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:16px">
+<p class="label" style="color:var(--ink2)">{{ pr.label }}</p>
+<h2 class="d2">{{ pr.heading }}</h2>
+<p style="color:var(--ink2)">{{ pr.body }}</p>
+{%- if pr.note %}<p class="small" style="color:var(--ink2)">{{ pr.note }}</p>{% endif %}
+<div style="padding-top:6px"><a class="btn b-ghost" href="/contact/?type=Prints">{{ pr.button or "Ask about prints" }}</a></div>
+</div>
+<div style="grid-column:14 / span 11">{% plate pr.image, { cls: "pr", span: 11 } %}</div>
+</div>
+</section>
+
+{%- set cta = sv.cta %}{% set secondary = {text: "See the work", href: "/portfolio/"} %}{% set ruled = true %}{% set maxch = 20 %}
+{% include "partials/cta.njk" %}

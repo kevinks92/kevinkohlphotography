@@ -1,0 +1,272 @@
+# ==========================================================================
+# Kevin Kohl — proposed Sveltia CMS configuration / content model
+# --------------------------------------------------------------------------
+# Ships to the built site at /admin/config.yml.
+#
+# This is a STARTING POINT, not gospel — but the two fields that look
+# optional are not: every image carries `span` (how many of 24 columns it
+# occupies) and `ar` (its aspect ratio). The design's whole rhythm is
+# per-image layout. Drop those two fields and the galleries flatten into a
+# uniform grid, which is a different and much worse design.
+#
+# Auth: `auth_methods: [token]` lets Kevin sign in with a fine-grained
+# GitHub PAT with no OAuth server anywhere. See BRIEF.md § Authentication.
+# ==========================================================================
+
+backend:
+  name: github
+  repo: kevinks92/REPO_NAME_HERE      # <-- set this
+  branch: main
+  auth_methods: [token]               # PAT sign-in; no Cloudflare Worker
+  commit_messages:
+    create: 'content: add {{collection}} "{{slug}}"'
+    update: 'content: update {{collection}} "{{slug}}"'
+    delete: 'content: delete {{collection}} "{{slug}}"'
+    uploadMedia: 'media: upload {{path}}'
+    deleteMedia: 'media: delete {{path}}'
+
+# Kevin uploads here; the 11ty image shortcode reads from here and emits
+# responsive derivatives at build time. Content files store the public path.
+media_folder: "src/images/uploads"
+public_folder: "/images/uploads"
+
+# Lets him preview an edit before it goes live.
+publish_mode: simple
+
+collections:
+
+  # ---------------------------------------------------------------- settings
+  - name: settings
+    label: "Site settings"
+    files:
+      - name: site
+        label: "Site & contact"
+        file: "content/settings.yml"
+        fields:
+          - { label: "Name", name: name, widget: string, default: "Kevin Kohl" }
+          - { label: "Eyebrow line", name: eyebrow, widget: string,
+              hint: "Appears under the header on the home page." }
+          - { label: "Booking email", name: email, widget: string }
+          - { label: "Business line", name: phone, widget: string }
+          - { label: "Instagram URL", name: instagram, widget: string, required: false }
+          - { label: "City line", name: city, widget: string,
+              default: "Culver City, Los Angeles, and on location" }
+          - { label: "Street address", name: address, widget: string, required: false }
+          - label: "Inquiry form endpoint"
+            name: form_endpoint
+            widget: string
+            required: false
+            hint: "Formspree/Basin URL. Empty = the form falls back to a mailto link."
+          - label: "Agency credit line"
+            name: agency_line
+            widget: string
+            default: "Property & architecture through Lacey Wood Photography"
+          - { label: "Show the Projects section", name: show_projects, widget: boolean, default: true }
+          - label: "Publish the skin page"
+            name: publish_skin
+            widget: boolean
+            default: false
+            hint: "Read BRIEF.md § The skin problem before turning this on."
+
+  # -------------------------------------------------------------------- home
+  - name: home
+    label: "Home page"
+    files:
+      - name: home
+        label: "Home"
+        file: "content/home.yml"
+        fields:
+          - label: "Gallery"
+            name: gallery
+            widget: list
+            summary: "{{fields.alt}}  ·  span {{fields.span}}  ·  {{fields.ar}}"
+            fields: &image_fields
+              - { label: "Photograph", name: src, widget: image }
+              - label: "Alt text"
+                name: alt
+                widget: string
+                hint: "What the picture shows. Used by screen readers and image search."
+              - { label: "Caption", name: caption, widget: string, required: false }
+              - label: "Width"
+                name: span
+                widget: number
+                value_type: int
+                min: 4
+                max: 24
+                default: 12
+                hint: "Out of 24 columns. 24 = full width, 12 = half, 8 = a third."
+              - label: "Shape"
+                name: ar
+                widget: select
+                default: "3/2"
+                options: ["3/2", "2/3", "4/5", "3/4", "5/4", "1", "16/10", "21/9"]
+              - label: "Crop from"
+                name: pos
+                widget: string
+                required: false
+                default: "50% 50%"
+                hint: "Moves the crop. '50% 30%' favours the top of the frame."
+
+          - label: "Testimonials"
+            name: quotes
+            widget: list
+            max: 3
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Quote", name: quote, widget: text }
+              - { label: "Name", name: name, widget: string }
+              - { label: "Role or city", name: role, widget: string, required: false }
+
+          - { label: "Selected clients", name: clients, widget: list, field: { label: Client, name: name, widget: string } }
+          - { label: "Published in", name: publications, widget: list, field: { label: Publication, name: name, widget: string } }
+          - { label: "Credentials", name: credentials, widget: list, field: { label: Credential, name: name, widget: string } }
+
+          - label: "Booking routes"
+            name: routes
+            widget: list
+            max: 2
+            summary: "{{fields.heading}}"
+            fields:
+              - { label: "Label", name: label, widget: string, hint: "e.g. Direct / Represented" }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Blurb", name: blurb, widget: text }
+              - label: "Buttons"
+                name: buttons
+                widget: list
+                fields:
+                  - { label: "Text", name: text, widget: string }
+                  - { label: "Link", name: href, widget: string }
+                  - { label: "Style", name: style, widget: select, options: [ink, ghost], default: ghost }
+
+          - label: "Closing call to action"
+            name: cta
+            widget: object
+            fields:
+              - { label: "Heading", name: heading, widget: string, default: "Books are open." }
+              - { label: "Body", name: body, widget: text }
+
+  # ---------------------------------------------------------------- services
+  - name: services
+    label: "Services & pricing"
+    files:
+      - name: services
+        label: "Services"
+        file: "content/services.yml"
+        fields:
+          - { label: "Page heading", name: heading, widget: string }
+          - { label: "Intro", name: intro, widget: text, required: false }
+
+          - label: "Booking categories"
+            name: categories
+            widget: list
+            summary: "{{fields.title}} — {{fields.from_price}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Blurb", name: blurb, widget: text }
+              - label: "Starting price"
+                name: from_price
+                widget: string
+                required: false
+                hint: "Shown as 'Sessions from —'. Leave empty for agency-routed work."
+              - { label: "What's included", name: includes, widget: list,
+                  field: { label: Item, name: item, widget: string } }
+              - { label: "Photograph", name: image, widget: object, fields: *image_fields }
+              - label: "Buttons"
+                name: buttons
+                widget: list
+                fields:
+                  - { label: "Text", name: text, widget: string }
+                  - { label: "Link", name: href, widget: string }
+                  - { label: "Style", name: style, widget: select, options: [ink, ghost], default: ink }
+
+          - label: "How booking works"
+            name: how
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Body", name: body, widget: text }
+
+          - label: "Prints section"
+            name: prints
+            widget: object
+            fields:
+              - { label: "Heading", name: heading, widget: string, default: "Pictures belong on a wall." }
+              - { label: "Body", name: body, widget: text }
+              - { label: "Photograph", name: image, widget: object, fields: *image_fields }
+
+  # --------------------------------------------------------------- galleries
+  # One file per portfolio section. Folder collection so Kevin can add a
+  # whole new section (say, Nature & Wildlife) without touching templates.
+  - name: galleries
+    label: "Portfolio sections"
+    label_singular: "Portfolio section"
+    folder: "content/galleries"
+    format: yml
+    create: true
+    slug: "{{slug}}"
+    summary: "{{order}} — {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Order", name: order, widget: number, value_type: int, default: 10,
+          hint: "Lower numbers come first on the Portfolio page." }
+      - { label: "Short note", name: note, widget: string, required: false,
+          hint: "Sits on the right of the section rule." }
+      - { label: "Photographs", name: images, widget: list,
+          summary: "{{fields.alt}}  ·  span {{fields.span}}  ·  {{fields.ar}}",
+          fields: *image_fields }
+
+  # ---------------------------------------------------------------- projects
+  - name: projects
+    label: "Projects"
+    label_singular: "Project"
+    folder: "content/projects"
+    format: yml
+    create: true
+    slug: "{{slug}}"
+    summary: "{{order}} — {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Order", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "Blurb", name: blurb, widget: text }
+      - { label: "Cover photograph", name: cover, widget: object, fields: *image_fields }
+      - { label: "Link", name: href, widget: string, required: false }
+      - { label: "Link text", name: link_text, widget: string, required: false, default: "View" }
+      - label: "Gated"
+        name: gated
+        widget: boolean
+        default: false
+        hint: "For skin. Read BRIEF.md § The skin problem — a client-side gate is not access control."
+
+  # ------------------------------------------------------------------- about
+  - name: about
+    label: "About page"
+    files:
+      - name: about
+        label: "About"
+        file: "content/about.yml"
+        fields:
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Bio", name: bio, widget: markdown,
+              hint: "Four short paragraphs reads better here than two long ones." }
+          - { label: "Portrait", name: portrait, widget: object, fields: *image_fields }
+
+  # ----------------------------------------------------------------- contact
+  - name: contact
+    label: "Contact page"
+    files:
+      - name: contact
+        label: "Contact"
+        file: "content/contact.yml"
+        fields:
+          - { label: "Heading", name: heading, widget: string, default: "Books are open." }
+          - { label: "Intro", name: intro, widget: text }
+          - { label: "Response promise", name: promise, widget: string,
+              default: "A price inside one business day." }
+          - label: "Enquiry subjects"
+            name: subjects
+            widget: list
+            field: { label: Subject, name: name, widget: string }
+            hint: "Options in the form's 'what is this for' dropdown."

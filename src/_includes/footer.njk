@@ -1,0 +1,32 @@
+{%- set s = cms.settings -%}
+<footer class="on-dark site-foot">
+<div class="wrap" style="padding-top:70px;padding-bottom:40px">
+<div class="g24" style="gap:36px 24px">
+<div style="grid-column:span 8;display:flex;flex-direction:column;gap:14px">
+<p class="disp" style="font-size:22px;font-weight:500;color:var(--paper)">{{ s.name }}</p>
+<p class="small">{{ s.description }}</p>
+{%- if s.address or s.locality %}
+<p class="micro" style="color:rgba(255,255,255,.72)">{{ s.address }}{% if s.address and s.locality %} · {% endif %}{{ s.locality }}</p>
+{%- endif %}
+</div>
+<div style="grid-column:11 / span 5;display:flex;flex-direction:column;gap:2px">
+<p class="label" style="color:var(--ochre-light);margin-bottom:10px">Site</p>
+{%- for item in nav %}{% if item.key != "home" %}
+<a class="ui foot-link" href="{{ item.href }}">{{ item.text }}</a>
+{%- endif %}{% endfor %}
+</div>
+<div style="grid-column:17 / span 6;display:flex;flex-direction:column;gap:2px">
+<p class="label" style="color:var(--ochre-light);margin-bottom:10px">Contact</p>
+<a class="ui foot-link" href="mailto:{{ s.email }}">{{ s.email }}</a>
+<a class="ui foot-link" href="{{ s.phone | telHref }}">{{ s.phone }}</a>
+{%- if s.instagram %}
+<a class="ui foot-link" href="{{ s.instagram }}" rel="me">Instagram</a>
+{%- endif %}
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;margin-top:52px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16)">
+<p class="micro" style="color:rgba(255,255,255,.72)">© {{ "" | year }} {{ s.name }}</p>
+<p class="micro" style="color:rgba(255,255,255,.72)">{{ s.agency_line }}</p>
+</div>
+</div>
+</footer>

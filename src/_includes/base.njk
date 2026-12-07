@@ -1,0 +1,31 @@
+{%- set s = cms.settings -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ s.name }}{% if not title %} — Photography, Los Angeles{% endif %}</title>
+<meta name="description" content="{{ description or s.description }}">
+<meta property="og:title" content="{{ title or s.name }}">
+<meta property="og:description" content="{{ description or s.description }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Karla:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/css/base.css">
+{%- if noindex %}<meta name="robots" content="noindex">{% endif %}
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+{% include "header.njk" %}
+<main id="main">
+{{ content | safe }}
+</main>
+{% include "footer.njk" %}
+</div>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

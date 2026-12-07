@@ -1,0 +1,73 @@
+---
+layout: base.njk
+section: portfolio
+title: Portfolio
+permalink: /portfolio/
+---
+{%- set s = cms.settings -%}
+<section class="wrap" style="padding-top:48px;padding-bottom:40px">
+<div class="g24" style="align-items:end;row-gap:26px">
+<div style="grid-column:1 / span 13;display:flex;flex-direction:column;gap:20px">
+<p class="label" style="color:var(--ink2)">Portfolio</p>
+<h1 class="d0">Work made for clients, and work made for its own sake.</h1>
+</div>
+<nav aria-label="Portfolio sections" style="grid-column:16 / span 9;display:flex;gap:10px;flex-wrap:wrap">
+{%- for g in cms.galleries %}
+<a class="btn b-ghost btn-sm" href="#{{ g.slug }}">{{ g.short_title or g.title }}</a>
+{%- endfor %}
+{%- if s.show_projects %}<a class="btn b-ghost btn-sm" href="#projects">Projects</a>{% endif %}
+</nav>
+</div>
+</section>
+
+{%- asyncEach g in cms.galleries %}
+<section class="wrap" id="{{ g.slug }}" style="padding-bottom:{{ 80 if loop.last else 72 }}px">
+<div class="sec-head">
+<h2 class="d2">{{ g.title }}</h2>
+{%- if g.note %}<p class="small" style="color:var(--ink2);max-width:46ch">{{ g.note | mdInline | safe }}</p>{% endif %}
+</div>
+{%- set images = g.images %}{% set eagerCount = 2 if loop.first else 0 %}
+{% include "partials/gallery.njk" %}
+</section>
+{%- endeach %}
+
+{%- if s.show_projects %}
+<section class="on-dark" id="projects" style="background:var(--water);color:var(--paper)">
+<div class="wrap" style="padding-top:92px;padding-bottom:88px">
+<div style="display:flex;flex-wrap:wrap;gap:18px 40px;align-items:flex-end;justify-content:space-between;margin-bottom:34px">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="label" style="color:var(--ochre-light)">Projects</p>
+<h2 class="d2" style="color:var(--paper)">Work made for its own sake.</h2>
+</div>
+<p class="small" style="color:rgba(255,255,255,.88);max-width:42ch">Long-running series, shot between commissions. Some are finished, some will take years{% if s.publish_skin %}, one is behind a gate{% endif %}.</p>
+</div>
+<div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
+{%- asyncEach p in cms.projects %}
+{%- set hidden = p.gated and not s.publish_skin %}
+<article class="proj proj--dark{% if hidden %} proj--nocover{% endif %}">
+{%- if hidden %}
+{#- skin is unpublished (see CLAUDE.md §13): named, no images, on request. -#}
+<div class="proj-blank" aria-hidden="true"></div>
+{%- else %}
+{% plate p.cover, { span: 5 } %}
+{%- endif %}
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 class="d3" style="color:var(--paper)">{{ p.title }}</h3>
+<p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
+</div>
+{%- if hidden %}
+<a class="btn b-ghost" href="/contact/?type=Something%20else">Ask to see it</a>
+{%- elif p.href %}
+<a class="btn b-ghost" href="{{ p.href }}">{{ p.link_text or "View" }}</a>
+{%- else %}
+<span class="micro" style="color:rgba(255,255,255,.72)">{{ p.link_text or "In progress" }}</span>
+{%- endif %}
+</article>
+{%- endeach %}
+</div>
+</div>
+</section>
+{%- endif %}
+
+{%- set cta = {heading: "Something here like what you need?", body: "Tell me the date, the place and what the pictures are for. A price inside one business day."} %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = false %}{% set maxch = 20 %}
+{% include "partials/cta.njk" %}

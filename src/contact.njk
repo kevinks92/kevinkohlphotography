@@ -1,0 +1,77 @@
+---
+layout: base.njk
+section: contact
+title: Contact
+permalink: /contact/
+---
+{#- Ported from the v1 contact board and normalised to tokens + type scale
+    (the board had 39 literal hex values and an inline 76px h1). -#}
+{%- set c = cms.contact -%}{%- set s = cms.settings -%}
+<section class="wrap" style="padding-top:56px;padding-bottom:56px">
+<div class="g24" style="align-items:end;row-gap:30px">
+<div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:22px">
+<p class="label" style="color:var(--ink2)">{{ c.label or "Contact" }}</p>
+<h1 class="d0">{{ c.heading }}</h1>
+<p class="lead" style="color:var(--ink2);max-width:40ch">{{ c.intro }}</p>
+</div>
+{%- if c.availability %}
+<p class="small" style="grid-column:17 / span 8;color:var(--ink3)">{{ c.availability }}</p>
+{%- endif %}
+</div>
+</section>
+
+<section id="form" class="wrap" style="padding-bottom:96px">
+<div class="g24" style="gap:56px 24px;align-items:start">
+
+<form class="inq" style="grid-column:1 / span 14"
+  {%- if s.form_endpoint %} action="{{ s.form_endpoint }}" method="POST"{% else %} action="mailto:{{ s.email }}" method="POST" enctype="text/plain" data-mailto="{{ s.email }}"{% endif %}
+  data-success="{{ c.success }}">
+<div class="f"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+<div class="f"><label for="f-type">What are we shooting</label>
+<select id="f-type" name="type">
+{%- for subj in c.subjects %}<option>{{ subj }}</option>{% endfor %}
+</select></div>
+<div class="f"><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
+<div class="f f--full"><label for="f-place">Where</label><input id="f-place" name="place" type="text" placeholder="City, address, or not settled yet"></div>
+<div class="f f--full"><label for="f-note">Anything else</label><textarea id="f-note" name="message" rows="5" placeholder="How many people, where the pictures will be used."></textarea></div>
+{#- Honeypot: hidden from people, filled in by bots. Formspree reads _gotcha. -#}
+<div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="_subject" value="New inquiry from the website">
+<div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">Send inquiry</button></div>
+<p class="f f--full inq__status small" role="status" aria-live="polite"></p>
+</form>
+
+<aside style="grid-column:17 / span 8;display:flex;flex-direction:column;gap:34px">
+<div>
+<p class="label">Or just write to me</p>
+<p style="margin-top:14px;line-height:1.9"><a href="mailto:{{ s.email }}">{{ s.email }}</a><br><a href="{{ s.phone | telHref }}" style="color:var(--ink)">{{ s.phone }}</a>{% if s.address or s.locality %}<br><span style="color:var(--ink2)">{{ s.address }}{% if s.address %}<br>{% endif %}{{ s.locality }}</span>{% endif %}</p>
+</div>
+<div>
+<p class="label">What happens next</p>
+<ol style="margin:14px 0 0;padding-left:20px;color:var(--ink2);display:flex;flex-direction:column;gap:10px">
+{%- for step in c.next_steps %}<li>{{ step }}</li>{% endfor %}
+</ol>
+</div>
+<div>
+<p class="label">Useful to include</p>
+<p style="color:var(--ink2);margin-top:14px">{{ c.include }}</p>
+</div>
+<div>
+<p class="label" style="color:var(--clay)">Property &amp; architecture</p>
+<p class="small" style="color:var(--ink2);margin-top:14px">Booked through Lacey Wood Photography. <a href="/services/#property-architecture">How that works</a>.</p>
+</div>
+</aside>
+
+</div>
+</section>
+
+<section style="background:var(--sand);border-top:1px solid var(--rule)">
+<div class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<h2 class="d2">{{ c.helper_heading }}</h2>
+<p style="color:var(--ink2);max-width:40ch">{{ c.helper_body }}</p>
+</div>
+<a href="/services/" class="btn b-ghost">See the rate card</a>
+</div>
+</section>

@@ -1,0 +1,27 @@
+---
+layout: base.njk
+section: about
+title: About
+permalink: /about/
+---
+{%- set a = cms.about -%}
+<section class="wrap" style="padding-top:88px;padding-bottom:110px">
+<div class="g24" style="gap:64px 24px;align-items:start">
+<div style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:26px">
+<p class="label">{{ a.label or "About" }}</p>
+<h1 class="d1">{{ a.heading }}</h1>
+<div class="prose" style="display:flex;flex-direction:column;gap:20px;color:var(--ink2);max-width:46ch">
+{%- if a.lead %}<p class="lead" style="color:var(--ink)">{{ a.lead }}</p>{% endif %}
+{{ a.bio | md | safe }}
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
+<a class="btn b-ink" href="/contact/">Inquire</a>
+<a class="btn b-ghost" href="/portfolio/">See the work</a>
+</div>
+</div>
+<div style="grid-column:14 / span 11">
+{% plate a.portrait, { cls: "pr", span: 11, eager: true } %}
+{%- if a.portrait.caption %}<p class="micro" style="color:var(--ink3);margin-top:14px">{{ a.portrait.caption }}</p>{% endif %}
+</div>
+</div>
+</section>

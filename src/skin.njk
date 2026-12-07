@@ -1,0 +1,37 @@
+---
+layout: base.njk
+section: portfolio
+title: skin
+noindex: true
+eleventyExcludeFromCollections: true
+---
+{#- NOT PUBLISHED unless Site settings → "Publish the skin page" is on.
+    Read CLAUDE.md §13 first: a client-side gate is decoration, not access
+    control. Retokenised from the old dark board; the consent line now meets
+    4.5:1, focus states come from base.css, and "View the series" only
+    appears when there is somewhere real for it to go. -#}
+{%- set k = cms.skin -%}
+<section class="on-dark" style="background:var(--moss);color:var(--paper)">
+<div class="wrap" style="padding-top:88px;padding-bottom:96px">
+<div class="g24" style="gap:56px 24px;align-items:start">
+<div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:26px">
+<p class="label" style="color:var(--ochre-light)">{{ k.label }}</p>
+<h1 class="d0" style="color:var(--paper);font-weight:300;letter-spacing:.02em">{{ k.heading }}</h1>
+<p class="lead" style="color:rgba(255,255,255,.92);max-width:40ch">{{ k.intro }}</p>
+<p style="color:rgba(255,255,255,.85);max-width:40ch">{{ k.note }}</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:6px">
+{%- if k.series_href %}<a class="btn b-ochre" href="{{ k.series_href }}">View the series</a>{% endif %}
+<a class="btn b-ghost" href="/">Back to the main site</a>
+</div>
+<p class="small" style="color:rgba(255,255,255,.8);max-width:46ch">{{ k.consent }}</p>
+</div>
+<div style="grid-column:17 / span 8;display:flex;flex-direction:column;gap:22px;border-top:1px solid rgba(255,255,255,.22);padding-top:20px">
+<p class="label" style="color:var(--ochre-light)">Commissioning a session</p>
+<ul style="padding-left:18px;list-style:disc;color:rgba(255,255,255,.88);display:flex;flex-direction:column;gap:10px" class="small">
+{%- for t in k.session_terms %}<li>{{ t }}</li>{% endfor %}
+</ul>
+<a class="ui" href="/contact/?type=Something%20else">Ask about a session →</a>
+</div>
+</div>
+</div>
+</section>
