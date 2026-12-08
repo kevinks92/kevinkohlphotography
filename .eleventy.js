@@ -58,6 +58,11 @@ module.exports = function (eleventyConfig) {
   // Originals are NOT copied to the site; only the derivatives are published.
   // (The CMS still shows thumbnails from the repo itself.)
 
+  // Cache-busting: a new value on every build, so browsers fetch the new
+  // CSS/JS right after a deploy instead of a copy cached for ~10 minutes.
+  const BUILD = Date.now().toString(36);
+  eleventyConfig.addGlobalData("build", BUILD);
+
   eleventyConfig.addFilter("md", (s) => md.render(String(s || "")));
   eleventyConfig.addFilter("mdInline", (s) => md.renderInline(String(s || "")));
   eleventyConfig.addFilter("sortByOrder", (arr) =>
