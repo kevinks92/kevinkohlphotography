@@ -1,0 +1,4 @@
+{#- Where a site form sends to. Web3Forms when an access key is set in
+    Site settings; otherwise the visitor's email app (loses leads).
+    Expects: s (settings), mailSubject -#}
+{%- if s.web3forms_key %} action="https://api.web3forms.com/submit" method="POST"{% else %} action="mailto:{{ s.email }}" method="POST" enctype="text/plain" data-mailto="{{ s.email }}"{% endif %} data-mail-subject="{{ mailSubject }}"

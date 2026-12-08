@@ -71,11 +71,11 @@ collections:
           - { label: "Street address", name: address, widget: string, required: false }
           - { label: "City, state, zip", name: locality, widget: string, required: false,
               default: "Culver City, CA" }
-          - label: "Inquiry form endpoint"
-            name: form_endpoint
+          - label: "Web3Forms access key"
+            name: web3forms_key
             widget: string
             required: false
-            hint: "Your Formspree or Basin form URL (https://formspree.io/f/…). Empty = the form opens the visitor's email app instead, which loses leads — fill this in."
+            hint: "From web3forms.com (the key they emailed you). Both the Contact and Testimonials forms send to your email through it. Empty = the forms open the visitor's email app instead, which loses submissions."
           - label: "Agency credit line"
             name: agency_line
             widget: string

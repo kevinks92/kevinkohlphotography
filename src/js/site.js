@@ -126,15 +126,24 @@
   }
 
   form.addEventListener("submit", function (e) {
-    if (form.querySelector("[name=_gotcha]").value) { e.preventDefault(); return; }
+    var bot = form.querySelector("[name=botcheck]");
+    if (bot && bot.checked) { e.preventDefault(); return; }
     var mailto = form.getAttribute("data-mailto");
+    // Subject line tells inquiries and testimonials apart at a glance.
+    var who = (form.querySelector("[name=name]") || {}).value || "";
+    var what = (form.querySelector("[name=type]") || form.querySelector("[name=session]") || {}).value || "";
+    var subjectBase = form.getAttribute("data-mail-subject") || "Website form";
+    var subj = subjectBase + (what ? " (" + what + ")" : "") + (who ? " from " + who : "");
+    var subjField = form.querySelector("input[name=subject]");
+    if (subjField) subjField.value = subj;
     var data = new FormData(form);
+    data.delete("botcheck");
     if (mailto) {
       // No form provider configured yet: compose an email instead.
       e.preventDefault();
       var lines = [];
-      data.forEach(function (v, k) { if (k.charAt(0) !== "_" && v) lines.push(k + ": " + v); });
-      location.href = "mailto:" + mailto + "?subject=" + encodeURIComponent((form.getAttribute("data-mail-subject") || "Inquiry") + ": " + (data.get("type") || data.get("name") || "")) +
+      data.forEach(function (v, k) { if (k.charAt(0) !== "_" && k !== "subject" && v) lines.push(k + ": " + v); });
+      location.href = "mailto:" + mailto + "?subject=" + encodeURIComponent(subj) +
         "&body=" + encodeURIComponent(lines.join("\n"));
       return;
     }
@@ -143,8 +152,9 @@
     button.disabled = true;
     status.textContent = "Sending…";
     fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
-      .then(function (r) {
-        if (!r.ok) throw new Error(r.status);
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (!res.ok || res.j.success === false) throw new Error((res.j && res.j.message) || "failed");
         form.classList.add("is-sent");
         status.textContent = form.getAttribute("data-success") || "Thank you — that's arrived.";
         status.setAttribute("tabindex", "-1");

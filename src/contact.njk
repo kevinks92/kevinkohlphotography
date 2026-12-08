@@ -24,7 +24,7 @@ permalink: /contact/
 <div class="g24" style="gap:56px 24px;align-items:start">
 
 <form class="inq" style="grid-column:1 / span 14"
-  {%- if s.form_endpoint %} action="{{ s.form_endpoint }}" method="POST"{% else %} action="mailto:{{ s.email }}" method="POST" enctype="text/plain" data-mailto="{{ s.email }}"{% endif %}
+  {%- set mailSubject = "New inquiry" %}{% include "partials/form-attrs.njk" %}
   data-success="{{ c.success }}">
 <div class="f"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
 <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
@@ -35,9 +35,7 @@ permalink: /contact/
 <div class="f"><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
 <div class="f f--full"><label for="f-place">Where</label><input id="f-place" name="place" type="text" placeholder="City, address, or not settled yet"></div>
 <div class="f f--full"><label for="f-note">Anything else</label><textarea id="f-note" name="message" rows="5" placeholder="How many people, where the pictures will be used."></textarea></div>
-{#- Honeypot: hidden from people, filled in by bots. Formspree reads _gotcha. -#}
-<div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-<input type="hidden" name="_subject" value="New inquiry from the website">
+{% include "partials/form-hidden.njk" %}
 <div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">Send inquiry</button></div>
 <p class="f f--full inq__status small" role="status" aria-live="polite"></p>
 </form>

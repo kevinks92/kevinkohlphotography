@@ -44,7 +44,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 <p style="color:var(--ink2)">A couple of sentences is plenty. I read every one, and nothing goes on the site until I have checked it with you.</p>
 </div>
 <form class="inq" style="grid-column:12 / span 13"
-  {%- if s.form_endpoint %} action="{{ s.form_endpoint }}" method="POST"{% else %} action="mailto:{{ s.email }}" method="POST" enctype="text/plain" data-mailto="{{ s.email }}" data-mail-subject="Testimonial"{% endif %}
+  {%- set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
   data-success="Thank you — that means a lot. I'll be in touch before anything goes on the site.">
 <div class="f"><label for="t-name">Your name</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
 <div class="f"><label for="t-email">Email <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
@@ -56,8 +56,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 </select></div>
 <div class="f f--full"><label for="t-quote">Your words</label><textarea id="t-quote" name="testimonial" rows="5" required placeholder="What was it like? What did you think of the pictures?"></textarea></div>
 <div class="f f--full check"><input id="t-ok" name="ok_to_publish" type="checkbox" value="yes" required><label for="t-ok">Kevin may publish this on his website with my name and the detail above.</label></div>
-<div class="hp" aria-hidden="true"><label for="t-hp">Leave this empty</label><input id="t-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
-<input type="hidden" name="_subject" value="New testimonial for approval">
+{% include "partials/form-hidden.njk" %}
 <input type="hidden" name="form" value="testimonial">
 <div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">Send</button></div>
 <p class="f f--full inq__status small" role="status" aria-live="polite"></p>
