@@ -353,6 +353,26 @@ collections:
         default: false
         hint: "For skin. A gated project never gets a gallery page. While 'Publish the skin page' is off it shows no cover and reads 'available on request'."
 
+  # ------------------------------------------------------- testimonials page
+  - name: testimonials_page
+    label: "Testimonials page"
+    files:
+      - name: testimonials_page
+        label: "Testimonials page text"
+        file: "content/testimonials-page.yml"
+        fields:
+          - { label: "Label", name: label, widget: string, default: "Testimonials" }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Intro", name: intro, widget: text }
+          - { label: "Link to the form", name: intro_link, widget: string, required: false, hint: "Shown after the intro; jumps to the form." }
+          - { label: "Shown when none are approved yet", name: empty, widget: string }
+          - { label: "Form label", name: form_label, widget: string }
+          - { label: "Form heading", name: form_heading, widget: string }
+          - { label: "Form text", name: form_body, widget: text }
+          - { label: "Permission checkbox wording", name: consent, widget: string }
+          - { label: "Button text", name: button, widget: string, default: "Send" }
+          - { label: "Message after sending", name: success, widget: string }
+
   # ------------------------------------------------------------ testimonials
   # Visitors submit through the form on /testimonials/; submissions arrive by
   # email via the form provider. Nothing publishes by itself: Kevin adds the

@@ -8,14 +8,14 @@ description: "What clients say about being photographed by Kevin Kohl."
 {#- Approved testimonials, newest first, then the submission form.
     Submissions are emailed to Kevin via the form provider; nothing a
     visitor sends is published until he adds it in /admin and approves it. -#}
-{%- set s = cms.settings -%}{%- set c = cms.contact -%}
+{%- set s = cms.settings -%}{%- set c = cms.contact -%}{%- set tp = cms.testimonialsPage -%}
 <section class="wrap" style="padding-top:56px;padding-bottom:56px">
 <div class="g24" style="align-items:end;row-gap:30px">
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:22px">
-<p class="label" style="color:var(--ink2)">Testimonials</p>
-<h1 class="d0">In their words.</h1>
+<p class="label" style="color:var(--ink2)">{{ tp.label }}</p>
+<h1 class="d0">{{ tp.heading }}</h1>
 </div>
-<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">What it is like to be photographed, from the people who were. <a href="#share">Worked with me? Add yours.</a></p>
+<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if tp.intro_link %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>
 </div>
 </section>
 
@@ -31,7 +31,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 {%- endfor %}
 </div>
 {%- else %}
-<p class="lead" style="color:var(--ink2);border-top:1.5px solid var(--ink);padding-top:40px">The first ones are on their way.</p>
+<p class="lead" style="color:var(--ink2);border-top:1.5px solid var(--ink);padding-top:40px">{{ tp.empty }}</p>
 {%- endif %}
 </section>
 
@@ -39,13 +39,13 @@ description: "What clients say about being photographed by Kevin Kohl."
 <div class="wrap" style="padding-top:80px;padding-bottom:88px">
 <div class="g24" style="gap:48px 24px;align-items:start">
 <div style="grid-column:1 / span 9;display:flex;flex-direction:column;gap:16px">
-<p class="label" style="color:var(--persimmon)">Share yours</p>
-<h2 class="d2">Worked with me? Tell me how it went.</h2>
-<p style="color:var(--ink2)">A couple of sentences is plenty. I read every one, and nothing goes on the site until I have checked it with you.</p>
+<p class="label" style="color:var(--persimmon)">{{ tp.form_label }}</p>
+<h2 class="d2">{{ tp.form_heading }}</h2>
+<p style="color:var(--ink2)">{{ tp.form_body }}</p>
 </div>
 <form class="inq" style="grid-column:12 / span 13"
   {%- set formKey = s.web3forms_key_testimonial %}{% set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
-  data-success="Thank you — that means a lot. I'll be in touch before anything goes on the site.">
+  data-success="{{ tp.success }}">
 <div class="f"><label for="t-name">Your name</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
 <div class="f"><label for="t-email">Email <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
 <div class="f"><label for="t-role">Role or city <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span></label><input id="t-role" name="role" type="text" placeholder="e.g. Architect, Culver City"></div>
@@ -55,10 +55,10 @@ description: "What clients say about being photographed by Kevin Kohl."
 <option>Property &amp; architecture</option>
 </select></div>
 <div class="f f--full"><label for="t-quote">Your words</label><textarea id="t-quote" name="testimonial" rows="5" required placeholder="What was it like? What did you think of the pictures?"></textarea></div>
-<div class="f f--full check"><input id="t-ok" name="ok_to_publish" type="checkbox" value="yes" required><label for="t-ok">Kevin may publish this on his website with my name and the detail above.</label></div>
+<div class="f f--full check"><input id="t-ok" name="ok_to_publish" type="checkbox" value="yes" required><label for="t-ok">{{ tp.consent }}</label></div>
 {% include "partials/form-hidden.njk" %}
 <input type="hidden" name="form" value="testimonial">
-<div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">Send</button></div>
+<div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">{{ tp.button or "Send" }}</button></div>
 <p class="f f--full inq__status small" role="status" aria-live="polite"></p>
 </form>
 </div>

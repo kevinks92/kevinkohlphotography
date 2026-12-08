@@ -47,6 +47,7 @@ module.exports = function () {
     services: one("services"),
     about: one("about"),
     portfolio: one("portfolio"),
+    testimonialsPage: one("testimonials-page"),
     contact: one("contact"),
     skin: one("skin"),
     galleries: readFolder("galleries"),
