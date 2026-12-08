@@ -67,7 +67,7 @@ categories:
       pos: 50% 50%
     buttons:
       - text: Book through Lacey Wood Photography
-        href: http://laceywoodphoto.com
+        href: https://laceywoodphoto.com/contact
         style: ghost
 how_label: The fine print, in plain language
 how_heading: How booking actually works.
