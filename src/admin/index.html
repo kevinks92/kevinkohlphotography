@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Kevin Kohl · Site admin</title>
+<!-- Versioned so a fresh deploy's settings show up without waiting out the cache. -->
+<link href="config.yml?v={{ build }}" type="application/yaml" rel="cms-config-url">
 </head>
 <body>
 <!-- Sveltia CMS. Reads ./config.yml. Sign in with a fine-grained GitHub

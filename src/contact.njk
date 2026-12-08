@@ -24,7 +24,7 @@ permalink: /contact/
 <div class="g24" style="gap:56px 24px;align-items:start">
 
 <form class="inq" style="grid-column:1 / span 14"
-  {%- set mailSubject = "New inquiry" %}{% include "partials/form-attrs.njk" %}
+  {%- set formKey = s.web3forms_key_inquiry %}{% set mailSubject = "New inquiry" %}{% include "partials/form-attrs.njk" %}
   data-success="{{ c.success }}">
 <div class="f"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
 <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>

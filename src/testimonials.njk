@@ -44,7 +44,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 <p style="color:var(--ink2)">A couple of sentences is plenty. I read every one, and nothing goes on the site until I have checked it with you.</p>
 </div>
 <form class="inq" style="grid-column:12 / span 13"
-  {%- set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
+  {%- set formKey = s.web3forms_key_testimonial %}{% set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
   data-success="Thank you — that means a lot. I'll be in touch before anything goes on the site.">
 <div class="f"><label for="t-name">Your name</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
 <div class="f"><label for="t-email">Email <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>

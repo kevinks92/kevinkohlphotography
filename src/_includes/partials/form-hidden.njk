@@ -1,8 +1,8 @@
 {#- Hidden fields for Web3Forms. The access key is meant to be public: it
     can only send to Kevin's own address. `subject` is rewritten by site.js
     to include the visitor's name; `botcheck` is the honeypot. -#}
-{%- if s.web3forms_key %}
-<input type="hidden" name="access_key" value="{{ s.web3forms_key }}">
+{%- if formKey %}
+<input type="hidden" name="access_key" value="{{ formKey }}">
 <input type="hidden" name="from_name" value="{{ s.name }} website">
 <input type="hidden" name="subject" value="{{ mailSubject }}">
 {%- endif %}

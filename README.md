@@ -32,8 +32,8 @@ Anything in `[square brackets]` on the site is a placeholder: client quotes,
 client and publication names, booking email, business line, street address,
 zip, the Contact availability line, the About caption year. Also:
 
-- **Form provider** — Web3Forms. Paste the access key into Site settings →
-  *Web3Forms access key*. Both the Contact and Testimonials forms use it.
+- **Form provider** — Web3Forms. Paste the two access keys into Site settings →
+  *Inquiry form access key* and *Testimonial form access key*.
   Until it is set the forms open the visitor's email app, which loses leads.
 - **Lacey Wood booking link** — Site settings.
 - **Instagram URL** — Site settings.

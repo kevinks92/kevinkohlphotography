@@ -71,11 +71,16 @@ collections:
           - { label: "Street address", name: address, widget: string, required: false }
           - { label: "City, state, zip", name: locality, widget: string, required: false,
               default: "Culver City, CA" }
-          - label: "Web3Forms access key"
-            name: web3forms_key
+          - label: "Inquiry form access key"
+            name: web3forms_key_inquiry
             widget: string
             required: false
-            hint: "From web3forms.com (the key they emailed you). Both the Contact and Testimonials forms send to your email through it. Empty = the forms open the visitor's email app instead, which loses submissions."
+            hint: "Web3Forms access key for the Contact page form. Empty = that form opens the visitor's email app instead, which loses inquiries."
+          - label: "Testimonial form access key"
+            name: web3forms_key_testimonial
+            widget: string
+            required: false
+            hint: "Web3Forms access key for the form on the Testimonials page."
           - label: "Agency credit line"
             name: agency_line
             widget: string
