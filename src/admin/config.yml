@@ -346,7 +346,7 @@ collections:
           fields: *image_fields }
       - { label: "Link", name: href, widget: string, required: false,
           hint: "Leave empty to link to the project's own gallery page. Fill in only to send the button somewhere else (e.g. a film)." }
-      - { label: "Link text", name: link_text, widget: string, required: false, default: "See the series" }
+      - { label: "Link text", name: link_text, widget: string, required: false, default: "View the whole series" }
       - label: "Gated"
         name: gated
         widget: boolean

@@ -421,3 +421,12 @@ a.lb:focus-visible{outline-offset:4px}
 .inq .check{display:flex;gap:12px;align-items:flex-start}
 .inq .check input{width:22px;height:22px;min-height:0;margin:2px 0 0;padding:0;flex:none;accent-color:var(--moss)}
 .inq .check label{margin:0;text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;color:var(--ink2)}
+
+/* Projects band: cover and title open the preview gallery */
+.proj-open{display:block}
+.proj .proj-title{color:var(--paper)}
+.proj .proj-title:hover{color:var(--ochre-light)}
+.proj-cover{cursor:zoom-in}
+@media (hover:hover) and (pointer:fine){
+  .proj-cover:hover .plate img,.proj-cover:focus-visible .plate img{filter:brightness(1.06)}
+}

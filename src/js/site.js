@@ -31,7 +31,8 @@
   // Lightbox for gallery photographs: whole, uncropped, on white.
   // Arrow keys, swipe, Esc. Each .gallery is its own sequence.
   var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a.lb"));
-  if (links.length && window.HTMLDialogElement) {
+  var previews = Array.prototype.slice.call(document.querySelectorAll("[data-lb-set]"));
+  if ((links.length || previews.length) && window.HTMLDialogElement) {
     var dlg = document.createElement("dialog");
     dlg.className = "lbx";
     dlg.setAttribute("aria-label", "Photograph viewer");
@@ -48,7 +49,7 @@
     var big = dlg.querySelector("img");
     var cap = dlg.querySelector(".lbx__cap");
     var count = dlg.querySelector(".lbx__count");
-    var set = [], idx = 0, opener = null;
+    var set = [], idx = 0, opener = null, setTitle = "";
 
     function show(i) {
       idx = (i + set.length) % set.length;
@@ -66,21 +67,35 @@
       big.height = +a.dataset.h || 0;
       big.alt = img ? img.alt : "";
       cap.textContent = a.dataset.caption || "";
-      count.textContent = set.length > 1 ? (idx + 1) + " / " + set.length : "";
+      count.textContent = (setTitle ? setTitle + (set.length > 1 ? " · " : "") : "") + (set.length > 1 ? (idx + 1) + " / " + set.length : "");
       dlg.querySelectorAll(".lbx__nav").forEach(function (b) { b.hidden = set.length < 2; });
     }
     big.addEventListener("load", function () { big.classList.remove("is-loading"); });
 
+    function open(list, i, from, title) {
+      set = list; opener = from; setTitle = title || "";
+      show(i);
+      dlg.showModal();
+      document.documentElement.style.overflow = "hidden";
+    }
     links.forEach(function (a) {
       a.addEventListener("click", function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
-        var g = a.closest(".gallery");
-        set = Array.prototype.slice.call(g.querySelectorAll("a.lb"));
-        opener = a;
-        show(set.indexOf(a));
-        dlg.showModal();
-        document.documentElement.style.overflow = "hidden";
+        var list = Array.prototype.slice.call(a.closest(".gallery").querySelectorAll("a.lb"));
+        open(list, list.indexOf(a), a, "");
+      });
+    });
+    // Projects band: cover or title opens that project's photos. With no
+    // photos uploaded yet, the link just goes to the project page.
+    previews.forEach(function (t) {
+      t.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        var box = document.querySelector('.lb-set[data-set="' + t.getAttribute("data-lb-set") + '"]');
+        var list = box ? Array.prototype.slice.call(box.querySelectorAll("a.lb")) : [];
+        if (!list.length) return;
+        e.preventDefault();
+        open(list, 0, t, box.getAttribute("data-title"));
       });
     });
     dlg.querySelector(".lbx__close").addEventListener("click", function () { dlg.close(); });

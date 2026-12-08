@@ -49,17 +49,27 @@ permalink: /portfolio/
 {#- skin is unpublished (see CLAUDE.md §13): named, no images, on request. -#}
 <div class="proj-blank" aria-hidden="true"></div>
 {%- else %}
-{% plate p.cover, { span: 5 } %}
+{%- set page = '/projects/' + p.slug + '/' %}
+{#- Cover and title open a slide-through preview of the project's photos
+    (site.js). Without JS, or before any photos exist, they go to the
+    project page. -#}
+<a class="proj-open proj-cover" href="{{ page }}" data-lb-set="{{ p.slug }}" aria-label="Preview {{ p.title }}">{% plate p.cover, { span: 5 } %}</a>
 {%- endif %}
 <div style="display:flex;flex-direction:column;gap:6px">
-<h3 class="d3" style="color:var(--paper)">{{ p.title }}</h3>
+<h3 class="d3">{% if hidden %}<span style="color:var(--paper)">{{ p.title }}</span>{% else %}<a class="proj-open proj-title" href="{{ page }}" data-lb-set="{{ p.slug }}">{{ p.title }}</a>{% endif %}</h3>
 <p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
 </div>
 {%- if hidden %}
 <a class="btn b-ghost" href="/contact/?type=Something%20else">Ask to see it</a>
 {%- else %}
 {#- Each project has its own gallery page unless `Link` points elsewhere. -#}
-<a class="btn b-ghost" href="{{ p.href or ('/projects/' + p.slug + '/') }}">{{ p.link_text or "See the series" }}</a>
+<a class="btn b-ghost" href="{{ p.href or ('/projects/' + p.slug + '/') }}">{{ p.link_text or "View the whole series" }}</a>
+{%- endif %}
+{%- if not hidden %}
+{#- Preview set for the lightbox: real photos only, never loaded until opened. -#}
+<div class="lb-set" hidden data-set="{{ p.slug }}" data-title="{{ p.title }}">
+{%- asyncEach img in p.images %}{% if img.src %}{% plate img, { span: 24, link: true } %}{% endif %}{% endeach %}
+</div>
 {%- endif %}
 </article>
 {%- endeach %}
