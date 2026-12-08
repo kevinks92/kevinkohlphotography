@@ -271,6 +271,27 @@ collections:
               - { label: "Heading", name: heading, widget: string }
               - { label: "Body", name: body, widget: text }
 
+  # --------------------------------------------------------------- portfolio
+  - name: portfolio
+    label: "Portfolio page"
+    files:
+      - name: portfolio
+        label: "Portfolio page text"
+        file: "content/portfolio.yml"
+        fields:
+          - { label: "Label", name: label, widget: string, default: "Portfolio" }
+          - { label: "Page heading", name: heading, widget: string }
+          - { label: "Projects band label", name: projects_label, widget: string, default: "Projects" }
+          - { label: "Projects band heading", name: projects_heading, widget: string }
+          - { label: "Projects band intro", name: projects_intro, widget: text,
+              hint: "The short paragraph at the top right of the green Projects band. Each project row is edited under Projects." }
+          - label: "Closing call to action"
+            name: cta
+            widget: object
+            fields:
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Body", name: body, widget: text }
+
   # --------------------------------------------------------------- galleries
   # One file per portfolio section. Folder collection so Kevin can add a
   # whole new section without touching templates.
