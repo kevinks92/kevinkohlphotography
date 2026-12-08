@@ -291,12 +291,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
    The boards stop at 1400px; these are decisions, not transcriptions.
    1100: tighten. 900: text layouts stack, photos go 2-up / full.
    700: phone — one column, menu button, 21:9 panoramas open to 3:2.    */
+@media (max-width:1240px){
+  .wordmark{font-size:34px}
+  .nav__link{padding:0 11px}
+  .nav__inquire{margin-left:8px}
+}
 @media (max-width:1100px){
   .wrap{padding:0 32px}
   .d0{font-size:46px}
   .d1{font-size:38px}
-  .wordmark{font-size:34px}
-  .nav__link{padding:0 11px}
+  .wordmark{font-size:28px}
+  .nav__link{padding:0 9px}
 }
 @media (max-width:900px){
   /* 23 gaps of 24px alone would be 552px, wider than a phone: collapse the
@@ -411,3 +416,8 @@ a.lb:focus-visible{outline-offset:4px}
   }
   ::view-transition-group(site-head){animation-duration:0s}
 }
+
+/* Checkbox row in forms (testimonial consent) */
+.inq .check{display:flex;gap:12px;align-items:flex-start}
+.inq .check input{width:22px;height:22px;min-height:0;margin:2px 0 0;padding:0;flex:none;accent-color:var(--moss)}
+.inq .check label{margin:0;text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;color:var(--ink2)}

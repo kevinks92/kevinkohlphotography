@@ -26,12 +26,24 @@ module.exports = function () {
     return fs.existsSync(f) ? readYaml(f) : {};
   };
   const projects = readFolder("projects");
+  // Only testimonials Kevin has switched to Approved are ever published.
+  const testimonials = readFolder("testimonials")
+    .filter((t) => t.approved === true)
+    .map((t) => ({ ...t, date: t.date instanceof Date ? t.date.toISOString().slice(0, 10) : String(t.date || "") }))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const home = one("home");
+  const bySlug = Object.fromEntries(testimonials.map((t) => [t.slug, t]));
+  // Home "In their words": the (approved) testimonials picked in /admin, in
+  // the order picked. Until any are picked, the older inline quotes show.
+  const picked = (home.featured_testimonials || []).map((s) => bySlug[s]).filter(Boolean).slice(0, 3);
   return {
     // Projects that get their own gallery page at /projects/<slug>/.
     // Gated ones (skin) never do — see CLAUDE.md §13.
     projectPages: projects.filter((p) => !p.gated),
     settings: one("settings"),
-    home: one("home"),
+    home,
+    homeQuotes: picked.length ? picked : home.quotes || [],
+    testimonials,
     services: one("services"),
     about: one("about"),
     contact: one("contact"),

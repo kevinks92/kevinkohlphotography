@@ -146,9 +146,24 @@ collections:
 
           - { label: "Quotes label", name: quotes_label, widget: string, default: "In their words" }
           - { label: "Quotes heading", name: quotes_heading, widget: string }
-          - label: "Testimonials"
+          - label: "Featured testimonials"
+            name: featured_testimonials
+            widget: relation
+            collection: testimonials
+            value_field: "{{slug}}"
+            search_fields: [name, quote, role]
+            display_fields: ["{{name}} — {{quote}}"]
+            filters:
+              - { field: approved, values: [true] }
+            multiple: true
+            max: 3
+            required: false
+            hint: "Pick up to three approved testimonials for the home page, in order. Until you pick any, the quotes below are shown."
+          - label: "Fallback quotes"
             name: quotes
             widget: list
+            required: false
+            hint: "Only used while no featured testimonials are picked above."
             max: 3
             summary: "{{fields.name}}"
             fields:
@@ -311,6 +326,35 @@ collections:
         widget: boolean
         default: false
         hint: "For skin. A gated project never gets a gallery page. While 'Publish the skin page' is off it shows no cover and reads 'available on request'."
+
+  # ------------------------------------------------------------ testimonials
+  # Visitors submit through the form on /testimonials/; submissions arrive by
+  # email via the form provider. Nothing publishes by itself: Kevin adds the
+  # entry here and switches on Approved.
+  - name: testimonials
+    label: "Testimonials"
+    label_singular: "Testimonial"
+    folder: "content/testimonials"
+    format: yml
+    create: true
+    slug: "{{name}}"
+    identifier_field: name
+    summary: "{{approved}} · {{name}} — {{quote}}"
+    sortable_fields: [date, name, approved]
+    view_filters:
+      - { label: "Approved", field: approved, pattern: true }
+      - { label: "Waiting for approval", field: approved, pattern: false }
+    fields:
+      - { label: "Name", name: name, widget: string }
+      - { label: "Role or city", name: role, widget: string, required: false }
+      - { label: "What we shot", name: session, widget: string, required: false }
+      - { label: "Their words", name: quote, widget: text }
+      - { label: "Date", name: date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD", required: false }
+      - label: "Approved"
+        name: approved
+        widget: boolean
+        default: false
+        hint: "Only approved testimonials appear on the site. Check they agreed to publication (the form asks) before switching this on."
 
   # ------------------------------------------------------------------- about
   - name: about

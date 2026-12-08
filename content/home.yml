@@ -108,6 +108,7 @@ gallery:
     ar: 16/10
     pos: 50% 50%
 quotes_label: In their words
+featured_testimonials: []
 quotes_heading: What is it like to be photographed by Kevin?
 quotes:
   - quote: '[Two sentences from a client, in their own words.]'

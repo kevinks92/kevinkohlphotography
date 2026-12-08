@@ -134,7 +134,7 @@
       e.preventDefault();
       var lines = [];
       data.forEach(function (v, k) { if (k.charAt(0) !== "_" && v) lines.push(k + ": " + v); });
-      location.href = "mailto:" + mailto + "?subject=" + encodeURIComponent("Inquiry: " + (data.get("type") || "")) +
+      location.href = "mailto:" + mailto + "?subject=" + encodeURIComponent((form.getAttribute("data-mail-subject") || "Inquiry") + ": " + (data.get("type") || data.get("name") || "")) +
         "&body=" + encodeURIComponent(lines.join("\n"));
       return;
     }

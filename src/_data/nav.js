@@ -4,5 +4,6 @@ module.exports = [
   { key: "services", text: "Services", href: "/services/" },
   { key: "portfolio", text: "Portfolio", href: "/portfolio/" },
   { key: "about", text: "About", href: "/about/" },
+  { key: "testimonials", text: "Testimonials", href: "/testimonials/" },
   { key: "contact", text: "Contact", href: "/contact/" },
 ];
