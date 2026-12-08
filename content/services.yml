@@ -2,88 +2,88 @@ label: Services
 heading: Four kinds of booking, and where each one starts.
 intro: Every direct booking is a flat price agreed before the shoot — no hourly creep and no line items added afterwards. Tell me what you need and the full quote comes back inside one business day.
 categories:
-- id: portraits
-  label: Direct · 01
-  title: Portraits
-  blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, lit by hand, almost always against a canvas I painted myself. Ninety minutes to a full day, and most of a sitting is talking.
-  note: Hair and makeup, additional looks and team headshot days are quoted with the booking.
-  from_label: Sessions from
-  from_price: $595
-  represented: false
-  image:
-    src: ''
-    alt: Photograph to come
-    caption: ''
-    span: 10
-    ar: 4/5
-    pos: 50% 50%
-  buttons: []
-- id: couples-maternity-family
-  label: Direct · 02
-  title: Couples, Maternity & Family
-  blurb: Engagements, anniversaries, maternity, families, three generations in one place. One hour to half a day, almost always in the last hour of light.
-  note: Prints, albums and wall art are chosen after the shoot, once you have seen the pictures.
-  from_label: Sessions from
-  from_price: $545
-  represented: false
-  image:
-    src: ''
-    alt: Photograph to come
-    caption: ''
-    span: 10
-    ar: 4/5
-    pos: 50% 50%
-  buttons: []
-- id: events
-  label: Direct · 03
-  title: Events
-  blurb: Receptions, openings, product launches, galas and conferences. Two hours to a full day. The job is to be quick and close to invisible.
-  note: Same-day selects can be sent while the event is still running. Second shooters available.
-  from_label: Coverage from
-  from_price: $695
-  represented: false
-  image:
-    src: ''
-    alt: Photograph to come
-    caption: ''
-    span: 10
-    ar: 4/5
-    pos: 50% 50%
-  buttons: []
-- id: property-architecture
-  label: Represented
-  title: Property & Architecture
-  blurb: Listings, interiors, architectural sets, twilight, drone and walkthroughs. This work is produced through **Lacey Wood Photography**, who handle scheduling, editing and billing. Same photographer, with a producer and an edit team behind the job — which is why listing galleries come back the next morning.
-  note: ''
-  from_label: ''
-  from_price: ''
-  represented: true
-  image:
-    src: ''
-    alt: Photograph to come
-    caption: ''
-    span: 10
-    ar: 4/5
-    pos: 50% 50%
-  buttons:
-  - text: Book through Lacey Wood
-    href: ''
-    style: ghost
+  - id: portraits
+    label: Direct · 01
+    title: Portraits
+    blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, lit by hand, almost always against a canvas I painted myself. Ninety minutes to a full day, and most of a sitting is talking.
+    note: Hair and makeup, additional looks and team headshot days are quoted with the booking.
+    from_label: Sessions from
+    from_price: $595
+    represented: false
+    image:
+      src: ''
+      alt: Photograph to come
+      caption: ''
+      span: 10
+      ar: 4/5
+      pos: 50% 50%
+    buttons: []
+  - id: couples-maternity-family
+    label: Direct · 02
+    title: Couples, Maternity & Family
+    blurb: Engagements, anniversaries, maternity, families, three generations in one place. One hour to half a day, almost always in the last hour of light.
+    note: Prints, albums and wall art are chosen after the shoot, once you have seen the pictures.
+    from_label: Sessions from
+    from_price: $545
+    represented: false
+    image:
+      src: ''
+      alt: Photograph to come
+      caption: ''
+      span: 10
+      ar: 4/5
+      pos: 50% 50%
+    buttons: []
+  - id: events
+    label: Direct · 03
+    title: Events
+    blurb: Receptions, openings, product launches, galas and conferences. Two hours to a full day. The job is to be quick and close to invisible.
+    note: Same-day selects can be sent while the event is still running. Second shooters available.
+    from_label: Coverage from
+    from_price: $695
+    represented: false
+    image:
+      src: ''
+      alt: Photograph to come
+      caption: ''
+      span: 10
+      ar: 4/5
+      pos: 50% 50%
+    buttons: []
+  - id: property-architecture
+    label: Represented
+    title: Property & Architecture
+    blurb: Interior and exterior, architectural, twilight, drone and matterport. This work is represented by **Lacey Wood Photography**, which handles scheduling, processing, and billing. My work, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
+    note: ''
+    from_label: ''
+    from_price: ''
+    represented: true
+    image:
+      src: ''
+      alt: Photograph to come
+      caption: ''
+      span: 10
+      ar: 4/5
+      pos: 50% 50%
+    buttons:
+      - text: Book through Lacey Wood Photography
+        href: http://laceywoodphoto.com
+        style: ghost
 how_label: The fine print, in plain language
 how_heading: How booking actually works.
 how:
-- title: The quote
-  body: Tell me the date, the place and what the pictures are for. A flat price comes back inside one business day, usually the same afternoon.
-- title: Holding the date
-  body: A retainer books it and comes off the total. Until it lands the date stays open to anyone else who asks.
-- title: Moving the date
-  body: Move it once at no charge with a week's notice. Weather moves are always free, because neither of us controls the light.
-- title: Travel
-  body: Anywhere within 25 miles of Culver City is included. Beyond that it is quoted per mile, with a day rate and lodging past a two-hour drive.
-- title: What you get, and what I keep
-  body: You get a licence to use the pictures for what we agreed. I keep the copyright, which is how every photographer works and why the fee is what it is.
-- title: Business use
-  body: If the pictures will run advertising, packaging or a campaign, that is licensed on top of the shoot fee and priced on where and how long they run.
+  - title: The quote
+    body: Tell me the date, the place and what the pictures are for. A flat price comes back inside one business day, usually the same afternoon.
+  - title: Holding the date
+    body: A retainer books it and comes off the total. Until it lands the date stays open to anyone else who asks.
+  - title: Moving the date
+    body: Move it once at no charge with a week's notice. Weather moves are always free, because neither of us controls the light.
+  - title: Travel
+    body: Anywhere within 25 miles of Culver City is included. Beyond that it is quoted per mile, with a day rate and lodging past a two-hour drive.
+  - title: What you get, and what I keep
+    body: You get a licence to use the pictures for what we agreed. I keep the copyright, which is how every photographer works and why the fee is what it is.
+  - title: Business use
+    body: If the pictures will run advertising, packaging or a campaign, that is licensed on top of the shoot fee and priced on where and how long they run.
 prints:
   label: Prints & wall art
   heading: Pictures belong on a wall.
