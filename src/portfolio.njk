@@ -22,7 +22,7 @@ permalink: /portfolio/
 
 {%- asyncEach g in cms.galleries %}
 <section class="wrap" id="{{ g.slug }}" style="padding-bottom:{{ 80 if loop.last else 72 }}px">
-<div class="sec-head">
+<div class="sec-head rv">
 <h2 class="d2">{{ g.title }}</h2>
 {%- if g.note %}<p class="small" style="color:var(--ink2);max-width:46ch">{{ g.note | mdInline | safe }}</p>{% endif %}
 </div>
@@ -44,7 +44,7 @@ permalink: /portfolio/
 <div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
 {%- asyncEach p in cms.projects %}
 {%- set hidden = p.gated and not s.publish_skin %}
-<article class="proj proj--dark{% if hidden %} proj--nocover{% endif %}">
+<article class="rv proj proj--dark{% if hidden %} proj--nocover{% endif %}">
 {%- if hidden %}
 {#- skin is unpublished (see CLAUDE.md §13): named, no images, on request. -#}
 <div class="proj-blank" aria-hidden="true"></div>

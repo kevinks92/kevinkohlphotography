@@ -19,8 +19,8 @@ permalink: /services/
 {%- asyncEach c in sv.categories %}
 <article class="cat" id="{{ c.id }}"{% if loop.first %} style="border-top:1.5px solid var(--ink)"{% endif %}>
 <div class="g24 cat-grid" style="align-items:center;gap:40px 24px">
-<div class="cat-img" style="grid-column:1 / span 10">{% plate c.image, { cls: "pr", span: 10, eager: loop.first } %}</div>
-<div style="grid-column:12 / span {{ 12 if c.represented else 9 }};display:flex;flex-direction:column;gap:14px">
+<div class="cat-img" style="grid-column:1 / span 10">{% plate c.image, { cls: "rv", span: 10, eager: loop.first } %}</div>
+<div class="rv" style="grid-column:12 / span {{ 12 if c.represented else 9 }};display:flex;flex-direction:column;gap:14px">
 <p class="label" style="color:var(--{{ 'clay' if c.represented else 'persimmon' }})">{{ c.label }}</p>
 <h2 class="d2">{{ c.title }}</h2>
 <div class="prose" style="color:var(--ink2)">{{ c.blurb | md | safe }}</div>
@@ -53,7 +53,7 @@ permalink: /services/
 </div>
 <div class="g24 thirds" style="gap:40px 24px">
 {%- for item in sv.how %}
-<div style="grid-column:{{ [1, 9, 17][loop.index0 % 3] }} / span 7;display:flex;flex-direction:column;gap:10px">
+<div class="rv" style="grid-column:{{ [1, 9, 17][loop.index0 % 3] }} / span 7;display:flex;flex-direction:column;gap:10px">
 <h3 class="d4" style="color:var(--paper)">{{ item.title }}</h3>
 <p class="small" style="color:rgba(255,255,255,.88)">{{ item.body }}</p>
 </div>
@@ -65,14 +65,14 @@ permalink: /services/
 {%- set pr = sv.prints %}
 <section class="wrap" style="padding-top:80px;padding-bottom:88px">
 <div class="g24" style="gap:40px 24px;align-items:center">
-<div style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:16px">
+<div class="rv" style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:16px">
 <p class="label" style="color:var(--ink2)">{{ pr.label }}</p>
 <h2 class="d2">{{ pr.heading }}</h2>
 <p style="color:var(--ink2)">{{ pr.body }}</p>
 {%- if pr.note %}<p class="small" style="color:var(--ink2)">{{ pr.note }}</p>{% endif %}
 <div style="padding-top:6px"><a class="btn b-ghost" href="/contact/?type=Prints">{{ pr.button or "Ask about prints" }}</a></div>
 </div>
-<div style="grid-column:14 / span 11">{% plate pr.image, { cls: "pr", span: 11 } %}</div>
+<div style="grid-column:14 / span 11">{% plate pr.image, { cls: "rv", span: 11 } %}</div>
 </div>
 </section>
 

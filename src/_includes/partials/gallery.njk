@@ -4,8 +4,8 @@
 <div class="g24 tight gallery">
 {%- asyncEach img in images %}
 {%- set sp = img.span or 12 %}
-<figure class="pr{% if sp >= 14 %} is-wide{% endif %}" style="--span:{{ sp }}">
-{% plate img, { eager: loop.index0 < (eagerCount or 0), span: sp } %}
+<figure class="rv{% if sp >= 14 %} is-wide{% endif %}" style="--span:{{ sp }}">
+{% plate img, { eager: loop.index0 < (eagerCount or 0), span: sp, link: true } %}
 {%- if img.caption %}<figcaption class="micro cap">{{ img.caption }}</figcaption>{% endif %}
 </figure>
 {%- endeach %}

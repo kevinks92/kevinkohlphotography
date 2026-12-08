@@ -116,7 +116,14 @@ module.exports = function (eleventyConfig) {
       decoding: opts.eager ? "auto" : "async",
       ...(opts.eager ? { fetchpriority: "high" } : {}),
     });
-    return `<div class="${cls}" data-ar="${arAttr}" style="${style}">${html}</div>`;
+    const plate = `<div class="${cls}" data-ar="${arAttr}" style="${style}">${html}</div>`;
+    if (!opts.link) return plate;
+    // Gallery photos open in the lightbox (site.js). Without JS the link
+    // simply opens the largest JPEG, uncropped. The lightbox reuses the
+    // <picture>'s own srcsets (already rewritten for the path prefix).
+    const big = (fmt) => metadata[fmt] && metadata[fmt][metadata[fmt].length - 1];
+    const j = big("jpeg");
+    return `<a class="lb" href="${j.url}" data-w="${j.width}" data-h="${j.height}" data-caption="${esc(img.caption || "")}" aria-label="View larger: ${esc(img.alt || "photograph")}">${plate}</a>`;
   });
 
   return {
