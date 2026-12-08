@@ -7,4 +7,7 @@ eleventyExcludeFromCollections: true
 {%- for p in ["/", "/services/", "/portfolio/", "/about/", "/contact/"] %}
 <url><loc>https://kevinkohl.com{{ p }}</loc></url>
 {%- endfor %}
+{%- for p in cms.projectPages %}
+<url><loc>https://kevinkohl.com/projects/{{ p.slug }}/</loc></url>
+{%- endfor %}
 </urlset>

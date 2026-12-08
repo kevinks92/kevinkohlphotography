@@ -57,10 +57,9 @@ permalink: /portfolio/
 </div>
 {%- if hidden %}
 <a class="btn b-ghost" href="/contact/?type=Something%20else">Ask to see it</a>
-{%- elif p.href %}
-<a class="btn b-ghost" href="{{ p.href }}">{{ p.link_text or "View" }}</a>
 {%- else %}
-<span class="micro" style="color:rgba(255,255,255,.72)">{{ p.link_text or "In progress" }}</span>
+{#- Each project has its own gallery page unless `Link` points elsewhere. -#}
+<a class="btn b-ghost" href="{{ p.href or ('/projects/' + p.slug + '/') }}">{{ p.link_text or "See the series" }}</a>
 {%- endif %}
 </article>
 {%- endeach %}

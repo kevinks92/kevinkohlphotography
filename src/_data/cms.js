@@ -25,7 +25,11 @@ module.exports = function () {
     const f = path.join(ROOT, `${name}.yml`);
     return fs.existsSync(f) ? readYaml(f) : {};
   };
+  const projects = readFolder("projects");
   return {
+    // Projects that get their own gallery page at /projects/<slug>/.
+    // Gated ones (skin) never do — see CLAUDE.md §13.
+    projectPages: projects.filter((p) => !p.gated),
     settings: one("settings"),
     home: one("home"),
     services: one("services"),
@@ -33,6 +37,6 @@ module.exports = function () {
     contact: one("contact"),
     skin: one("skin"),
     galleries: readFolder("galleries"),
-    projects: readFolder("projects"),
+    projects,
   };
 };

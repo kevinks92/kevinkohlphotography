@@ -297,14 +297,20 @@ collections:
       - { label: "Order", name: order, widget: number, value_type: int, default: 10 }
       - { label: "Blurb", name: blurb, widget: text }
       - { label: "Cover photograph", name: cover, widget: object, fields: *image_fields }
+      - { label: "Introduction", name: intro, widget: markdown, required: false,
+          hint: "Optional. Appears on the project's own page above the photographs." }
+      - { label: "Photographs", name: images, widget: list, required: false,
+          hint: "The project's gallery page, at /projects/<name>/. Widths in a row should add up to 24.",
+          summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}",
+          fields: *image_fields }
       - { label: "Link", name: href, widget: string, required: false,
-          hint: "Where the button goes. Empty shows the link text as a plain label (e.g. 'In progress')." }
-      - { label: "Link text", name: link_text, widget: string, required: false, default: "View" }
+          hint: "Leave empty to link to the project's own gallery page. Fill in only to send the button somewhere else (e.g. a film)." }
+      - { label: "Link text", name: link_text, widget: string, required: false, default: "See the series" }
       - label: "Gated"
         name: gated
         widget: boolean
         default: false
-        hint: "For skin. While 'Publish the skin page' is off, a gated project shows no cover and reads 'available on request'."
+        hint: "For skin. A gated project never gets a gallery page. While 'Publish the skin page' is off it shows no cover and reads 'available on request'."
 
   # ------------------------------------------------------------------- about
   - name: about
