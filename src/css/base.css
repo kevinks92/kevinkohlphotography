@@ -352,7 +352,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
    Hover never scales or crops a photograph (CLAUDE.md §2.1): it only lifts
    the brightness a touch.                                                 */
 
-.motion .rv{opacity:0;transform:translateY(14px);transition:opacity 620ms cubic-bezier(.16,.84,.26,1),transform 620ms cubic-bezier(.16,.84,.26,1);transition-delay:var(--rv-delay,0ms)}
+.motion .rv{
+  opacity:0;transform:translateY(10px);
+  transition:opacity 1100ms cubic-bezier(.25,.46,.45,.94),transform 1300ms cubic-bezier(.22,.61,.36,1);
+  transition-delay:var(--rv-delay,0ms);
+}
 .motion .rv.in{opacity:1;transform:none}
 
 @media (hover:hover) and (pointer:fine){
@@ -393,4 +397,17 @@ a.lb:focus-visible{outline-offset:4px}
 }
 @media (prefers-reduced-motion:reduce){
   .lbx,.lbx__stage img{transition:none}
+}
+
+/* --- Page transitions ------------------------------------------------------
+   Cross-document view transitions: a soft crossfade between pages. The
+   header is named so it holds still while the page beneath it changes.
+   Browsers without support just navigate normally. Off for reduced motion. */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  .site-head{view-transition-name:site-head}
+  ::view-transition-old(root),::view-transition-new(root){
+    animation-duration:420ms;animation-timing-function:cubic-bezier(.25,.46,.45,.94);
+  }
+  ::view-transition-group(site-head){animation-duration:0s}
 }

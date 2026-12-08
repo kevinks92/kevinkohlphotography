@@ -20,11 +20,11 @@
       var n = 0;
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
-        e.target.style.setProperty("--rv-delay", Math.min(n++, 5) * 80 + "ms");
+        e.target.style.setProperty("--rv-delay", Math.min(n++, 5) * 110 + "ms");
         e.target.classList.add("in");
         io.unobserve(e.target);
       });
-    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.08 });
+    }, { rootMargin: "0px 0px -4% 0px", threshold: 0.04 });
     document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
   }
 
