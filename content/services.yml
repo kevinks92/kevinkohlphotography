@@ -101,10 +101,10 @@ how:
     body: Pay the deposit to reserve your shoot on the calendar.
   - title: 3. Shoot consultation
     body: After booking, we'll set up a 30-minute consultation call to plan your shoot, talk about the process, and gather any references you may have.
-  - title: 4. Gallery reveal
-    body: Once your photos have been processed, I'll send the final invoice and we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are always included in the shoot fee.
-  - title: Shoot day
+  - title: 4. Shoot day
     body: This it! Arrive on location prepared to have fun, with all looks, accessories, and anything else agreed upon before the shoot. I'll work with you on posing and all other technical aspects to ensure a smooth, comfortable, hopefully empowering experience.
+  - title: 5. Gallery reveal
+    body: Once your photos have been processed, I'll send the final invoice and we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are always included in the shoot fee.
 prints:
   label: Prints & wall art
   heading: Photos belong in physical form.
