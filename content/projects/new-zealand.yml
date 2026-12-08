@@ -2,8 +2,8 @@ title: New Zealand
 order: 5
 blurb: Landscape work from both islands, made on foot over several weeks.
 cover:
-  src: ''
-  alt: Photograph to come
+  src: /images/uploads/new-zealand-07.jpg
+  alt: New Zealand landscape
   caption: ''
   span: 6
   ar: 3/2
@@ -13,51 +13,111 @@ link_text: View the whole series
 gated: false
 intro: ''
 images:
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 24
-  ar: 21/9
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 14
-  ar: 16/10
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 10
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
+  - src: /images/uploads/new-zealand-01.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 24
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-02.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-03.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-04.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-05.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-06.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-07.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-08.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-09.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-10.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-11.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-12.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-13.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-14.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-15.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-16.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-17.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/new-zealand-18.jpg
+    alt: New Zealand landscape
+    caption: ''
+    span: 12
+    ar: 2/3
+    pos: 50% 50%

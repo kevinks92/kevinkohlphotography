@@ -1,0 +1,353 @@
+title: Music & Editorial
+short_title: Music & Editorial
+order: 4
+note: Artists on stage, on set and on the record.
+images:
+  - src: /images/uploads/music-electroluxx-01.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-02.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-03.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-04.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-05.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-06.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-07.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-08.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-09.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-10.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-11.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-12.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-13.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-14.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-15.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-16.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-17.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-18.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-19.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-20.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-21.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-22.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-23.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-electroluxx-24.jpg
+    alt: BOY2K performing at Electroluxx
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-01.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-02.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-03.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-04.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-05.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-06.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-07.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-08.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-09.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-10.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-nyc-11.jpg
+    alt: BOY2K NYC Takeover party
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-ccr-01.jpg
+    alt: BOY2K DJ set with Christy Carlson Romano
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-ccr-02.jpg
+    alt: BOY2K DJ set with Christy Carlson Romano
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-ccr-03.jpg
+    alt: BOY2K DJ set with Christy Carlson Romano
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-01.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-02.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-03.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-04.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-05.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-06.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-07.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy-apocalypse-08.jpg
+    alt: Boy Apocalypse, I Speak To Angels
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-01.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-02.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-03.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-04.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-05.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-06.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-07.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-08.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-09.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-10.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 6
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-11.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/music-boy2k-cadillac-12.jpg
+    alt: BOY2K and Mo Hart with a white Cadillac convertible
+    caption: ''
+    span: 24
+    ar: 3/2
+    pos: 50% 50%

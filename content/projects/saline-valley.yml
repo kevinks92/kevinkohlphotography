@@ -2,8 +2,8 @@ title: Saline Valley
 order: 4
 blurb: A long way down a bad road, and worth it. Desert, hot springs and the people who keep going back.
 cover:
-  src: ''
-  alt: Photograph to come
+  src: /images/uploads/saline-07.jpg
+  alt: Portrait in Saline Valley
   caption: ''
   span: 6
   ar: 3/2
@@ -13,51 +13,201 @@ link_text: View the whole series
 gated: false
 intro: ''
 images:
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 24
-  ar: 21/9
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 14
-  ar: 16/10
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 10
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
+  - src: /images/uploads/saline-07.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 24
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/saline-01.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-02.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-03.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-04.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-05.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-06.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-08.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-09.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-10.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-11.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-12.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-13.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-14.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-15.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-16.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-17.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/saline-18.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/saline-19.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/saline-20.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-21.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-22.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-23.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-24.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-25.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-26.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-27.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-28.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-29.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-30.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-31.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-32.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/saline-33.jpg
+    alt: Portrait in Saline Valley
+    caption: ''
+    span: 12
+    ar: 2/3
+    pos: 50% 50%

@@ -1,41 +1,1529 @@
 title: Property & Architecture
 short_title: Property
-order: 4
+order: 5
 note: Represented by Lacey Wood Photography — [see service](/services/#property-architecture).
 images:
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-01.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
     span: 24
-    ar: 21/9
+    ar: 3/2
     pos: 50% 50%
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-02.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
     span: 12
     ar: 3/2
     pos: 50% 50%
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-03.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
     span: 12
     ar: 3/2
     pos: 50% 50%
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-04.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
-    span: 8
-    ar: 4/5
+    span: 16
+    ar: 3/2
     pos: 50% 50%
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-05.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
     span: 8
-    ar: 4/5
+    ar: 2/3
     pos: 50% 50%
-  - src: ''
-    alt: Photograph to come
+  - src: /images/uploads/property-commonwealth-06.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-07.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-08.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-09.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-10.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-11.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-12.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-13.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-14.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-15.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-16.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-17.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-18.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-19.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-20.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-21.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
     caption: ''
     span: 8
-    ar: 4/5
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-22.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-23.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-24.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-25.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-26.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-27.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-28.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-29.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-30.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-31.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-32.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-33.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-34.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-commonwealth-35.jpg
+    alt: Remodeled Spanish-style home in Los Angeles
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-01.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-02.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-03.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-04.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-05.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-06.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-07.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-08.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-09.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-10.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-11.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-12.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-13.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-14.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-15.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-16.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-17.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-18.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-19.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-20.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-21.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-maple-22.jpg
+    alt: Blue cottage with a landscaped garden
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-01.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-02.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-03.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-04.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-05.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-06.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-07.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-08.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-09.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-10.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-11.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-12.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-13.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-14.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-15.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-16.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-17.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-18.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-19.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-tamarisk-20.jpg
+    alt: Desert bungalow and courtyard
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-01.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-02.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-03.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-04.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-05.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-06.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-07.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-08.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-09.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-10.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-11.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-12.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-13.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-14.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-15.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-16.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-17.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-18.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-19.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-sierra-madre-20.jpg
+    alt: Remodeled kitchen and bathroom
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-01.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-02.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-03.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-04.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-05.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-06.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-07.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-08.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-09.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-10.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-11.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-12.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-13.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-14.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-15.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-coburn-16.jpg
+    alt: Remodeled kitchen with a tiled range alcove
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-01.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-02.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-03.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-04.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-05.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-06.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-07.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-08.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-09.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-holliston-10.jpg
+    alt: Wallpapered bathroom and bedroom nook
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-01.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-02.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-03.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-04.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-05.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-06.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-07.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-08.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-09.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-10.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-11.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-12.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-13.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-14.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-15.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-16.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-17.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-18.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-19.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-20.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-21.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-22.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-23.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-24.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-25.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-26.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-27.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-28.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-29.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-30.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-31.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-32.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-33.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-34.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-35.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-36.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-37.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-38.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-39.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-40.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-41.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-42.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-43.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-44.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-45.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-46.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-47.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-48.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-49.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-morrison-50.jpg
+    alt: Modern home with an open-plan interior
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-01.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-02.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-03.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-04.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-05.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-06.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-07.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-08.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-09.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-10.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-11.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-12.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-13.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-14.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-15.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-16.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-17.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-18.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-19.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-20.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-21.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-22.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-23.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-24.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-25.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-26.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-27.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-28.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-29.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-30.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-31.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-32.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-33.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-34.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-35.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-36.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-37.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-38.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-39.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-agnes-40.jpg
+    alt: Spanish bungalow, interiors and garden
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-01.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-02.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-03.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-04.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-05.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-06.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-07.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-08.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-09.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-10.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-11.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-12.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-13.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-14.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-15.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-16.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-17.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-18.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-19.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-higuera-20.jpg
+    alt: Contemporary home with a rooftop deck
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-01.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-02.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 8
+    ar: 2/3
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-03.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 16
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-04.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-05.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-06.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-07.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-08.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-09.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-10.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-hydration-room-11.jpg
+    alt: Hydration Room wellness lounge, Fullerton
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-01.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-02.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-03.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-04.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-05.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-06.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-07.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-08.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-09.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
+    pos: 50% 50%
+  - src: /images/uploads/property-weho-aerial-10.jpg
+    alt: Aerial view over West Hollywood
+    caption: ''
+    span: 12
+    ar: 16/10
     pos: 50% 50%

@@ -9,12 +9,13 @@ const { HtmlBasePlugin } = require("@11ty/eleventy");
 
 const md = markdownIt({ html: false, linkify: false, typographer: false });
 
-// Image derivatives. The build emits AVIF + WebP + JPEG at these widths
+// Image derivatives. The build emits AVIF + JPEG (WebP dropped to keep the
+// published site under the 1 GB Pages limit; every current browser takes AVIF) at these widths
 // (never wider than the upload itself). Output goes straight into _site/img,
 // which the deploy workflow caches between runs so unchanged photos are not
 // reprocessed on every build.
 const WIDTHS = [480, 800, 1200, 1800, 2400];
-const FORMATS = ["avif", "webp", "jpeg"];
+const FORMATS = ["avif", "jpeg"];
 const UPLOADS_PUBLIC = "/images/uploads/";
 
 // The content area is 1360px wide minus 48px padding each side = 1264px.
