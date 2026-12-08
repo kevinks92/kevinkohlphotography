@@ -105,10 +105,26 @@ collections:
         label: "Home"
         file: "content/home.yml"
         fields:
+          - label: "Gallery source"
+            name: gallery_source
+            widget: select
+            default: picked
+            options:
+              - { label: "Photos picked below (automatic layout)", value: picked }
+              - { label: "Everything in the 'home' folder in Assets (automatic layout)", value: folder }
+              - { label: "Custom list (set each photo's width and shape)", value: list }
+            hint: "Automatic layout shows every photo whole at its true shape and arranges them in rows of one to three."
+          - label: "Home photos"
+            name: home_photos
+            widget: image
+            multiple: true
+            required: false
+            hint: "Pick any photos you've already uploaded — select several at once — and drag to reorder. Used when Gallery source is 'Photos picked below'."
           - label: "Gallery"
             name: gallery
             widget: list
-            hint: "In order, left to right, top to bottom. Widths in a row should add up to 24."
+            required: false
+            hint: "Only used when Gallery source is 'Custom list' (or while the other sources are empty). In order, left to right, top to bottom. Widths in a row should add up to 24."
             summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}"
             fields: &image_fields
               - label: "Photograph"
