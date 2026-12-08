@@ -108,8 +108,8 @@ gallery:
     ar: 16/10
     pos: 50% 50%
 quotes_label: In their words
-featured_testimonials: []
 quotes_heading: What is it like to be photographed by Kevin?
+featured_testimonials: []
 quotes:
   - quote: '[Two sentences from a client, in their own words.]'
     name: '[Name]'
@@ -134,9 +134,9 @@ credentials:
   - FAA Part 107 certified
   - Liability insured, COI on request
 routes:
-  - label: Direct
+  - label: Book with me
     heading: Portraits, couples, families & events
-    blurb: Booked with me. A flat price comes back inside one business day, usually the same afternoon.
+    blurb: Inquire to receive a pricing quote.
     buttons:
       - text: Services
         href: /services/
