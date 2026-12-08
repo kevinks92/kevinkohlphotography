@@ -72,12 +72,13 @@ permalink: /services/
 <p class="label" style="color:var(--ochre-light)">{{ sv.how_label }}</p>
 <h2 class="d2" style="color:var(--paper);max-width:22ch">{{ sv.how_heading }}</h2>
 </div>
-{#- Four items (or a multiple of four) sit four across; otherwise three.
-    Below 900px every grid stacks top to bottom. -#}
-{%- set four = (sv.how.length % 4 == 0) -%}
-<div class="g24 thirds" style="gap:40px 24px">
+{#- Up to five steps sit in one row on desktop; more wrap into rows of
+    four (multiples of four) or three. Narrower screens wrap, then stack. -#}
+{%- set n = sv.how.length -%}
+{%- set cols = n if n <= 5 else (4 if n % 4 == 0 else 3) -%}
+<div class="how-row" style="--n:{{ cols }}">
 {%- for item in sv.how %}
-<div class="rv" style="grid-column:{% if four %}{{ [1, 7, 13, 19][loop.index0 % 4] }} / span 6{% else %}{{ [1, 9, 17][loop.index0 % 3] }} / span 7{% endif %};display:flex;flex-direction:column;gap:10px">
+<div class="rv" style="display:flex;flex-direction:column;gap:10px">
 <h3 class="d4" style="color:var(--paper)">{{ item.title }}</h3>
 <p class="small" style="color:rgba(255,255,255,.88)">{{ item.body }}</p>
 </div>

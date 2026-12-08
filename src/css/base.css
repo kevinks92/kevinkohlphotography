@@ -453,3 +453,8 @@ html{scroll-padding-top:96px}
 .addons li:last-child{border-bottom:1px solid var(--rule)}
 .addons li .d4{font-family:Jost,system-ui,sans-serif;font-weight:500}
 .addons__price{font-size:22px;line-height:1.2;white-space:nowrap}
+
+/* Services: "how it works" steps — one row of up to five on desktop */
+.how-row{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:40px 28px}
+@media (max-width:1100px){.how-row{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
+@media (max-width:700px){.how-row{grid-template-columns:minmax(0,1fr)}}
