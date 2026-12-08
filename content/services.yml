@@ -72,14 +72,14 @@ categories:
 how_label: THE PROCESS
 how_heading: How booking, shooting, and delivery work
 how:
-  - title: The quote
+  - title: 1. The quote
     body: Tell me the date, the place and what the pictures are for. I'll send pricing, or work with you to create a custom quote.
-  - title: Holding the date
+  - title: 2. Reserving the date
     body: Pay the deposit to reserve your shoot on the calendar.
-  - title: Shoot consultation
+  - title: 3. Shoot consultation
     body: After booking, we'll set up a 30-minute consultation call to plan your shoot, talk about the process, and gather any references you may have.
-  - title: Gallery reveal
-    body: Once your photos have been processed, I'll send the final invoice and we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are included in the shoot fee.
+  - title: 4. Gallery reveal
+    body: Once your photos have been processed, I'll send the final invoice and we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are always included in the shoot fee.
 prints:
   label: Prints & wall art
   heading: Photos belong in physical form.
