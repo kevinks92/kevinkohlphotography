@@ -1,14 +1,14 @@
 name: Kevin Kohl
-eyebrow: "Portrait, interiors & architectural photography · Los Angeles"
-description: "Portrait, interiors and architectural photography. Culver City, Los Angeles, and on location."
-email: "[booking@yourdomain.com]"
-phone: "[your business line]"
-instagram: ""
-city: "Culver City, Los Angeles, and on location"
-address: "[street address]"
-locality: "Culver City, CA [zip]"
-form_endpoint: ""
-agency_line: "Property & architecture through Lacey Wood Photography"
-agency_url: ""
+eyebrow: Portrait, family & architectural photography · Southern California
+description: Portrait, interiors and architectural photography. Los Angeles, and on location.
+email: kevinkohlphotography@gmail.com
+phone: '[your business line]'
+instagram: http://www.instagram.com/kevinpresently
+city: Los Angeles, and on location
+address: ''
+locality: Culver City, CA
+form_endpoint: ''
+agency_line: Property & Architecture represented by Lacey Wood Photography
+agency_url: https://laceywoodphoto.com/contact
 show_projects: true
 publish_skin: false
