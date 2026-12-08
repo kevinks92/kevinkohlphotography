@@ -1,155 +1,155 @@
 gallery:
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 14
-  ar: 16/10
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 10
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 24
-  ar: 21/9
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 9
-  ar: 3/4
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 15
-  ar: 3/2
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 12
-  ar: 3/2
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 15
-  ar: 16/10
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 9
-  ar: 3/4
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: '1'
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: '1'
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 8
-  ar: '1'
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 24
-  ar: 21/9
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 10
-  ar: 4/5
-  pos: 50% 50%
-- src: ''
-  alt: Photograph to come
-  caption: ''
-  span: 14
-  ar: 16/10
-  pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 14
+    ar: 16/10
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 10
+    ar: 4/5
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: 4/5
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: 4/5
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: 4/5
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 24
+    ar: 21/9
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 9
+    ar: 3/4
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 15
+    ar: 3/2
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 12
+    ar: 3/2
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 15
+    ar: 16/10
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 9
+    ar: 3/4
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 8
+    ar: '1'
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 24
+    ar: 21/9
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 10
+    ar: 4/5
+    pos: 50% 50%
+  - src: ''
+    alt: Photograph to come
+    caption: ''
+    span: 14
+    ar: 16/10
+    pos: 50% 50%
 quotes_label: In their words
 quotes_heading: What it is like to be photographed.
 quotes:
-- quote: '[Two sentences from a client, in their own words.]'
-  name: '[Name]'
-  role: '[Role or city]'
-- quote: '[Two sentences from a client, in their own words.]'
-  name: '[Name]'
-  role: '[Role or city]'
-- quote: '[Two sentences from a client, in their own words.]'
-  name: '[Name]'
-  role: '[Role or city]'
+  - quote: '[Two sentences from a client, in their own words.]'
+    name: '[Name]'
+    role: '[Role or city]'
+  - quote: '[Two sentences from a client, in their own words.]'
+    name: '[Name]'
+    role: '[Role or city]'
+  - quote: '[Two sentences from a client, in their own words.]'
+    name: '[Name]'
+    role: '[Role or city]'
 clients:
-- '[CLIENT]'
-- '[CLIENT]'
-- '[CLIENT]'
-- '[CLIENT]'
+  - '[CLIENT]'
+  - '[CLIENT]'
+  - '[CLIENT]'
+  - '[CLIENT]'
 publications:
-- '[PUBLICATION]'
-- '[PUBLICATION]'
-- '[PUBLICATION]'
+  - '[PUBLICATION]'
+  - '[PUBLICATION]'
+  - '[PUBLICATION]'
 credentials:
-- PPA member
-- FAA Part 107 certified
-- Liability insured, COI on request
+  - PPA member
+  - FAA Part 107 certified
+  - Liability insured, COI on request
 routes:
-- label: Direct
-  heading: Portraits, couples, families & events
-  blurb: Booked with me. A flat price comes back inside one business day, usually the same afternoon.
-  buttons:
-  - text: Services
-    href: /services/
-    style: ink
-  - text: Inquire
-    href: /contact/
-    style: ghost
-- label: Represented
-  heading: Property & architecture
-  blurb: Produced through Lacey Wood Photography, who handle scheduling, editing and billing. Same photographer, with a producer and an edit team behind the job.
-  buttons:
-  - text: Book through Lacey Wood
-    href: /services/#property-architecture
-    style: ghost
+  - label: Direct
+    heading: Portraits, couples, families & events
+    blurb: Booked with me. A flat price comes back inside one business day, usually the same afternoon.
+    buttons:
+      - text: Services
+        href: /services/
+        style: ink
+      - text: Inquire
+        href: /contact/
+        style: ghost
+  - label: Represented
+    heading: Property & Architecture
+    blurb: All of my property work is represented by Lacey Wood Photography, who handles scheduling, processing, and billing. My work, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
+    buttons:
+      - text: Book through Lacey Wood Photography
+        href: http://laceywoodphoto.com
+        style: ghost
 cta:
   heading: Books are open.
-  body: Tell me the date, the place and what the pictures are for. A price inside one business day.
+  body: Tell me the date, place, and what the photos are for. I'd love to work with you.
