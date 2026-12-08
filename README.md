@@ -56,8 +56,8 @@ signed-off boards for reference (not published).
 
 ## First deploy
 
-1. Push this repo to GitHub as `kevinks92/kevinkohlphotography` (if you use another
-   name, change `backend.repo` in `src/admin/config.yml`).
+1. The repo is `kevinks92/kevinkohlphotography`. If it is ever renamed, change
+   `backend.repo` in `src/admin/config.yml` to match.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. The *Deploy to GitHub Pages* workflow runs; the site appears at
    `https://kevinks92.github.io/kevinkohlphotography/`. Check it there first.

@@ -25,7 +25,7 @@ uploads photographs into each section without touching code or Git.
 The design is finished and signed off. This is a port and a plumbing job, not
 a redesign. Read §2 before changing anything visual.
 
-Target repo: `kevinks92/<repo>` (GitHub user is **kevinks92**).
+Target repo: `kevinks92/kevinkohlphotography` (GitHub user is **kevinks92**).
 Target domain: **kevinkohl.com**, currently on Squarespace — see §12 for the
 cutover, and do not let anyone cancel Squarespace before the new site resolves.
 
