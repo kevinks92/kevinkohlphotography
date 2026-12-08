@@ -69,25 +69,25 @@ categories:
       - text: Book through Lacey Wood Photography
         href: https://laceywoodphoto.com/contact
         style: ghost
-how_label: The fine print, in plain language
-how_heading: How booking actually works.
+how_label: PROCESS
+how_heading: How booking works
 how:
   - title: The quote
-    body: Tell me the date, the place and what the pictures are for. A flat price comes back inside one business day, usually the same afternoon.
+    body: Tell me the date, the place and what the pictures are for. I'll send pricing, or work with you to create a custom quote.
   - title: Holding the date
-    body: A retainer books it and comes off the total. Until it lands the date stays open to anyone else who asks.
-  - title: Moving the date
-    body: Move it once at no charge with a week's notice. Weather moves are always free, because neither of us controls the light.
+    body: Pay the deposit to reserve your shoot on the calendar.
+  - title: Shoot consultation
+    body: After booking, we can set up an optional 30-minute consultation call to plan your shoot, talk about the process, and gather any references you may have.
+  - title: Reschedule
+    body: Move your shoot once at no charge with at least 48 hours notice. Weather moves are always free.
   - title: Travel
-    body: Anywhere within 25 miles of Culver City is included. Beyond that it is quoted per mile, with a day rate and lodging past a two-hour drive.
-  - title: What you get, and what I keep
-    body: You get a licence to use the pictures for what we agreed. I keep the copyright, which is how every photographer works and why the fee is what it is.
-  - title: Business use
-    body: If the pictures will run advertising, packaging or a campaign, that is licensed on top of the shoot fee and priced on where and how long they run.
+    body: Anywhere within 25 miles of Culver City is included. Beyond that it is quoted per mile, with a day rate and/or lodging past a three-hour drive.
+  - title: Licensing the photos
+    body: Most shoots include a license for personal use, if you'd like to use your photos for commercial purposes that will be quoted separately.
 prints:
-  label: Prints & wall art
-  heading: Pictures belong on a wall.
-  body: Archival pigment prints, made locally and inspected by hand before they ship. Sizes from 8 × 10 up to a signed 30 × 40 fine-art edition, with framing quoted alongside.
+  label: Gallery reveal
+  heading: The moment you've been waiting for!
+  body: After your shoot and once your photos have been processed, we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are included in the shoot fee.
   note: Prints start at $95. Session clients choose theirs at a viewing once the gallery is ready.
   button: Ask about prints
   image:
