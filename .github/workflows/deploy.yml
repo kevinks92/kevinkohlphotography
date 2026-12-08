@@ -19,9 +19,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # A cold build of ~450 photos takes ~20 min (AVIF is slow); later builds
+    # A cold build of ~450 photos can take a while (AVIF is slow); later builds
     # reuse the cached derivatives and take a minute or two.
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 

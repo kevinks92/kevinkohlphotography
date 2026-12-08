@@ -105,7 +105,9 @@ module.exports = function (eleventyConfig) {
       urlPath: "/img/",
       sharpJpegOptions: { quality: 80, progressive: true, mozjpeg: true },
       sharpWebpOptions: { quality: 78 },
-      sharpAvifOptions: { quality: 55 },
+      // effort 2 encodes ~7x faster than the default 4 for ~10% larger files;
+      // at effort 4 a cold build of ~450 photos ran past an hour on Actions.
+      sharpAvifOptions: { quality: 55, effort: 2 },
       filenameFormat: (id, srcPath, width, format) =>
         `${path.basename(srcPath, path.extname(srcPath)).replace(/[^a-z0-9_-]+/gi, "-").toLowerCase()}-${id}-${width}.${format}`,
     });
