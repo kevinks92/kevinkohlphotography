@@ -16,6 +16,25 @@ section: home
 </div>
 </section>
 
+<section style="background:var(--sand)">
+<div class="wrap" style="padding-top:80px;padding-bottom:88px">
+<div class="g24" style="gap:40px 24px">
+{%- for r in h.routes %}
+<div class="rv" style="grid-column:{{ [1, 14][loop.index0] }} / span 11;display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--rule);padding-top:26px">
+<p class="label" style="color:var(--{{ 'persimmon' if loop.first else 'clay' }})">{{ r.label }}</p>
+<h3 class="d3">{{ r.heading }}</h3>
+<p class="small" style="color:var(--ink2)">{{ r.blurb }}</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
+{%- for b in r.buttons %}
+<a class="btn b-{{ b.style or 'ghost' }}" href="{{ b.href }}">{{ b.text }}</a>
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+
 <section class="on-dark" style="background:var(--moss);color:var(--paper)">
 <div class="wrap" style="padding-top:92px;padding-bottom:96px">
 <div style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;margin-bottom:56px">
@@ -44,24 +63,6 @@ section: home
 </div>
 </section>
 
-<section style="background:var(--sand)">
-<div class="wrap" style="padding-top:80px;padding-bottom:88px">
-<div class="g24" style="gap:40px 24px">
-{%- for r in h.routes %}
-<div class="rv" style="grid-column:{{ [1, 14][loop.index0] }} / span 11;display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--rule);padding-top:26px">
-<p class="label" style="color:var(--{{ 'persimmon' if loop.first else 'clay' }})">{{ r.label }}</p>
-<h3 class="d3">{{ r.heading }}</h3>
-<p class="small" style="color:var(--ink2)">{{ r.blurb }}</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
-{%- for b in r.buttons %}
-<a class="btn b-{{ b.style or 'ghost' }}" href="{{ b.href }}">{{ b.text }}</a>
-{%- endfor %}
-</div>
-</div>
-{%- endfor %}
-</div>
-</div>
-</section>
 
 {%- set cta = h.cta %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = true %}{% set maxch = 17 %}{% set showContact = true %}
 {% include "partials/cta.njk" %}
