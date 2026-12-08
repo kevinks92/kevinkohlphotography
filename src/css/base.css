@@ -430,3 +430,20 @@ a.lb:focus-visible{outline-offset:4px}
 @media (hover:hover) and (pointer:fine){
   .proj-cover:hover .plate img,.proj-cover:focus-visible .plate img{filter:brightness(1.06)}
 }
+
+/* --- Sticky header -------------------------------------------------------
+   The header holds at the top while the page scrolls. Once scrolled, it
+   tightens slightly and gains a soft shadow (site.js adds .is-scrolled).
+   Anchor jumps (#projects, #share…) land below it.                        */
+html{scroll-padding-top:96px}
+.site-head{position:sticky;top:0;z-index:50;transition:box-shadow 300ms ease}
+.site-head__in{transition:padding 300ms cubic-bezier(.2,.7,.2,1)}
+.wordmark{transition:font-size 300ms cubic-bezier(.2,.7,.2,1)}
+.site-head.is-scrolled{box-shadow:0 1px 0 rgba(255,255,255,.06),0 8px 24px rgba(26,26,23,.14)}
+.site-head.is-scrolled .site-head__in{padding-top:12px;padding-bottom:12px}
+@media (min-width:1241px){.site-head.is-scrolled .wordmark{font-size:34px}}
+@media (max-width:700px){
+  html{scroll-padding-top:80px}
+  .site-head.is-scrolled .site-head__in{padding-top:10px;padding-bottom:10px}
+  .js .nav.is-open{max-height:calc(100vh - 70px);overflow-y:auto}
+}

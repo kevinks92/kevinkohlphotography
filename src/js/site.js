@@ -12,6 +12,14 @@
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Sticky header: tighten once the page has scrolled.
+  var head = document.querySelector(".site-head");
+  if (head) {
+    var onScroll = function () { head.classList.toggle("is-scrolled", window.scrollY > 24); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
   // Fade-and-rise on scroll, with a short stagger for things that arrive
   // together (a row of gallery photos). Off under reduced motion.
   if (!reduce && "IntersectionObserver" in window) {
