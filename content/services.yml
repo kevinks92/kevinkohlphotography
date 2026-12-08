@@ -69,6 +69,29 @@ categories:
       - text: Book through Lacey Wood Photography
         href: https://laceywoodphoto.com/contact
         style: ghost
+addons:
+  label: Add-ons
+  heading: Add-on services
+  intro: Added to any direct booking. Pick them when you inquire, or add them later.
+  items:
+    - name: Hair & makeup
+      description: A professional stylist on set for the session.
+      price: '[$—]'
+    - name: Additional look
+      description: An extra outfit or setup within the same session.
+      price: '[$—]'
+    - name: Extra hour
+      description: More time on location or in the studio.
+      price: '[$—]'
+    - name: Second shooter
+      description: A second photographer for events and larger groups.
+      price: '[$—]'
+    - name: Rush delivery
+      description: Your edited gallery within 48 hours.
+      price: '[$—]'
+    - name: Team headshot day
+      description: Consistent headshots for a whole team, on site.
+      price: '[$—]'
 how_label: PORTRAIT SHOOT PROCESS
 how_heading: How booking and delivery work
 how:

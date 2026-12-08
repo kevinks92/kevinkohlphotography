@@ -248,6 +248,24 @@ collections:
                   - { label: "Link", name: href, widget: string, required: false }
                   - { label: "Style", name: style, widget: select, options: [ink, ghost], default: ghost }
 
+          - label: "Add-on services"
+            name: addons
+            widget: object
+            required: false
+            fields:
+              - { label: "Label", name: label, widget: string, default: "Add-ons" }
+              - { label: "Heading", name: heading, widget: string, default: "Add-on services" }
+              - { label: "Intro", name: intro, widget: text, required: false }
+              - label: "Add-ons"
+                name: items
+                widget: list
+                summary: "{{fields.name}} — {{fields.price}}"
+                hint: "Shown below the last booking category. Remove them all to hide the section."
+                fields:
+                  - { label: "Name", name: name, widget: string }
+                  - { label: "Description", name: description, widget: string, required: false }
+                  - { label: "Price", name: price, widget: string, required: false, hint: "e.g. $150, or 'from $150'. Empty hides the price." }
+
           - { label: "How-it-works label", name: how_label, widget: string }
           - { label: "How-it-works heading", name: how_heading, widget: string }
           - label: "How booking works"

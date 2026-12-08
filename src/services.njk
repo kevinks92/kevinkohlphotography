@@ -43,6 +43,27 @@ permalink: /services/
 </div>
 </article>
 {%- endeach %}
+
+{%- set ad = sv.addons %}
+{%- if ad and ad.items and ad.items.length %}
+<article class="cat" id="add-ons">
+<div class="g24" style="gap:32px 24px;align-items:start">
+<div class="rv" style="grid-column:1 / span 10;display:flex;flex-direction:column;gap:14px">
+<p class="label" style="color:var(--persimmon)">{{ ad.label }}</p>
+<h2 class="d2">{{ ad.heading }}</h2>
+{%- if ad.intro %}<p style="color:var(--ink2)">{{ ad.intro }}</p>{% endif %}
+</div>
+<ul class="rv addons" style="grid-column:12 / span 13">
+{%- for it in ad.items %}
+<li>
+<div><p class="d4">{{ it.name }}</p>{% if it.description %}<p class="small" style="color:var(--ink2)">{{ it.description }}</p>{% endif %}</div>
+{%- if it.price %}<p class="disp addons__price">{{ it.price }}</p>{% endif %}
+</li>
+{%- endfor %}
+</ul>
+</div>
+</article>
+{%- endif %}
 </section>
 
 <section class="on-dark" style="background:var(--moss);color:var(--paper)">

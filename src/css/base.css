@@ -447,3 +447,9 @@ html{scroll-padding-top:96px}
   .site-head.is-scrolled .site-head__in{padding-top:10px;padding-bottom:10px}
   .js .nav.is-open{max-height:calc(100vh - 70px);overflow-y:auto}
 }
+
+/* Services: add-on services list */
+.addons li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0;border-top:1px solid var(--rule)}
+.addons li:last-child{border-bottom:1px solid var(--rule)}
+.addons li .d4{font-family:Jost,system-ui,sans-serif;font-weight:500}
+.addons__price{font-size:22px;line-height:1.2;white-space:nowrap}
