@@ -92,7 +92,7 @@ addons:
     - name: Team headshot day
       description: Consistent headshots for a whole team, on site.
       price: '[$—]'
-how_label: PORTRAIT SHOOT PROCESS
+how_label: The process for portrait, couples, family, and maternity shoots
 how_heading: How booking and delivery work
 how:
   - title: 1. The quote
