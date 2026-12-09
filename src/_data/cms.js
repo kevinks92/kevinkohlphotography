@@ -156,6 +156,44 @@ async function mirrorFolder(entry, metaByName) {
   ];
 }
 
+// --- Justified rows ----------------------------------------------------------
+// Auto-laid-out galleries (Home picks/folder, Portfolio selections) are set in
+// rows of equal height, filling the width exactly: every photo whole at its
+// true shape, verticals and horizontals the same height within a row, and
+// every row about the same height. A row takes photos until their combined
+// shape is closest to TARGET (width ÷ row height); panoramas get a row of
+// their own. A short last row is not stretched (see `fill`).
+const TARGET = 3.1;
+function toRows(items) {
+  const ratio = (it) => {
+    const [a, b] = String(it.ar || "3/2").split("/").map(Number);
+    return a > 0 && b > 0 ? a / b : 1.5;
+  };
+  const rows = [];
+  let row = [], sum = 0;
+  const flush = () => { if (row.length) rows.push({ items: row, sum }); row = []; sum = 0; };
+  for (const it of items) {
+    const r = ratio(it);
+    if (r >= 2.2) { flush(); rows.push({ items: [{ ...it, r }], sum: r }); continue; }
+    // Close the row before this photo if that lands nearer the target.
+    if (row.length && Math.abs(TARGET - sum) <= Math.abs(TARGET - (sum + r)) && sum + r > TARGET) flush();
+    row.push({ ...it, r });
+    sum += r;
+    if (sum >= TARGET) flush();
+  }
+  flush();
+  return rows.map((rw, i) => {
+    const last = i === rows.length - 1;
+    // Unstretched last row: pad with empty space so it keeps a normal height.
+    const fill = last && rw.sum < TARGET * 0.75 ? +(TARGET - rw.sum).toFixed(3) : 0;
+    const total = rw.sum + fill;
+    return {
+      fill,
+      items: rw.items.map((it) => ({ ...it, r: +it.r.toFixed(4), span: Math.max(3, Math.round((24 * it.r) / total)) })),
+    };
+  });
+}
+
 function homeFolderFiles() {
   if (!fs.existsSync(HOME_DIR)) return [];
   return fs
@@ -205,6 +243,7 @@ module.exports = async function () {
   let homeGallery = [];
   if (source === "picked") homeGallery = await autoLayout(home.home_photos || []);
   else if (source === "folder") homeGallery = await autoLayout(homeFolderFiles());
+  const homeRows = homeGallery.length ? toRows(homeGallery) : null;
   if (!homeGallery.length) homeGallery = home.gallery || [];
   // Portfolio sections: the Portfolio page shows a selection (picked in
   // /admin, else the first PREVIEW_COUNT photos), laid out automatically.
@@ -227,10 +266,12 @@ module.exports = async function () {
       return k ? { ...p, alt: k.alt || p.alt, caption: k.caption || "", pos: k.pos || p.pos } : p;
     });
     if (!preview.length) preview = (g.images || []).slice(0, PREVIEW_COUNT);
-    galleries.push({ ...g, preview, hasMore: all.length > preview.length });
+    const previewRows = preview.some((p) => p.src) ? toRows(preview) : null;
+    galleries.push({ ...g, preview, previewRows, hasMore: all.length > preview.length });
   }
   return {
     homeGallery,
+    homeRows,
     // Projects that get their own gallery page at /projects/<slug>/.
     // Gated ones (skin) never do — see CLAUDE.md §13.
     projectPages: projects.filter((p) => !p.gated),
