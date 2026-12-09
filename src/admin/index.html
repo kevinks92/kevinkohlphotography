@@ -7,6 +7,61 @@
 <title>Kevin Kohl · Site admin</title>
 <!-- Versioned so a fresh deploy's settings show up without waiting out the cache. -->
 <link href="config.yml?v={{ build }}" type="application/yaml" rel="cms-config-url">
+<style>
+  /* Photo pickers with several photos (Home photos, Portfolio selection):
+     Sveltia lists each as a full-width row with a 120px preview, which
+     means a lot of scrolling. Show them as a grid of small square tiles
+     instead. Drag a tile onto another to reorder (drop on its top half to
+     go before it, bottom half to go after), or use the arrows. */
+  .item-list:has(> div > .filled.sortable) {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+    gap: 8px !important;
+  }
+  .item-list > div > .filled.sortable {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    height: 100%;
+    margin: 0 !important;
+  }
+  .item-list > div > .filled.sortable > .reorder-controls {
+    flex-direction: row !important;
+    width: auto !important;
+    height: 26px;
+    gap: 2px !important;
+  }
+  .item-list > div > .filled.sortable > .preview {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-width: 0 0 1px 0 !important;
+  }
+  .item-list > div > .filled.sortable > .preview img {
+    object-fit: contain;
+  }
+  .item-list > div > .filled.sortable > div:last-child {
+    padding: 2px 4px 4px;
+    font-size: 11px;
+  }
+  .item-list > div > .filled.sortable .path {
+    font-size: 11px !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .item-list > div > .filled.sortable .sui.button.tertiary.small {
+    font-size: 11px;
+    padding: 0 4px;
+    min-height: 22px;
+  }
+  .item-list > div > .filled.sortable > div:last-child > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+</style>
 </head>
 <body>
 <!-- Sveltia CMS. Reads ./config.yml. Sign in with a fine-grained GitHub

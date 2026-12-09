@@ -50,12 +50,32 @@ const UPLOADS = path.join(__dirname, "..", "images", "uploads");
 // Lay out a list of uploaded photos (public paths like /images/uploads/x.jpg)
 // automatically: rows of 1–3, each photo's width proportional to its own
 // shape, so every one shows whole at its true aspect ratio.
+// Every upload by file name, so a picked photo that has since been moved to
+// another folder in Assets is still found.
+let uploadIndex;
+function findUpload(rel) {
+  if (fs.existsSync(path.join(UPLOADS, rel))) return rel;
+  if (!uploadIndex) {
+    uploadIndex = {};
+    const walk = (d) => {
+      for (const f of fs.readdirSync(path.join(UPLOADS, d), { withFileTypes: true })) {
+        const r = d ? `${d}/${f.name}` : f.name;
+        if (f.isDirectory()) walk(r);
+        else if (!(f.name in uploadIndex)) uploadIndex[f.name] = r;
+      }
+    };
+    walk("");
+  }
+  return uploadIndex[path.basename(rel)] || rel;
+}
+
 async function autoLayout(srcs) {
   const sharp = require("sharp");
   const photos = [];
   for (const src of srcs) {
-    const rel = String(src || "").replace(/^\/?images\/uploads\//, "");
+    let rel = String(src || "").replace(/^\/?images\/uploads\//, "");
     if (!rel) continue;
+    rel = findUpload(rel);
     try {
       const m = await sharp(path.join(UPLOADS, rel)).metadata();
       // EXIF orientations 5–8 are rotated 90°: swap width and height.
@@ -96,6 +116,46 @@ async function autoLayout(srcs) {
   return out;
 }
 
+// --- Sections mirror their Assets folders -----------------------------------
+// Each portfolio section and project shows exactly the photos in its own
+// folder, src/images/uploads/<slug>/ (Assets → uploads → <slug> in /admin).
+// Upload into a folder and the photo joins that gallery; move it to another
+// folder and it moves gallery. Photos already in the entry's Photographs list
+// keep their order, alt text, caption, width and shape (looked up by file
+// name, so a moved photo keeps its alt text). Photos only in the folder come
+// after them, in filename order, laid out automatically at their true shape.
+// A section with no folder at all keeps using its list as before.
+function folderFiles(slug) {
+  const dir = path.join(UPLOADS, slug);
+  if (!slug || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return null;
+  return fs
+    .readdirSync(dir)
+    .filter((f) => !f.startsWith(".") && IMG_RE.test(f))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+}
+
+async function mirrorFolder(entry, metaByName) {
+  const files = folderFiles(entry.slug);
+  if (!files) return entry.images || [];
+  // An empty folder keeps the list's "photograph to come" placeholders.
+  if (!files.length) return (entry.images || []).filter((i) => i && !i.src);
+  const list = (entry.images || []).filter((i) => i && i.src);
+  const inFolder = new Set(files);
+  const base = `/images/uploads/${entry.slug}/`;
+  const listed = list
+    .filter((i) => inFolder.has(path.basename(i.src)))
+    .map((i) => ({ ...i, src: base + path.basename(i.src) }));
+  const seen = new Set(listed.map((i) => path.basename(i.src)));
+  const extra = await autoLayout(files.filter((f) => !seen.has(f)).map((f) => base + f));
+  return [
+    ...listed,
+    ...extra.map((p) => {
+      const m = metaByName[path.basename(p.src)];
+      return m ? { ...p, alt: m.alt || p.alt, caption: m.caption || "", pos: m.pos || p.pos } : p;
+    }),
+  ];
+}
+
 function homeFolderFiles() {
   if (!fs.existsSync(HOME_DIR)) return [];
   return fs
@@ -110,7 +170,23 @@ module.exports = async function () {
     const f = path.join(ROOT, `${name}.yml`);
     return fs.existsSync(f) ? readYaml(f) : {};
   };
+  const rawGalleries = readFolder("galleries");
   const projects = readFolder("projects");
+  // Alt text, captions and focal points by file name, from every list, so a
+  // photo moved to another section's folder keeps them.
+  const metaByName = {};
+  for (const e of [...rawGalleries, ...projects]) {
+    for (const i of e.images || []) if (i && i.src) metaByName[path.basename(i.src)] = i;
+  }
+  for (const pr of projects) {
+    if (pr.gated) continue;
+    pr.images = await mirrorFolder(pr, metaByName);
+    // A cover moved out of the folder falls back to the first photo.
+    const names = new Set(pr.images.map((i) => path.basename(i.src)));
+    if (folderFiles(pr.slug) && (!pr.cover?.src || !names.has(path.basename(pr.cover.src))) && pr.images[0]) {
+      pr.cover = { ...pr.images[0] };
+    }
+  }
   // Only testimonials Kevin has switched to Approved are ever published.
   const testimonials = readFolder("testimonials")
     .filter((t) => t.approved === true)
@@ -135,14 +211,19 @@ module.exports = async function () {
   // The whole list, with its own widths, lives on /portfolio/<slug>/.
   const PREVIEW_COUNT = 9;
   const galleries = [];
-  for (const g of readFolder("galleries")) {
-    const all = (g.images || []).filter((i) => i && i.src);
-    const known = Object.fromEntries(all.map((i) => [i.src, i]));
-    const pickedSrcs = (g.selection || []).filter(Boolean);
+  for (const g of rawGalleries) {
+    g.images = await mirrorFolder(g, metaByName);
+    const all = g.images;
+    const known = Object.fromEntries(all.map((i) => [path.basename(i.src), i]));
+    // Picked photos that have since moved to another folder drop out.
+    const pickedSrcs = (g.selection || [])
+      .filter(Boolean)
+      .map((s) => known[path.basename(s)]?.src)
+      .filter(Boolean);
     const srcs = pickedSrcs.length ? pickedSrcs : all.slice(0, PREVIEW_COUNT).map((i) => i.src);
     let preview = await autoLayout(srcs);
     preview = preview.map((p) => {
-      const k = known[p.src];
+      const k = known[path.basename(p.src)];
       return k ? { ...p, alt: k.alt || p.alt, caption: k.caption || "", pos: k.pos || p.pos } : p;
     });
     if (!preview.length) preview = (g.images || []).slice(0, PREVIEW_COUNT);
