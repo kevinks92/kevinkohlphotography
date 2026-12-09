@@ -39,6 +39,11 @@ backend:
 
 # Kevin uploads here; the 11ty image shortcode reads from here and emits
 # responsive derivatives at build time. Content files store the public path.
+# Photos are kept in one subfolder per section (home, portraits,
+# couples-maternity-family, events, music-editorial, property-architecture,
+# and one per project) so Assets shows what belongs where. Subfolders are
+# just for tidiness: a section's gallery is still the list of photos in its
+# entry, and the build accepts a photo from any folder.
 media_folder: "src/images/uploads"
 public_folder: "/images/uploads"
 
