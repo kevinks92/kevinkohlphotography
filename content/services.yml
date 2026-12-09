@@ -5,14 +5,14 @@ categories:
   - id: portraits
     label: BOOK WITH ME
     title: Portraits
-    blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, lit by hand, almost always against a canvas I painted myself. Ninety minutes to a full day, and most of a sitting is talking.
-    note: Hair and makeup, additional looks and team headshot days are quoted with the booking.
+    blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, natural or strobe light. One hour to a full day.
+    note: Hair and makeup, additional looks, etc. available as add-ons.
     from_label: Sessions from
-    from_price: $595
+    from_price: $550
     represented: false
     image:
-      src: ''
-      alt: Photograph to come
+      src: /images/uploads/portraits/portrait-15.jpg
+      alt: A painterly portrait of a beautiful drag queen, Evora Baden.
       caption: ''
       span: 10
       ar: 4/5
@@ -21,14 +21,14 @@ categories:
   - id: couples-maternity-family
     label: BOOK WITH ME
     title: Couples, Maternity & Family
-    blurb: Engagements, anniversaries, maternity, families, three generations in one place. One hour to half a day, almost always in the last hour of light.
-    note: Prints, albums and wall art are chosen after the shoot, once you have seen the pictures.
+    blurb: Engagements, anniversaries, elopements, maternity, families. One hour to half a day, usually on-location; studio optional.
+    note: ''
     from_label: Sessions from
-    from_price: $545
+    from_price: $550
     represented: false
     image:
-      src: ''
-      alt: Photograph to come
+      src: /images/uploads/couples-maternity-family/couples-23.jpg
+      alt: A man and woman touching foreheads, smiling, with a golden halo of light.
       caption: ''
       span: 10
       ar: 4/5
@@ -37,14 +37,14 @@ categories:
   - id: events
     label: BOOK WITH ME
     title: Events
-    blurb: Receptions, openings, product launches, galas and conferences. Two hours to a full day. The job is to be quick and close to invisible.
-    note: Same-day selects can be sent while the event is still running. Second shooters available.
+    blurb: Parties, concerts, product launches, galas and conferences, among others. Two hours to a full day.
+    note: Second shooters available.
     from_label: Coverage from
-    from_price: $695
+    from_price: $700
     represented: false
     image:
-      src: ''
-      alt: Photograph to come
+      src: /images/uploads/music-editorial/music-electroluxx-01.jpg
+      alt: A dancer on stage wearing sunglasses, pointing out into the crowd.
       caption: ''
       span: 10
       ar: 4/5
@@ -59,8 +59,8 @@ categories:
     from_price: ''
     represented: true
     image:
-      src: ''
-      alt: Photograph to come
+      src: /images/uploads/property-architecture/property-commonwealth-06.jpg
+      alt: A sleek spanish-style living room, peering into an immaculate dining room.
       caption: ''
       span: 10
       ar: 4/5
@@ -88,9 +88,6 @@ addons:
       price: '[$—]'
     - name: Rush delivery
       description: Your edited gallery within 48 hours.
-      price: '[$—]'
-    - name: Team headshot day
-      description: Consistent headshots for a whole team, on site.
       price: '[$—]'
 how_label: The process for portrait, couples, family, and maternity shoots
 how_heading: How booking, shooting, and delivery work
