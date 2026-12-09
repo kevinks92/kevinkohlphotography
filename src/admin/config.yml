@@ -352,6 +352,14 @@ collections:
           hint: "Lower numbers come first on the Portfolio page." }
       - { label: "Short note", name: note, widget: string, required: false,
           hint: "Sits on the right of the section rule. [text](/link) makes a link." }
+      - label: "Portfolio page selection"
+        name: selection
+        widget: image
+        multiple: true
+        required: false
+        hint: "The few photos shown for this section on the Portfolio page, in this order (drag to reorder). Laid out automatically at their true shape. Leave empty to show the first 9 photos below. Every photo below is on the section's full gallery page."
+      - { label: "Full gallery button text", name: more_text, widget: string, required: false,
+          hint: "Defaults to 'See full gallery'." }
       - { label: "Photographs", name: images, widget: list,
           summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}",
           fields: *image_fields }

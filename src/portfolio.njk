@@ -26,8 +26,11 @@ permalink: /portfolio/
 <h2 class="d2">{{ g.title }}</h2>
 {%- if g.note %}<p class="small" style="color:var(--ink2);max-width:46ch">{{ g.note | mdInline | safe }}</p>{% endif %}
 </div>
-{%- set images = g.images %}{% set eagerCount = 2 if loop.first else 0 %}
+{%- set images = g.preview %}{% set eagerCount = 2 if loop.first else 0 %}
 {% include "partials/gallery.njk" %}
+{%- if g.hasMore %}
+<p class="rv" style="margin-top:28px;display:flex;justify-content:center"><a class="btn b-ghost" href="/portfolio/{{ g.slug }}/">{{ g.more_text or "See full gallery" }}</a></p>
+{%- endif %}
 </section>
 {%- endeach %}
 

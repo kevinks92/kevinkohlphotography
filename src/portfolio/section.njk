@@ -1,0 +1,42 @@
+---
+layout: base.njk
+section: portfolio
+pagination:
+  data: cms.galleries
+  size: 1
+  alias: gal
+permalink: "/portfolio/{{ gal.slug }}/"
+eleventyComputed:
+  title: "{{ gal.title }}"
+  description: "{{ gal.note }}"
+---
+{#- Full gallery for one Portfolio section: every photo, each at the width
+    and shape set in /admin. The Portfolio page shows only a selection. -#}
+{%- set pages = cms.galleries -%}
+{%- set i = pagination.pageNumber -%}
+<section class="wrap" style="padding-top:48px;padding-bottom:40px">
+<div class="g24" style="align-items:end;row-gap:26px">
+<div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:20px">
+<p class="label" style="color:var(--ink2)"><a href="/portfolio/#{{ gal.slug }}" style="color:inherit">Portfolio</a></p>
+<h1 class="d0">{{ gal.title }}</h1>
+</div>
+{%- if gal.note %}<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ gal.note | mdInline | safe }}</p>{% endif %}
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom:88px">
+<div style="border-top:1.5px solid var(--ink);margin-bottom:28px"></div>
+{%- set images = gal.images %}{% set eagerCount = 2 %}
+{% include "partials/gallery.njk" %}
+</section>
+
+<nav class="wrap" aria-label="More portfolio sections" style="padding-bottom:24px">
+<div style="display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:28px">
+{%- set prev = pages[i - 1] if i > 0 else null %}{% set next = pages[i + 1] if i + 1 < pages.length else null %}
+{%- if prev %}<a class="ui" href="/portfolio/{{ prev.slug }}/">← {{ prev.title }}</a>{% else %}<a class="ui" href="/portfolio/">← Portfolio</a>{% endif %}
+{%- if next %}<a class="ui" href="/portfolio/{{ next.slug }}/">{{ next.title }} →</a>{% else %}<a class="ui" href="/portfolio/">Portfolio →</a>{% endif %}
+</div>
+</nav>
+
+{%- set cta = cms.portfolio.cta %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = false %}{% set maxch = 20 %}
+{% include "partials/cta.njk" %}

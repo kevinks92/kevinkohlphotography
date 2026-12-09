@@ -130,6 +130,24 @@ module.exports = async function () {
   if (source === "picked") homeGallery = await autoLayout(home.home_photos || []);
   else if (source === "folder") homeGallery = await autoLayout(homeFolderFiles());
   if (!homeGallery.length) homeGallery = home.gallery || [];
+  // Portfolio sections: the Portfolio page shows a selection (picked in
+  // /admin, else the first PREVIEW_COUNT photos), laid out automatically.
+  // The whole list, with its own widths, lives on /portfolio/<slug>/.
+  const PREVIEW_COUNT = 9;
+  const galleries = [];
+  for (const g of readFolder("galleries")) {
+    const all = (g.images || []).filter((i) => i && i.src);
+    const known = Object.fromEntries(all.map((i) => [i.src, i]));
+    const pickedSrcs = (g.selection || []).filter(Boolean);
+    const srcs = pickedSrcs.length ? pickedSrcs : all.slice(0, PREVIEW_COUNT).map((i) => i.src);
+    let preview = await autoLayout(srcs);
+    preview = preview.map((p) => {
+      const k = known[p.src];
+      return k ? { ...p, alt: k.alt || p.alt, caption: k.caption || "", pos: k.pos || p.pos } : p;
+    });
+    if (!preview.length) preview = (g.images || []).slice(0, PREVIEW_COUNT);
+    galleries.push({ ...g, preview, hasMore: all.length > preview.length });
+  }
   return {
     homeGallery,
     // Projects that get their own gallery page at /projects/<slug>/.
@@ -145,7 +163,7 @@ module.exports = async function () {
     testimonialsPage: one("testimonials-page"),
     contact: one("contact"),
     skin: one("skin"),
-    galleries: readFolder("galleries"),
+    galleries,
     projects,
   };
 };
