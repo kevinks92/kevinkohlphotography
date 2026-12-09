@@ -2,20 +2,17 @@ gallery_source: picked
 home_photos:
   - /images/uploads/portraits/portrait-01.jpg
   - /images/uploads/portraits/portrait-15.jpg
-  - /images/uploads/portraits/portrait-03.jpg
-  - /images/uploads/portraits/portrait-08.jpg
-  - /images/uploads/portraits/portrait-09.jpg
   - /images/uploads/portraits/portrait-11.jpg
+  - /images/uploads/portraits/portrait-08.jpg
   - /images/uploads/portraits/portrait-18.jpg
+  - /images/uploads/portraits/portrait-13.jpg
+  - /images/uploads/portraits/portrait-09.jpg
+  - /images/uploads/portraits/portrait-06.jpg
+  - /images/uploads/portraits/portrait-03.jpg
   - /images/uploads/portraits/portrait-12.jpg
-  - /images/uploads/new-zealand/new-zealand-05.jpg
-  - /images/uploads/new-zealand/new-zealand-06.jpg
-  - /images/uploads/music-editorial/music-electroluxx-01.jpg
-  - /images/uploads/music-editorial/music-boy-apocalypse-03.jpg
-  - /images/uploads/music-editorial/music-boy2k-cadillac-03.jpg
-  - /images/uploads/music-editorial/music-boy-apocalypse-08.jpg
   - /images/uploads/couples-maternity-family/couples-23.jpg
   - /images/uploads/couples-maternity-family/couples-31.jpg
+  - /images/uploads/couples-maternity-family/couples-33.jpg
   - /images/uploads/couples-maternity-family/couples-15.jpg
   - /images/uploads/couples-maternity-family/couples-17.jpg
   - /images/uploads/couples-maternity-family/couples-07.jpg
@@ -23,16 +20,19 @@ home_photos:
   - /images/uploads/couples-maternity-family/couples-03.jpg
   - /images/uploads/couples-maternity-family/couples-02.jpg
   - /images/uploads/couples-maternity-family/couples-01.jpg
-  - /images/uploads/couples-maternity-family/couples-33.jpg
+  - /images/uploads/new-zealand/new-zealand-06.jpg
+  - /images/uploads/new-zealand/new-zealand-05.jpg
+  - /images/uploads/new-zealand/new-zealand-12.jpg
+  - /images/uploads/music-editorial/music-electroluxx-01.jpg
+  - /images/uploads/music-editorial/music-boy2k-cadillac-03.jpg
+  - /images/uploads/music-editorial/music-boy-apocalypse-08.jpg
+  - /images/uploads/music-editorial/music-boy-apocalypse-03.jpg
   - /images/uploads/music-editorial/music-boy2k-cadillac-06.jpg
   - /images/uploads/music-editorial/music-boy2k-ccr-01.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-01.jpg
   - /images/uploads/music-editorial/music-electroluxx-04.jpg
   - /images/uploads/music-editorial/music-electroluxx-12.jpg
-  - /images/uploads/music-editorial/music-electroluxx-22.jpg
-  - /images/uploads/new-zealand/new-zealand-12.jpg
-  - /images/uploads/portraits/portrait-06.jpg
-  - /images/uploads/portraits/portrait-13.jpg
+  - /images/uploads/music-editorial/music-electroluxx-23.jpg
   - /images/uploads/property-architecture/property-agnes-12.jpg
   - /images/uploads/property-architecture/property-agnes-19.jpg
   - /images/uploads/property-architecture/property-agnes-26.jpg
@@ -60,15 +60,15 @@ home_photos:
   - /images/uploads/property-architecture/property-tamarisk-04.jpg
   - /images/uploads/property-architecture/property-tamarisk-07.jpg
   - /images/uploads/property-architecture/property-tamarisk-08.jpg
-  - /images/uploads/saline-valley/saline-18.jpg
   - /images/uploads/saline-valley/saline-16.jpg
+  - /images/uploads/saline-valley/saline-18.jpg
   - /images/uploads/saline-valley/saline-21.jpg
   - /images/uploads/saline-valley/saline-22.jpg
   - /images/uploads/saline-valley/saline-25.jpg
   - /images/uploads/saline-valley/saline-26.jpg
   - /images/uploads/trona-pinnacles/trona-01.jpg
-  - /images/uploads/trona-pinnacles/trona-08.jpg
   - /images/uploads/trona-pinnacles/trona-18.jpg
+  - /images/uploads/trona-pinnacles/trona-08.jpg
   - /images/uploads/trona-pinnacles/trona-15.jpg
 gallery:
   - src: ''
