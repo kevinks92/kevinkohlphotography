@@ -8,7 +8,7 @@ categories:
     blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, lit by hand, almost always against a canvas I painted myself. Ninety minutes to a full day, and most of a sitting is talking.
     note: Hair and makeup, additional looks and team headshot days are quoted with the booking.
     from_label: Sessions from
-    from_price: $595
+    from_price: $550
     represented: false
     image:
       src: ''
@@ -24,7 +24,7 @@ categories:
     blurb: Engagements, anniversaries, maternity, families, three generations in one place. One hour to half a day, almost always in the last hour of light.
     note: Prints, albums and wall art are chosen after the shoot, once you have seen the pictures.
     from_label: Sessions from
-    from_price: $545
+    from_price: $550
     represented: false
     image:
       src: ''
@@ -40,7 +40,7 @@ categories:
     blurb: Receptions, openings, product launches, galas and conferences. Two hours to a full day. The job is to be quick and close to invisible.
     note: Same-day selects can be sent while the event is still running. Second shooters available.
     from_label: Coverage from
-    from_price: $695
+    from_price: $700
     represented: false
     image:
       src: ''
@@ -109,7 +109,7 @@ prints:
   label: Prints & wall art
   heading: Photos belong in physical form.
   body: A variety of prints, either made locally or through our partners and shipped to you. Sizes from 8 × 10 up to a signed 30 × 40 fine-art edition, with framing quoted alongside.
-  note: Prints start at $95. Session clients choose theirs at a viewing once the gallery is ready.
+  note: Prints start at $100. Session clients choose theirs at a viewing once the gallery is ready.
   button: Ask about prints
   image:
     src: ''

@@ -252,7 +252,7 @@ collections:
                 name: from_price
                 widget: string
                 required: false
-                hint: "e.g. $595. Prices appear only on this page, never on the home page."
+                hint: "e.g. $550. Prices appear only on this page, never on the home page."
               - label: "Booked through the agency"
                 name: represented
                 widget: boolean
