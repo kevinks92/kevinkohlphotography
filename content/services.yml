@@ -109,8 +109,8 @@ prints:
   note: Prints start at $95. Session clients choose theirs at a viewing once the gallery is ready.
   button: Ask about prints
   image:
-    src: ''
-    alt: Photograph to come
+    src: /images/uploads/Screenshot 2026-12-09 at 4.01.37 PM.png
+    alt: Mockup of a print hung on a living room wall
     caption: ''
     span: 11
     ar: 16/10
