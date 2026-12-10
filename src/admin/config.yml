@@ -434,6 +434,22 @@ collections:
           - { label: "Form label", name: form_label, widget: string }
           - { label: "Form heading", name: form_heading, widget: string }
           - { label: "Form text", name: form_body, widget: text }
+          - { label: "Name field label", name: name_label, widget: string, required: false, default: "Your name" }
+          - { label: "Email field label", name: email_label, widget: string, required: false, default: "Email",
+              hint: "'(not published)' is added after it." }
+          - { label: "Role field label", name: role_label, widget: string, required: false, default: "Role or city",
+              hint: "'(optional)' is added after it." }
+          - { label: "Role field example", name: role_placeholder, widget: string, required: false,
+              hint: "Grey example text inside the box, e.g. 'e.g. Architect, Culver City'." }
+          - { label: "'What we shot' label", name: session_label, widget: string, required: false, default: "What we shot" }
+          - label: "'What we shot' options"
+            name: session_options
+            widget: list
+            required: false
+            field: { label: Option, name: option, widget: string }
+            hint: "The choices in the drop-down, in order. Leave empty to use the Contact page's enquiry subjects."
+          - { label: "Testimonial field label", name: quote_label, widget: string, required: false, default: "Your words" }
+          - { label: "Testimonial field example", name: quote_placeholder, widget: string, required: false }
           - { label: "Permission checkbox wording", name: consent, widget: string }
           - { label: "Button text", name: button, widget: string, default: "Send" }
           - { label: "Message after sending", name: success, widget: string }

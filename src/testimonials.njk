@@ -50,15 +50,17 @@ description: "What clients say about being photographed by Kevin Kohl."
 <form class="inq" style="grid-column:12 / span 13"
   {%- set formKey = s.web3forms_key_testimonial %}{% set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
   data-success="{{ tp.success }}">
-<div class="f"><label for="t-name">Your name</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
-<div class="f"><label for="t-email">Email <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
-<div class="f"><label for="t-role">Role or city <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span></label><input id="t-role" name="role" type="text" placeholder="e.g. Architect, Culver City"></div>
-<div class="f"><label for="t-type">What we shot</label>
+<div class="f"><label for="t-name">{{ tp.name_label or "Your name" }}</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
+<div class="f"><label for="t-email">{{ tp.email_label or "Email" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
+<div class="f"><label for="t-role">{{ tp.role_label or "Role or city" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span></label><input id="t-role" name="role" type="text" placeholder="{{ tp.role_placeholder }}"></div>
+{%- set shotOptions = tp.session_options if (tp.session_options and tp.session_options.length) else c.subjects %}
+{%- if shotOptions and shotOptions.length %}
+<div class="f"><label for="t-type">{{ tp.session_label or "What we shot" }}</label>
 <select id="t-type" name="session">
-{%- for subj in c.subjects %}<option>{{ subj }}</option>{% endfor %}
-<option>Property &amp; architecture</option>
+{%- for subj in shotOptions %}<option>{{ subj }}</option>{% endfor %}
 </select></div>
-<div class="f f--full"><label for="t-quote">Your words</label><textarea id="t-quote" name="testimonial" rows="5" required placeholder="What was it like? What did you think of the pictures?"></textarea></div>
+{%- endif %}
+<div class="f f--full"><label for="t-quote">{{ tp.quote_label or "Your words" }}</label><textarea id="t-quote" name="testimonial" rows="5" required placeholder="{{ tp.quote_placeholder }}"></textarea></div>
 <div class="f f--full check"><input id="t-ok" name="ok_to_publish" type="checkbox" value="yes" required><label for="t-ok">{{ tp.consent }}</label></div>
 {% include "partials/form-hidden.njk" %}
 <input type="hidden" name="form" value="testimonial">
