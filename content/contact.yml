@@ -1,7 +1,7 @@
 label: Contact
 heading: Books are open.
 intro: Tell me the date, place, and what the photos are for. I'd love to work with you.
-availability: '[I take about [N] sessions a month alongside listing work. [N] dates left in [MONTH].]'
+availability: ''
 promise: Most responses come within one business day.
 subjects:
   - Portrait
@@ -16,6 +16,6 @@ next_steps:
   - A retainer holds the date. Everything after that is email.
 include: Number of people for a session. Where the pictures will run, if it is a business — that is what the licence is priced on.
 success: Thank you — your inquiry has been sent. I'll be in touch soon.
+show_helper: true
 helper_heading: Not sure which booking you need?
 helper_body: Describe the job in a few sentences, and I will guide you.
-show_helper: true
