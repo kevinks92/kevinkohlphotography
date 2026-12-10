@@ -76,7 +76,7 @@ categories:
 addons:
   label: Add-ons
   heading: Add-on services
-  intro: Added to any direct booking. Pick them when you inquire, or add them later.
+  intro: Added to any booking. Pick them when you inquire, or add them later.
   items:
     - name: Hair & makeup
       description: A professional stylist on set for the session.
