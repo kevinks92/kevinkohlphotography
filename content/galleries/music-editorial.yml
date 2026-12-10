@@ -1,8 +1,10 @@
 title: Music & Editorial
+show: true
 short_title: Music & Editorial
 order: 4
-show: true
 note: Artists on stage, on set and on the record.
+selection: ''
+more_text: ''
 photos:
   - /images/uploads/music-editorial/music-electroluxx-01.jpg
   - /images/uploads/music-editorial/music-electroluxx-02.jpg
@@ -30,6 +32,8 @@ photos:
   - /images/uploads/music-editorial/music-electroluxx-24.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-01.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-02.jpg
+  - /images/uploads/music-editorial/music-boy2k-nyc-10.jpg
+  - /images/uploads/music-editorial/music-boy2k-nyc-11.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-03.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-04.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-05.jpg
@@ -37,8 +41,6 @@ photos:
   - /images/uploads/music-editorial/music-boy2k-nyc-07.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-08.jpg
   - /images/uploads/music-editorial/music-boy2k-nyc-09.jpg
-  - /images/uploads/music-editorial/music-boy2k-nyc-10.jpg
-  - /images/uploads/music-editorial/music-boy2k-nyc-11.jpg
   - /images/uploads/music-editorial/music-boy2k-ccr-01.jpg
   - /images/uploads/music-editorial/music-boy2k-ccr-02.jpg
   - /images/uploads/music-editorial/music-boy2k-ccr-03.jpg
