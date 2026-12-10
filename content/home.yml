@@ -1,5 +1,3 @@
-show_top_portfolio_link: true
-top_portfolio_link: See the full portfolio →
 show_gallery: true
 home_photos:
   - /images/uploads/portraits/portrait-01.jpg
@@ -95,10 +93,10 @@ home_photos:
   - /images/uploads/property-architecture/property-holliston-02.jpg
   - /images/uploads/property-architecture/property-sierra-madre-07.jpg
   - /images/uploads/property-architecture/property-sierra-madre-09.jpg
-portfolio_button: See the full portfolio
 show_quotes: true
 quotes_label: In their words
 quotes_heading: What is it like to work with Kevin?
+quotes_more: Read more of them →
 featured_testimonials: []
 quotes:
   - quote: '[Two sentences from a client, in their own words.]'
@@ -111,17 +109,20 @@ quotes:
     name: '[Name]'
     role: '[Role or city]'
 show_clients: false
+clients_label: Selected clients
 clients:
   - '[CLIENT]'
   - '[CLIENT]'
   - '[CLIENT]'
   - '[CLIENT]'
 show_publications: false
+publications_label: Published in
 publications:
   - '[PUBLICATION]'
   - '[PUBLICATION]'
   - '[PUBLICATION]'
 show_credentials: false
+credentials_label: Credentials
 credentials:
   - PPA member
   - FAA Part 107 certified
@@ -140,19 +141,18 @@ routes:
         style: ghost
   - label: Represented
     heading: Property & Architecture
-    blurb: All of my property work is represented by Lacey Wood Photography, who handles scheduling, processing, and billing. My photography, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
+    blurb: All of my property work is represented by Lacey Wood Photography, which handles scheduling, processing, and billing. My photography, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
     buttons:
       - text: Book through Lacey Wood Photography
         href: https://laceywoodphoto.com/contact
         style: ghost
 show_cta: true
 cta:
+  heading: Books are open.
+  body: Tell me the date, place, and what the photos are for. I'd love to work with you.
   button: Inquire
   secondary_text: Services
   secondary_link: /services/
-  heading: Books are open.
-  body: Tell me the date, place, and what the photos are for. I'd love to work with you.
-quotes_more: Read more of them →
-clients_label: Selected clients
-publications_label: Published in
-credentials_label: Credentials
+portfolio_button: See the full portfolio
+show_top_portfolio_link: true
+top_portfolio_link: See the full portfolio →
