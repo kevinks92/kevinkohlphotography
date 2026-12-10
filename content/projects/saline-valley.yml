@@ -3,15 +3,12 @@ order: 4
 show: true
 blurb: A long way down a bad road, and worth it. Desert, hot springs and the people who keep going back.
 cover:
-  src: /images/uploads/saline-valley/saline-07.jpg
+  src: /images/uploads/saline-valley/saline-18.jpg
   alt: Portrait in Saline Valley
   caption: ''
   span: 6
   ar: 3/2
   pos: 50% 50%
-href: ''
-link_text: View the whole series
-gated: false
 intro: ''
 images:
   - src: /images/uploads/saline-valley/saline-07.jpg
@@ -212,3 +209,6 @@ images:
     span: 12
     ar: 2/3
     pos: 50% 50%
+href: ''
+link_text: View the whole series
+gated: false
