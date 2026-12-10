@@ -89,6 +89,15 @@ addons:
     - name: Rush delivery
       description: Your edited gallery within 48 hours.
       price: ''
+    - name: Travel
+      description: ''
+      price: ''
+    - name: Additional location
+      description: ''
+      price: ''
+    - name: Assistant
+      description: ''
+      price: ''
 how_label: The process for portaits
 how_heading: How booking, shooting, and delivery work
 how:
