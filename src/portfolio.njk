@@ -47,13 +47,15 @@ permalink: /portfolio/
 <div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
 {%- asyncEach p in cms.projects %}
 {%- set hidden = p.gated and not s.publish_skin %}
-{#- A gated project (skin) never shows a photograph on this page: while
-    unpublished it is named with no images, on request; once published its
-    button goes to the gate page (/skin/), which leads to the gallery. -#}
+{#- A gated project (skin): while unpublished it is named with no images,
+    on request. Once published it shows the cover Kevin picked, but cover
+    and button go to the gate page (/skin/) first, never to a preview. -#}
 {%- set gate = p.gated %}
-<article class="rv proj proj--dark{% if gate %} proj--nocover{% endif %}">
-{%- if gate %}
+<article class="rv proj proj--dark{% if hidden or (gate and not p.cover.src) %} proj--nocover{% endif %}">
+{%- if hidden or (gate and not p.cover.src) %}
 <div class="proj-blank" aria-hidden="true"></div>
+{%- elif gate %}
+<a class="proj-cover" href="{{ p.href or '/skin/' }}" aria-label="Enter {{ p.title }}">{% plate { src: p.cover.src, alt: (p.title if (not p.cover.alt or p.cover.alt == 'Photograph to come') else p.cover.alt), pos: p.cover.pos, ar: p.cover.ar }, { span: 5 } %}</a>
 {%- else %}
 {%- set page = '/projects/' + p.slug + '/' %}
 {#- Cover and title open a slide-through preview of the project's photos

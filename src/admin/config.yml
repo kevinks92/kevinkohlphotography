@@ -558,7 +558,7 @@ collections:
 
   # -------------------------------------------------------------------- skin
   - name: skin
-    label: "skin page (unpublished)"
+    label: "skin gate page"
     files:
       - name: skin
         label: "skin gate page"
