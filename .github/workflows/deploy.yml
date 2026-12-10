@@ -58,9 +58,14 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Publishing normally takes ~20 s, but on a slow GitHub day it has taken
+      # 5-10+ min and hit the action's 10-minute default, failing the deploy.
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000
