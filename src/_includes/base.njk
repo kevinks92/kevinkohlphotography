@@ -4,9 +4,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if title %}{{ title }} · {% endif %}{{ s.name }}{% if not title %} — Photography, Los Angeles{% endif %}</title>
+{%- set siteTitle = s.site_title or (s.name + " · Los Angeles Photographer") -%}
+{%- set pageTitle = (title + " · " + s.name) if title else siteTitle -%}
+<title>{{ pageTitle }}</title>
 <meta name="description" content="{{ description or s.description }}">
-<meta property="og:title" content="{{ title or s.name }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:site_name" content="{{ siteTitle }}">
 <meta property="og:description" content="{{ description or s.description }}">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
