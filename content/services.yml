@@ -89,7 +89,7 @@ addons:
     - name: Rush delivery
       description: Your edited gallery within 48 hours.
       price: ''
-how_label: The process for portrait, couples, family, and maternity shoots
+how_label: The process for portait shoots
 how_heading: How booking, shooting, and delivery work
 how:
   - title: 1. The quote
