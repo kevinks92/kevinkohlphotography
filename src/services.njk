@@ -11,7 +11,7 @@ permalink: /services/
 <p class="label" style="color:var(--ink2)">{{ sv.label }}</p>
 <h1 class="d0">{{ sv.heading }}</h1>
 </div>
-<p class="lead" style="grid-column:15 / span 10;color:var(--ink2)">{{ sv.intro }}</p>
+{%- if sv.intro %}<p class="lead" style="grid-column:15 / span 10;color:var(--ink2)">{{ sv.intro }}</p>{% endif %}
 </div>
 </section>
 

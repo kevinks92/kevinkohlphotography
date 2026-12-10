@@ -12,7 +12,7 @@ permalink: /contact/
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:22px">
 <p class="label" style="color:var(--ink2)">{{ c.label or "Contact" }}</p>
 <h1 class="d0">{{ c.heading }}</h1>
-<p class="lead" style="color:var(--ink2);max-width:40ch">{{ c.intro }}</p>
+{%- if c.intro %}<p class="lead" style="color:var(--ink2);max-width:40ch">{{ c.intro }}</p>{% endif %}
 </div>
 {%- if c.availability %}
 <p class="small" style="grid-column:17 / span 8;color:var(--ink3)">{{ c.availability }}</p>

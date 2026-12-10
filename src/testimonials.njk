@@ -15,7 +15,8 @@ description: "What clients say about being photographed by Kevin Kohl."
 <p class="label" style="color:var(--ink2)">{{ tp.label }}</p>
 <h1 class="d0">{{ tp.heading }}</h1>
 </div>
-<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if tp.intro_link and tp.show_form != false %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>
+{%- set showLink = tp.intro_link and tp.show_form != false %}
+{%- if tp.intro or showLink %}<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if showLink %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>{% endif %}
 </div>
 </section>
 

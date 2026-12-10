@@ -325,7 +325,7 @@ collections:
           - { label: "Page heading", name: heading, widget: string }
           - { label: "Projects band label", name: projects_label, widget: string, default: "Projects" }
           - { label: "Projects band heading", name: projects_heading, widget: string }
-          - { label: "Projects band intro", name: projects_intro, widget: text,
+          - { label: "Projects band intro", name: projects_intro, widget: text, required: false,
               hint: "The short paragraph at the top right of the green Projects band. Each project row is edited under Projects." }
           - { label: "Show closing call to action", name: show_cta, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Closing call to action"
@@ -413,7 +413,7 @@ collections:
           - { label: "Show approved testimonials", name: show_list, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Label", name: label, widget: string, default: "Testimonials" }
           - { label: "Heading", name: heading, widget: string }
-          - { label: "Intro", name: intro, widget: text }
+          - { label: "Intro", name: intro, widget: text, required: false }
           - { label: "Link to the form", name: intro_link, widget: string, required: false, hint: "Shown after the intro; jumps to the form." }
           - { label: "Shown when none are approved yet", name: empty, widget: string }
           - { label: "Show the testimonial form", name: show_form, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
@@ -478,7 +478,7 @@ collections:
         fields:
           - { label: "Label", name: label, widget: string, default: "Contact" }
           - { label: "Heading", name: heading, widget: string, default: "Books are open." }
-          - { label: "Intro", name: intro, widget: text }
+          - { label: "Intro", name: intro, widget: text, required: false }
           - { label: "Availability line", name: availability, widget: string, required: false,
               hint: "e.g. 'Three dates left in March.' Keep it only while it is true; empty hides it." }
           - { label: "Response promise", name: promise, widget: string,
@@ -508,7 +508,7 @@ collections:
         fields:
           - { label: "Label", name: label, widget: string }
           - { label: "Heading", name: heading, widget: string }
-          - { label: "Intro", name: intro, widget: text }
+          - { label: "Intro", name: intro, widget: text, required: false }
           - { label: "Note", name: note, widget: text }
           - { label: "Series link", name: series_href, widget: string, required: false,
               hint: "Where 'View the series' goes. Empty hides the button." }

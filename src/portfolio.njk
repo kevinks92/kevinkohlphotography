@@ -42,7 +42,7 @@ permalink: /portfolio/
 <p class="label" style="color:var(--ochre-light)">{{ pf.projects_label or "Projects" }}</p>
 <h2 class="d2" style="color:var(--paper)">{{ pf.projects_heading }}</h2>
 </div>
-<p class="small" style="color:rgba(255,255,255,.88);max-width:42ch">{{ pf.projects_intro }}</p>
+{%- if pf.projects_intro %}<p class="small" style="color:rgba(255,255,255,.88);max-width:42ch">{{ pf.projects_intro }}</p>{% endif %}
 </div>
 <div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
 {%- asyncEach p in cms.projects %}
