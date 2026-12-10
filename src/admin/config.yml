@@ -153,12 +153,15 @@ collections:
         label: "Home"
         file: "content/home.yml"
         fields:
+          - { label: "Show the portfolio link at the top", name: show_top_portfolio_link, widget: boolean, default: true, required: false, hint: "A link beside the line above the photos, for visitors who don't want to scroll." }
+          - { label: "Top portfolio link text", name: top_portfolio_link, widget: string, required: false, default: "See the full portfolio →" }
           - { label: "Show the photo gallery", name: show_gallery, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Home photos"
             name: home_photos
             widget: photo_arranger
             required: false
             hint: "Pick any photos you've already uploaded with '+ Add photos'. Click, Shift-click or tick photos to select a group, then drag it or use the buttons to move it. They appear on the home page in this order, laid out automatically at their true shape."
+          - { label: "Button under the photos", name: portfolio_button, widget: string, required: false, default: "See the full portfolio" }
 
           - { label: "Show the quotes band", name: show_quotes, widget: boolean, default: true, required: false, hint: "Off hides the green quotes band (with the clients/publications/credentials row); its content is kept." }
           - { label: "Quotes label", name: quotes_label, widget: string, default: "In their words" }
