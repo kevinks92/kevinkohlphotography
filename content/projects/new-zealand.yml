@@ -3,15 +3,12 @@ order: 5
 show: true
 blurb: Landscape work from both islands, made on foot over several weeks.
 cover:
-  src: /images/uploads/new-zealand/new-zealand-07.jpg
+  src: /images/uploads/new-zealand/new-zealand-05.jpg
   alt: New Zealand landscape
   caption: ''
   span: 6
   ar: 3/2
   pos: 50% 50%
-href: ''
-link_text: View the whole series
-gated: false
 intro: ''
 images:
   - src: /images/uploads/new-zealand/new-zealand-01.jpg
@@ -122,3 +119,6 @@ images:
     span: 12
     ar: 2/3
     pos: 50% 50%
+href: ''
+link_text: View the whole series
+gated: false
