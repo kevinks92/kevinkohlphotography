@@ -259,6 +259,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
 .gallery{row-gap:32px}
 .gallery>figure{grid-column:span var(--span,12);margin:0;min-width:0}
 .cap{color:var(--ink3);margin-top:10px}
+/* About: on desktop the portrait is exactly as tall as the text beside it
+   (its width follows from its own shape) and sits right next to it. */
+.about-photo{position:relative;margin-left:24px}
+.about-photo>.plate{position:absolute;top:0;left:0;height:100%;width:auto;max-width:100%}
+.about-photo>.micro{display:none}
+@media (max-width:900px){
+  .about-photo{margin-left:0}
+  .about-photo>.plate{position:relative;height:auto;width:100%}
+  .about-photo>.micro{display:block}
+}
 /* Justified rows (auto layout): equal heights within a row, exact widths. */
 .jgallery{display:flex;flex-direction:column;gap:16px}
 .jrow{display:flex;gap:16px;align-items:flex-start}

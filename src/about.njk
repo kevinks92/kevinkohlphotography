@@ -6,11 +6,11 @@ permalink: /about/
 ---
 {%- set a = cms.about -%}
 <section class="wrap" style="padding-top:88px;padding-bottom:110px">
-<div class="g24" style="gap:64px 24px;align-items:start">
-<div style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:26px">
+<div class="g24 about-grid" style="gap:64px 24px">
+<div class="about-text" style="grid-column:1 / span 10;display:flex;flex-direction:column;gap:26px">
 <p class="label">{{ a.label or "About" }}</p>
 <h1 class="d1">{{ a.heading }}</h1>
-<div class="prose" style="display:flex;flex-direction:column;gap:20px;color:var(--ink2);max-width:46ch">
+<div class="prose" style="display:flex;flex-direction:column;gap:20px;color:var(--ink2);max-width:52ch">
 {%- if a.lead %}<p class="lead" style="color:var(--ink)">{{ a.lead }}</p>{% endif %}
 {{ a.bio | md | safe }}
 </div>
@@ -19,8 +19,8 @@ permalink: /about/
 <a class="btn b-ghost" href="/portfolio/">See the work</a>
 </div>
 </div>
-<div style="grid-column:14 / span 11">
-{% plate a.portrait, { cls: "rv", span: 11, eager: true } %}
+<div class="about-photo" style="grid-column:11 / span 14">
+{% plate a.portrait, { cls: "rv", span: 9, eager: true } %}
 {%- if a.portrait.caption %}<p class="micro" style="color:var(--ink3);margin-top:14px">{{ a.portrait.caption }}</p>{% endif %}
 </div>
 </div>
