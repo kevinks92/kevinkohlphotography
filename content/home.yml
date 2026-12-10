@@ -1,3 +1,4 @@
+show_gallery: true
 home_photos:
   - /images/uploads/portraits/portrait-01.jpg
   - /images/uploads/portraits/portrait-08.jpg
@@ -79,6 +80,7 @@ home_photos:
   - /images/uploads/property-architecture/property-holliston-02.jpg
   - /images/uploads/property-architecture/property-sierra-madre-07.jpg
   - /images/uploads/property-architecture/property-sierra-madre-09.jpg
+show_quotes: true
 quotes_label: In their words
 quotes_heading: What is it like to work with Kevin?
 featured_testimonials: []
@@ -92,22 +94,23 @@ quotes:
   - quote: '[Two sentences from a client, in their own words.]'
     name: '[Name]'
     role: '[Role or city]'
-show_clients: true
+show_clients: false
 clients:
   - '[CLIENT]'
   - '[CLIENT]'
   - '[CLIENT]'
   - '[CLIENT]'
-show_publications: true
+show_publications: false
 publications:
   - '[PUBLICATION]'
   - '[PUBLICATION]'
   - '[PUBLICATION]'
-show_credentials: true
+show_credentials: false
 credentials:
   - PPA member
   - FAA Part 107 certified
   - Liability insured, COI on request
+show_routes: true
 routes:
   - label: Book with me
     heading: Portraits, couples, families & events
@@ -126,10 +129,7 @@ routes:
       - text: Book through Lacey Wood Photography
         href: https://laceywoodphoto.com/contact
         style: ghost
+show_cta: true
 cta:
   heading: Books are open.
   body: Tell me the date, place, and what the photos are for. I'd love to work with you.
-show_gallery: true
-show_quotes: true
-show_routes: true
-show_cta: true
