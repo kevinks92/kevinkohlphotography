@@ -76,19 +76,19 @@ addons:
   items:
     - name: Hair & makeup
       description: A professional stylist on set for the session.
-      price: '[$—]'
+      price: ''
     - name: Additional look
       description: An extra outfit or setup within the same session.
-      price: '[$—]'
+      price: ''
     - name: Extra hour
       description: More time on location or in the studio.
-      price: '[$—]'
+      price: ''
     - name: Second shooter
       description: A second photographer for events and larger groups.
-      price: '[$—]'
+      price: ''
     - name: Rush delivery
       description: Your edited gallery within 48 hours.
-      price: '[$—]'
+      price: ''
 how_label: The process for portrait, couples, family, and maternity shoots
 how_heading: How booking, shooting, and delivery work
 how:
