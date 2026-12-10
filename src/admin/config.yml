@@ -564,16 +564,19 @@ collections:
         label: "skin gate page"
         file: "content/skin.yml"
         fields:
-          - { label: "Label", name: label, widget: string }
-          - { label: "Heading", name: heading, widget: string }
+          - { label: "Label", name: label, widget: string, required: false }
+          - { label: "Heading", name: heading, widget: string, required: false,
+              hint: "Empty shows the project title." }
           - { label: "Intro", name: intro, widget: text, required: false }
-          - { label: "Note", name: note, widget: text }
+          - { label: "Note", name: note, widget: text, required: false }
           - { label: "Series link", name: series_href, widget: string, required: false,
               hint: "Where 'View the series' goes. Empty hides the button." }
-          - { label: "Consent line", name: consent, widget: text }
+          - { label: "Consent line", name: consent, widget: text, required: false }
           - label: "Session terms"
             name: session_terms
             widget: list
+            required: false
+            hint: "Empty hides the terms list."
             field: { label: Term, name: term, widget: string }
-          - { label: "Note while unpublished", name: unpublished_note, widget: string,
+          - { label: "Note while unpublished", name: unpublished_note, widget: string, required: false,
               default: "Available to view on request." }
