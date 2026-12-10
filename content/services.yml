@@ -90,18 +90,16 @@ addons:
     - name: Second shooter
       description: A second photographer for events and larger groups.
       price: ''
-    - name: Rush delivery
-      description: Your edited gallery within 48 hours.
-      price: ''
     - name: Travel
-      description: ''
+      description: Anywhere within 25 miles of Culver City is covered, addtional fee for outside.
       price: ''
     - name: Additional location
-      description: ''
+      description: If there are multiple spots you'd like to shoot at.
       price: ''
     - name: Assistant
-      description: ''
+      description: If the shoot requires an extra set of hands.
       price: ''
+show_how: true
 how_label: The process for portaits
 how_heading: How booking, shooting, and delivery work
 how:
@@ -115,6 +113,7 @@ how:
     body: This it! Arrive on location prepared to have fun, with all looks, accessories, and anything else agreed upon before the shoot. I'll work with you on posing and all other technical aspects to ensure a smooth, comfortable, hopefully empowering experience.
   - title: 5. Gallery reveal
     body: Once your photos have been processed, I'll send the final invoice and we'll schedule a virtual or in-person reveal session to view your gallery, select your favorites, and talk about options for prints and other products we offer for purchase. Digital downloads are always included in the shoot fee.
+show_prints: true
 prints:
   label: Prints & wall art
   heading: Photos belong in physical form.
@@ -128,9 +127,7 @@ prints:
     span: 11
     ar: 16/10
     pos: 50% 50%
+show_cta: true
 cta:
   heading: Don't see what you need?
   body: Reach out for a custom quote. Let me know the type of photography you're looking for, your budget, and preferred dates. We'll create something together.
-show_how: true
-show_prints: true
-show_cta: true
