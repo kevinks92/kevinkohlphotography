@@ -195,7 +195,8 @@ module.exports = async function () {
     return fs.existsSync(f) ? readYaml(f) : {};
   };
   const rawGalleries = readFolder("galleries");
-  const projects = readFolder("projects");
+  // A project switched off in /admin (Show on the site) is left out entirely.
+  const projects = readFolder("projects").filter((p) => p.show !== false);
   // Alt text, captions and focal points by file name, from every list, so a
   // photo moved to another section's folder keeps them.
   const metaByName = {};

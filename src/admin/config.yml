@@ -373,6 +373,8 @@ collections:
     fields:
       - { label: "Title", name: title, widget: string }
       - { label: "Order", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "Show on the site", name: show, widget: boolean, default: true, required: false,
+          hint: "Off hides this project everywhere (Portfolio page and its own page); its photos and text are kept. To hide the whole Projects band, use Site settings." }
       - { label: "Blurb", name: blurb, widget: text }
       - { label: "Cover photograph", name: cover, widget: object, fields: *image_fields }
       - { label: "Introduction", name: intro, widget: markdown, required: false,
