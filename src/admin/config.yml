@@ -502,11 +502,19 @@ collections:
             widget: list
             field: { label: Subject, name: name, widget: string }
             hint: "Options in the form's 'What are we shooting' dropdown. Property is booked through Lacey Wood, so it is not listed."
+          - { label: "Write-to-me heading", name: direct_label, widget: string, required: false, default: "Or just write to me",
+              hint: "Heading above your email and phone beside the form. The email, phone and address come from Site settings." }
+          - { label: "What-happens-next heading", name: next_label, widget: string, required: false, default: "What happens next" }
           - label: "What happens next"
             name: next_steps
             widget: list
             field: { label: Step, name: step, widget: string }
+          - { label: "Useful-to-include heading", name: include_label, widget: string, required: false, default: "Useful to include" }
           - { label: "Useful to include", name: include, widget: text }
+          - { label: "Property note heading", name: property_label, widget: string, required: false, default: "Property & architecture",
+              hint: "Last note beside the form. Leave heading and text empty to hide it." }
+          - { label: "Property note text", name: property_body, widget: string, required: false,
+              hint: "Links work like this: [How that works](/services/#property-architecture)" }
           - { label: "Message after sending", name: success, widget: string }
           - { label: "Show the bottom helper band", name: show_helper, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Helper heading", name: helper_heading, widget: string }

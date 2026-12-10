@@ -42,23 +42,25 @@ permalink: /contact/
 
 <aside style="grid-column:17 / span 8;display:flex;flex-direction:column;gap:34px">
 <div>
-<p class="label">Or just write to me</p>
+<p class="label">{{ c.direct_label or "Or just write to me" }}</p>
 <p style="margin-top:14px;line-height:1.9"><a href="mailto:{{ s.email }}">{{ s.email }}</a><br><a href="{{ s.phone | telHref }}" style="color:var(--ink)">{{ s.phone }}</a>{% if s.address or s.locality %}<br><span style="color:var(--ink2)">{{ s.address }}{% if s.address %}<br>{% endif %}{{ s.locality }}</span>{% endif %}</p>
 </div>
 <div>
-<p class="label">What happens next</p>
+<p class="label">{{ c.next_label or "What happens next" }}</p>
 <ol style="margin:14px 0 0;padding-left:20px;color:var(--ink2);display:flex;flex-direction:column;gap:10px">
 {%- for step in c.next_steps %}<li>{{ step }}</li>{% endfor %}
 </ol>
 </div>
 <div>
-<p class="label">Useful to include</p>
+<p class="label">{{ c.include_label or "Useful to include" }}</p>
 <p style="color:var(--ink2);margin-top:14px">{{ c.include }}</p>
 </div>
+{%- if c.property_label or c.property_body %}
 <div>
-<p class="label" style="color:var(--clay)">Property &amp; architecture</p>
-<p class="small" style="color:var(--ink2);margin-top:14px">Booked through Lacey Wood Photography. <a href="/services/#property-architecture">How that works</a>.</p>
+{%- if c.property_label %}<p class="label" style="color:var(--clay)">{{ c.property_label }}</p>{% endif %}
+{%- if c.property_body %}<p class="small" style="color:var(--ink2);margin-top:14px">{{ c.property_body | mdInline | safe }}</p>{% endif %}
 </div>
+{%- endif %}
 </aside>
 
 </div>
