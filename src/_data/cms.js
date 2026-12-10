@@ -134,21 +134,25 @@ async function mirrorFolder(entry, metaByName) {
   if (!files) return entry.images || [];
   // An empty folder keeps the list's "photograph to come" placeholders.
   if (!files.length) return (entry.images || []).filter((i) => i && !i.src);
-  const list = (entry.images || []).filter((i) => i && i.src);
+  // Order: the arranger (`photos`, set in /admin), then the older Photo
+  // details list, then any other photo in the folder by file name. Every
+  // photo is laid out automatically at its true shape (justified rows).
   const inFolder = new Set(files);
+  const order = [];
+  const seen = new Set();
+  const add = (src) => {
+    const n = path.basename(String(src || ""));
+    if (n && inFolder.has(n) && !seen.has(n)) { seen.add(n); order.push(n); }
+  };
+  (entry.photos || []).forEach(add);
+  (entry.images || []).forEach((i) => i && add(i.src));
+  files.forEach(add);
   const base = `/images/uploads/${entry.slug}/`;
-  const listed = list
-    .filter((i) => inFolder.has(path.basename(i.src)))
-    .map((i) => ({ ...i, src: base + path.basename(i.src) }));
-  const seen = new Set(listed.map((i) => path.basename(i.src)));
-  const extra = await autoLayout(files.filter((f) => !seen.has(f)).map((f) => base + f));
-  return [
-    ...listed,
-    ...extra.map((p) => {
-      const m = metaByName[path.basename(p.src)];
-      return m ? { ...p, alt: m.alt || p.alt, caption: m.caption || "", pos: m.pos || p.pos } : p;
-    }),
-  ];
+  const laid = await autoLayout(order.map((f) => base + f));
+  return laid.map((p) => {
+    const m = metaByName[path.basename(p.src)];
+    return m ? { ...p, alt: m.alt || p.alt, caption: m.caption || "", pos: m.pos || p.pos } : p;
+  });
 }
 
 // --- Justified rows ----------------------------------------------------------
@@ -209,6 +213,7 @@ module.exports = async function () {
     // Site settings → "Publish the skin page". See CLAUDE.md §13.
     if (pr.gated && !settings.publish_skin) continue;
     pr.images = await mirrorFolder(pr, metaByName);
+    pr.rows = pr.images.some((i) => i.src) && folderFiles(pr.slug) ? toRows(pr.images) : null;
     // A cover moved out of the folder falls back to the first photo.
     const names = new Set(pr.images.map((i) => path.basename(i.src)));
     if (folderFiles(pr.slug) && (!pr.cover?.src || !names.has(path.basename(pr.cover.src))) && pr.images[0]) {
@@ -237,6 +242,7 @@ module.exports = async function () {
   // A section switched off in /admin (Show on the site) is left out entirely.
   for (const g of rawGalleries.filter((x) => x.show !== false)) {
     g.images = await mirrorFolder(g, metaByName);
+    g.rows = g.images.some((i) => i.src) && folderFiles(g.slug) ? toRows(g.images) : null;
     const all = g.images;
     const known = Object.fromEntries(all.map((i) => [path.basename(i.src), i]));
     // Picked photos that have since moved to another folder drop out.

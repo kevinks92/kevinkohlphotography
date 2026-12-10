@@ -378,9 +378,14 @@ collections:
         hint: "The few photos shown for this section on the Portfolio page, in this order. Select a group (click, Shift-click, or tick) and drag it or use the buttons to move it. Laid out automatically at their true shape. Leave empty to show the first 9 photos below. Every photo below is on the section's full gallery page."
       - { label: "Full gallery button text", name: more_text, widget: string, required: false,
           hint: "Defaults to 'See full gallery'." }
-      - { label: "Photographs", name: images, widget: list, required: false,
-          hint: "Which photos appear is set by this section's folder in Assets (uploads → this section's name): upload or move photos there. This list only sets order, alt text, caption, width and shape for photos in it; folder photos not listed here appear after them, laid out automatically.",
-          summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}",
+      - label: "All photos, in order"
+        name: photos
+        widget: photo_arranger
+        required: false
+        hint: "The order of the section's full gallery page. Which photos appear is set by this section's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
+      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true,
+          hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
+          summary: "{{fields.alt}}",
           fields: *image_fields }
 
   # ---------------------------------------------------------------- projects
@@ -403,9 +408,14 @@ collections:
       - { label: "Cover photograph", name: cover, widget: object, fields: *image_fields }
       - { label: "Introduction", name: intro, widget: markdown, required: false,
           hint: "Optional. Appears on the project's own page above the photographs." }
-      - { label: "Photographs", name: images, widget: list, required: false,
-          hint: "The project's gallery page, at /projects/<name>/. Which photos appear is set by the project's folder in Assets: upload or move photos there. This list only sets order, alt text, caption, width and shape for photos in it; others in the folder follow, laid out automatically.",
-          summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}",
+      - label: "All photos, in order"
+        name: photos
+        widget: photo_arranger
+        required: false
+        hint: "The order of the project's page, /projects/<name>/. Which photos appear is set by the project's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
+      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true,
+          hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
+          summary: "{{fields.alt}}",
           fields: *image_fields }
       - { label: "Link", name: href, widget: string, required: false,
           hint: "Leave empty to link to the project's own gallery page. Fill in only to send the button somewhere else (e.g. a film)." }
