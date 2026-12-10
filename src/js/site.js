@@ -36,6 +36,22 @@
     document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
   }
 
+  // About: make the portrait exactly as tall as the text beside it.
+  var aboutText = document.querySelector(".about-text");
+  var aboutPhoto = document.querySelector(".about-photo");
+  if (aboutText && aboutPhoto && "ResizeObserver" in window) {
+    var plate = aboutPhoto.querySelector(".plate");
+    var ar = plate ? String(plate.getAttribute("data-ar") || "4-5").split("-").map(Number) : [4, 5];
+    var ratio = ar[1] ? ar[0] / ar[1] : ar[0] || 0.8;
+    var fit = function () {
+      if (window.matchMedia("(max-width: 900px)").matches) { aboutPhoto.style.removeProperty("--pw"); return; }
+      aboutPhoto.style.setProperty("--pw", Math.round(aboutText.offsetHeight * ratio) + "px");
+    };
+    new ResizeObserver(fit).observe(aboutText);
+    window.addEventListener("resize", fit);
+    fit();
+  }
+
   // Lightbox for gallery photographs: whole, uncropped, on white.
   // Arrow keys, swipe, Esc. Each .gallery / .jgallery is its own sequence.
   var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a.lb, .jgallery a.lb"));
