@@ -1,7 +1,7 @@
-title: skin
+title: Skin
 order: 1
 show: true
-blurb: Outdoor figure studies made on scouted private and permitted land. Everyone photographed is an adult who agreed in writing. Behind a gate, because it should be a choice to see it.
+blurb: Connecting human bodies back to nature.
 cover:
   src: ''
   alt: Photograph to come
@@ -10,6 +10,7 @@ cover:
   ar: 3/2
   pos: 50% 50%
 intro: ''
+photos: ''
 images: []
 href: /skin/
 link_text: Enter the series
