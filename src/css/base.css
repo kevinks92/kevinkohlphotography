@@ -239,6 +239,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
 .menu-btn{display:none}
 
 /* --- Footer ------------------------------------------------------------- */
+/* When a page ends on a --sand band, carry it into the corners beside the
+   footer's rounded top so no white shows (Kevin, 2026-12-10). */
+main:has(> .band-sand:last-child) + .foot-ground{background:var(--sand)}
 .site-foot{background:var(--ink);color:rgba(255,255,255,.78);border-radius:150px 150px 0 0}
 .site-foot .foot-link{color:rgba(255,255,255,.9);display:flex;align-items:center;min-height:44px}
 .site-foot .foot-link:hover{color:var(--ochre-light)}
