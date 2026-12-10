@@ -1,6 +1,7 @@
 label: Services
 heading: Current offerings
 intro: Tell me what you need, and I'll send you a quote within one business day.
+inquire_button: Inquire
 categories:
   - show: true
     id: portraits
@@ -104,7 +105,7 @@ how_label: The process for portaits
 how_heading: How booking, shooting, and delivery work
 how:
   - title: 1. The quote
-    body: Send me an inquiry with the date, the place and type of shoot you're interested in. I'll send pricing, or work with you to create a custom quote.
+    body: Send me an inquiry with the date, the place and type of shoot you're interested in. I'll send pricing, or work with you to create a custom quote, and answer any questions you may have.
   - title: 2. Reserving the date
     body: Pay the deposit to reserve your shoot on the calendar.
   - title: 3. Shoot consultation
@@ -129,9 +130,8 @@ prints:
     pos: 50% 50%
 show_cta: true
 cta:
+  heading: Don't see what you need?
+  body: Reach out for a custom quote. Let me know the type of photography you're looking for, your budget, and preferred dates. We'll create something together.
   button: Inquire
   secondary_text: See the work
   secondary_link: /portfolio/
-  heading: Don't see what you need?
-  body: Reach out for a custom quote. Let me know the type of photography you're looking for, your budget, and preferred dates. We'll create something together.
-inquire_button: Inquire
