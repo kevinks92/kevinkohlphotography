@@ -20,12 +20,7 @@ function readFolder(dir) {
     .sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || String(a.title).localeCompare(String(b.title)));
 }
 
-// --- Home gallery from a folder ---------------------------------------------
-// Every photo in src/images/uploads/home/ (Assets → uploads → home in
-// /admin) becomes the home gallery, in filename order. Layout is automatic:
-// photos are grouped into rows of 1–3 and each gets a width proportional to
-// its own shape, so every photo shows whole, at its true aspect ratio.
-const HOME_DIR = path.join(__dirname, "..", "images", "uploads", "home");
+// --- Automatic layout --------------------------------------------------------
 const IMG_RE = /\.(jpe?g|png|webp|avif|tiff?)$/i;
 
 function humanise(file) {
@@ -194,15 +189,6 @@ function toRows(items) {
   });
 }
 
-function homeFolderFiles() {
-  if (!fs.existsSync(HOME_DIR)) return [];
-  return fs
-    .readdirSync(HOME_DIR)
-    .filter((f) => !f.startsWith(".") && IMG_RE.test(f))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }))
-    .map((f) => `/images/uploads/home/${f}`);
-}
-
 module.exports = async function () {
   const one = (name) => {
     const f = path.join(ROOT, `${name}.yml`);
@@ -235,16 +221,10 @@ module.exports = async function () {
   // Home "In their words": the (approved) testimonials picked in /admin, in
   // the order picked. Until any are picked, the older inline quotes show.
   const picked = (home.featured_testimonials || []).map((s) => bySlug[s]).filter(Boolean).slice(0, 3);
-  // Home gallery, three ways (Home page → Gallery source in /admin):
-  //  picked: photos chosen from anything already uploaded, auto layout
-  //  folder: everything in uploads/home, filename order, auto layout
-  //  list:   the hand-built list with per-photo width and shape
-  const source = home.gallery_source || "picked";
-  let homeGallery = [];
-  if (source === "picked") homeGallery = await autoLayout(home.home_photos || []);
-  else if (source === "folder") homeGallery = await autoLayout(homeFolderFiles());
+  // Home gallery: the photos picked in /admin (Home page → Home photos), in
+  // that order, laid out automatically in justified rows.
+  const homeGallery = await autoLayout(home.home_photos || []);
   const homeRows = homeGallery.length ? toRows(homeGallery) : null;
-  if (!homeGallery.length) homeGallery = home.gallery || [];
   // Portfolio sections: the Portfolio page shows a selection (picked in
   // /admin, else the first PREVIEW_COUNT photos), laid out automatically.
   // The whole list, with its own widths, lives on /portfolio/<slug>/.

@@ -39,7 +39,7 @@ backend:
 
 # Kevin uploads here; the 11ty image shortcode reads from here and emits
 # responsive derivatives at build time. Content files store the public path.
-# Photos are kept in one subfolder per section (home, portraits,
+# Photos are kept in one subfolder per section (portraits,
 # couples-maternity-family, events, music-editorial, property-architecture,
 # and one per project) and each section's gallery mirrors its folder:
 # upload into a folder to add a photo, move it to another folder to move it
@@ -111,64 +111,11 @@ collections:
         label: "Home"
         file: "content/home.yml"
         fields:
-          - label: "Gallery source"
-            name: gallery_source
-            widget: select
-            default: picked
-            options:
-              - { label: "Photos picked below (automatic layout)", value: picked }
-              - { label: "Everything in the 'home' folder in Assets (automatic layout)", value: folder }
-              - { label: "Custom list (set each photo's width and shape)", value: list }
-            hint: "Automatic layout shows every photo whole at its true shape and arranges them in rows of one to three."
           - label: "Home photos"
             name: home_photos
             widget: photo_arranger
             required: false
-            hint: "Pick any photos you've already uploaded — select several at once. Click, Shift-click or tick photos to select a group, then drag it or use the buttons to move it. Used when Gallery source is 'Photos picked below'."
-          - label: "Gallery"
-            name: gallery
-            widget: list
-            required: false
-            hint: "Only used when Gallery source is 'Custom list' (or while the other sources are empty). In order, left to right, top to bottom. Widths in a row should add up to 24."
-            summary: "{{fields.alt}}  ·  width {{fields.span}}  ·  {{fields.ar}}"
-            fields: &image_fields
-              - label: "Photograph"
-                name: src
-                widget: image
-                required: false
-                hint: "One web-ready JPEG: long edge about 2560px, quality 80. Never full-resolution files or RAWs. Empty shows a grey block."
-              - label: "Alt text"
-                name: alt
-                widget: string
-                hint: "What the picture shows, in a sentence. Used by screen readers and image search."
-              - { label: "Caption", name: caption, widget: string, required: false }
-              - label: "Width"
-                name: span
-                widget: number
-                value_type: int
-                min: 4
-                max: 24
-                default: 12
-                hint: "Out of 24 columns. 24 = full width, 12 = half, 8 = a third."
-              - label: "Shape"
-                name: ar
-                widget: select
-                default: "3/2"
-                options:
-                  - { label: "3:2 landscape", value: "3/2" }
-                  - { label: "2:3 portrait", value: "2/3" }
-                  - { label: "4:5 portrait", value: "4/5" }
-                  - { label: "3:4 portrait", value: "3/4" }
-                  - { label: "5:4 landscape", value: "5/4" }
-                  - { label: "1:1 square", value: "1" }
-                  - { label: "16:10 wide", value: "16/10" }
-                  - { label: "21:9 panorama", value: "21/9" }
-              - label: "Crop from"
-                name: pos
-                widget: string
-                required: false
-                default: "50% 50%"
-                hint: "Moves the crop. '50% 30%' favours the top of the frame, '30% 50%' the left."
+            hint: "Pick any photos you've already uploaded with '+ Add photos'. Click, Shift-click or tick photos to select a group, then drag it or use the buttons to move it. They appear on the home page in this order, laid out automatically at their true shape."
 
           - { label: "Quotes label", name: quotes_label, widget: string, default: "In their words" }
           - { label: "Quotes heading", name: quotes_heading, widget: string }
@@ -258,7 +205,47 @@ collections:
                 widget: boolean
                 default: false
                 hint: "On for Property & Architecture: hides the price and shows the agency button(s) instead of 'Inquire'."
-              - { label: "Photograph", name: image, widget: object, fields: *image_fields }
+              - label: "Photograph"
+                name: image
+                widget: object
+                fields: &image_fields
+                  - label: "Photograph"
+                    name: src
+                    widget: image
+                    required: false
+                    hint: "One web-ready JPEG: long edge about 2560px, quality 80. Never full-resolution files or RAWs. Empty shows a grey block."
+                  - label: "Alt text"
+                    name: alt
+                    widget: string
+                    hint: "What the picture shows, in a sentence. Used by screen readers and image search."
+                  - { label: "Caption", name: caption, widget: string, required: false }
+                  - label: "Width"
+                    name: span
+                    widget: number
+                    value_type: int
+                    min: 4
+                    max: 24
+                    default: 12
+                    hint: "Out of 24 columns. 24 = full width, 12 = half, 8 = a third."
+                  - label: "Shape"
+                    name: ar
+                    widget: select
+                    default: "3/2"
+                    options:
+                      - { label: "3:2 landscape", value: "3/2" }
+                      - { label: "2:3 portrait", value: "2/3" }
+                      - { label: "4:5 portrait", value: "4/5" }
+                      - { label: "3:4 portrait", value: "3/4" }
+                      - { label: "5:4 landscape", value: "5/4" }
+                      - { label: "1:1 square", value: "1" }
+                      - { label: "16:10 wide", value: "16/10" }
+                      - { label: "21:9 panorama", value: "21/9" }
+                  - label: "Crop from"
+                    name: pos
+                    widget: string
+                    required: false
+                    default: "50% 50%"
+                    hint: "Moves the crop. '50% 30%' favours the top of the frame, '30% 50%' the left."
               - label: "Agency buttons"
                 name: buttons
                 widget: list
