@@ -7,12 +7,17 @@ pagination:
   alias: project
 permalink: "/projects/{{ project.slug }}/"
 eleventyComputed:
+  noindex: "{{ 'true' if project.gated else '' }}"
   title: "{{ project.title }}"
   description: "{{ project.blurb }}"
 ---
 {#- One gallery page per personal project. Same plate/gallery partials as the
     Portfolio, so every photograph keeps its own width and shape. -#}
-{%- set pages = cms.projectPages -%}
+{#- Prev/next only walk the open projects; a gated one is reached through
+    its gate page and never linked from another project. -#}
+{%- set pages = cms.projectPages | rejectattr("gated") -%}
+{#- cms.projectPages lists gated projects last, so pageNumber is still the
+    index into `pages` for every open project. -#}
 {%- set i = pagination.pageNumber -%}
 <section class="wrap" style="padding-top:48px;padding-bottom:40px">
 <div class="g24" style="align-items:end;row-gap:26px">
@@ -40,7 +45,7 @@ eleventyComputed:
 
 <nav class="wrap" aria-label="More projects" style="padding-bottom:24px">
 <div style="display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:28px">
-{%- set prev = pages[i - 1] if i > 0 else null %}{% set next = pages[i + 1] if i + 1 < pages.length else null %}
+{%- set prev = pages[i - 1] if (i > 0 and not project.gated) else null %}{% set next = pages[i + 1] if (i + 1 < pages.length and not project.gated) else null %}
 {%- if prev %}<a class="ui" href="/projects/{{ prev.slug }}/">← {{ prev.title }}</a>{% else %}<a class="ui" href="/portfolio/#projects">← All projects</a>{% endif %}
 {%- if next %}<a class="ui" href="/projects/{{ next.slug }}/">{{ next.title }} →</a>{% else %}<a class="ui" href="/portfolio/#projects">All projects →</a>{% endif %}
 </div>

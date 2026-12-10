@@ -47,9 +47,12 @@ permalink: /portfolio/
 <div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
 {%- asyncEach p in cms.projects %}
 {%- set hidden = p.gated and not s.publish_skin %}
-<article class="rv proj proj--dark{% if hidden %} proj--nocover{% endif %}">
-{%- if hidden %}
-{#- skin is unpublished (see CLAUDE.md §13): named, no images, on request. -#}
+{#- A gated project (skin) never shows a photograph on this page: while
+    unpublished it is named with no images, on request; once published its
+    button goes to the gate page (/skin/), which leads to the gallery. -#}
+{%- set gate = p.gated %}
+<article class="rv proj proj--dark{% if gate %} proj--nocover{% endif %}">
+{%- if gate %}
 <div class="proj-blank" aria-hidden="true"></div>
 {%- else %}
 {%- set page = '/projects/' + p.slug + '/' %}
@@ -59,16 +62,18 @@ permalink: /portfolio/
 <a class="proj-open proj-cover" href="{{ page }}" data-lb-set="{{ p.slug }}" aria-label="Preview {{ p.title }}">{% plate p.cover, { span: 5 } %}</a>
 {%- endif %}
 <div style="display:flex;flex-direction:column;gap:6px">
-<h3 class="d3">{% if hidden %}<span style="color:var(--paper)">{{ p.title }}</span>{% else %}<a class="proj-open proj-title" href="{{ page }}" data-lb-set="{{ p.slug }}">{{ p.title }}</a>{% endif %}</h3>
+<h3 class="d3">{% if gate %}<span style="color:var(--paper)">{{ p.title }}</span>{% else %}<a class="proj-open proj-title" href="{{ page }}" data-lb-set="{{ p.slug }}">{{ p.title }}</a>{% endif %}</h3>
 <p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
 </div>
 {%- if hidden %}
 <a class="btn b-ghost" href="/contact/?type=Something%20else">Ask to see it</a>
+{%- elif gate %}
+<a class="btn b-ghost" href="{{ p.href or '/skin/' }}">{{ p.link_text or "Enter the series" }}</a>
 {%- else %}
 {#- Each project has its own gallery page unless `Link` points elsewhere. -#}
 <a class="btn b-ghost" href="{{ p.href or ('/projects/' + p.slug + '/') }}">{{ p.link_text or "View the whole series" }}</a>
 {%- endif %}
-{%- if not hidden %}
+{%- if not gate %}
 {#- Preview set for the lightbox: real photos only, never loaded until opened. -#}
 <div class="lb-set" hidden data-set="{{ p.slug }}" data-title="{{ p.title }}">
 {%- asyncEach img in p.images %}{% if img.src %}{% plate img, { span: 24, link: true } %}{% endif %}{% endeach %}
