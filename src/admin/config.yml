@@ -48,6 +48,20 @@ backend:
 media_folder: "src/images/uploads"
 public_folder: "/images/uploads"
 
+# Uploads are shrunk in the browser before they are committed: long edge at
+# most 2048px, saved as WebP. Full-resolution exports (15 MB+) would push the
+# repo past GitHub's 1 GB limit and make uploads fail; Git keeps every file
+# forever. Already-small files are never enlarged. See CLAUDE.md §10.
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2048
+          height: 2048
+
 # Every save commits straight to main and the site rebuilds in ~1 minute.
 publish_mode: simple
 
