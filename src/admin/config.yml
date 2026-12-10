@@ -127,7 +127,7 @@ collections:
             widget: object
             collapsed: true
             required: false
-            hint: "The words in the menu at the top of every page (and the footer's list of pages)."
+            hint: "The words in the menu at the top of every page (and the footer's list of pages). Contact shows only in the footer; the header reaches it through the pill button."
             fields:
               - { label: "Home", name: home, widget: string, required: false, default: "Home" }
               - { label: "Services", name: services, widget: string, required: false, default: "Services" }
