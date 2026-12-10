@@ -46,6 +46,9 @@
 /* --- Reset --------------------------------------------------------------- */
 
 *{box-sizing:border-box}
+/* Backstop: nothing may make a phone page scroll sideways. clip (not hidden)
+   keeps the sticky header working. */
+html,body{overflow-x:clip}
 
 body{
   margin:0;
@@ -308,6 +311,10 @@ main:has(> .band-sand:last-child) + .foot-ground{background:var(--sand)}
   width:100%;min-height:50px;padding:14px 15px;border:1px solid var(--ink3);border-radius:2px;
   background:var(--paper);color:var(--ink);font-family:Karla,sans-serif;font-size:17px;
 }
+/* iOS Safari gives date inputs a fixed native width that ignores width:100%,
+   which pushed the Contact page wider than a phone screen (sideways scroll). */
+.inq input[type="date"]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;text-align:left}
+.inq input[type="date"]::-webkit-date-and-time-value{text-align:left;margin:0}
 .inq input:focus-visible,.inq select:focus-visible,.inq textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .inq__status:empty{display:none}
 .inq__status{color:var(--moss-ink);font-weight:600}
