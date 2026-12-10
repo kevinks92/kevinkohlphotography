@@ -12,8 +12,9 @@
 <meta property="og:site_name" content="{{ siteTitle }}">
 <meta property="og:description" content="{{ description or s.description }}">
 <meta property="og:type" content="website">
-{%- set shareSrc = s.share_image if (s.share_image and s.share_image.src) else cms.about.portrait %}
-{% shareImage shareSrc, s.name %}
+{%- if s.share_image and s.share_image.src %}
+{% shareImage s.share_image, s.name %}
+{%- endif %}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

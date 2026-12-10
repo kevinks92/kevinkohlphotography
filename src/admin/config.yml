@@ -85,7 +85,7 @@ collections:
             widget: object
             required: false
             collapsed: true
-            hint: "The picture shown when you text or post a link to the site. Leave empty to use your About page portrait."
+            hint: "The picture shown when you text or post a link to the site. Leave empty to keep links as they are now, with no picture set."
             fields:
               - { label: "Image", name: src, widget: image, required: false }
               - { label: "Alt text", name: alt, widget: string, required: false }
