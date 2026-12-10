@@ -74,6 +74,39 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("telHref", (s) => "tel:" + String(s || "").replace(/[^0-9+]/g, ""));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
+  // {% shareImage img, fallbackAlt %} -> og:image tags for a 1200px JPEG.
+  // Link previews (iMessage, Slack, Facebook) need a full URL, so this adds
+  // the site's origin: kevinks92.github.io/<repo> while the site lives
+  // there, kevinkohl.com once the custom domain is on (path prefix "/").
+  eleventyConfig.addAsyncShortcode("shareImage", async function (img, fallbackAlt = "") {
+    const src = img && img.src;
+    if (!src) return "";
+    const rel = src.startsWith(UPLOADS_PUBLIC) ? src.slice(UPLOADS_PUBLIC.length) : path.basename(src);
+    const file = path.join("src/images/uploads", rel);
+    if (!fs.existsSync(file)) return "";
+    const meta = await Image(file, {
+      widths: [1200],
+      formats: ["jpeg"],
+      outputDir: "_site/img/",
+      urlPath: "/img/",
+      sharpJpegOptions: { quality: 82, progressive: true, mozjpeg: true },
+      filenameFormat: (id, srcPath, width, format) =>
+        `share-${path.basename(srcPath, path.extname(srcPath)).replace(/[^a-z0-9_-]+/gi, "-").toLowerCase()}-${id}-${width}.${format}`,
+    });
+    const j = meta.jpeg[meta.jpeg.length - 1];
+    const prefix = (process.env.ELEVENTY_PATH_PREFIX || "/").replace(/\/+$/, "");
+    const owner = process.env.GITHUB_REPOSITORY_OWNER || "kevinks92";
+    const origin = prefix ? `https://${owner}.github.io${prefix}` : "https://kevinkohl.com";
+    const alt = img.alt && img.alt !== "Photograph to come" ? img.alt : fallbackAlt;
+    return [
+      `<meta property="og:image" content="${esc(origin + j.url)}">`,
+      `<meta property="og:image:width" content="${j.width}">`,
+      `<meta property="og:image:height" content="${j.height}">`,
+      `<meta property="og:image:alt" content="${esc(alt)}">`,
+      `<meta name="twitter:card" content="summary_large_image">`,
+    ].join("\n");
+  });
+
   // {% plate img, { eager: true, cls: "pr" } %}
   // One photograph in its true form: a .plate wrapper carrying the aspect
   // ratio, a <picture> with responsive sources, object-position from `pos`.
