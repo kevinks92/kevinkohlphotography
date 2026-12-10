@@ -414,7 +414,7 @@ collections:
         name: gated
         widget: boolean
         default: false
-        hint: "For skin. A gated project never gets a gallery page. While 'Publish the skin page' is off it shows no cover and reads 'available on request'."
+        hint: "For skin. While 'Publish the skin page' is off it shows no cover and reads 'available on request'; once on, its button goes to the gate page and the gate leads to its gallery, which is left out of search engines and never previewed on the Portfolio page."
 
   # ------------------------------------------------------- testimonials page
   - name: testimonials_page

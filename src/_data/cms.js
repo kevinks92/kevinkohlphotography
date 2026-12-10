@@ -203,8 +203,11 @@ module.exports = async function () {
   for (const e of [...rawGalleries, ...projects]) {
     for (const i of e.images || []) if (i && i.src) metaByName[path.basename(i.src)] = i;
   }
+  const settings = one("settings");
   for (const pr of projects) {
-    if (pr.gated) continue;
+    // A gated project (skin) only gets its photos once Kevin turns on
+    // Site settings → "Publish the skin page". See CLAUDE.md §13.
+    if (pr.gated && !settings.publish_skin) continue;
     pr.images = await mirrorFolder(pr, metaByName);
     // A cover moved out of the folder falls back to the first photo.
     const names = new Set(pr.images.map((i) => path.basename(i.src)));
@@ -255,9 +258,13 @@ module.exports = async function () {
     homeGallery,
     homeRows,
     // Projects that get their own gallery page at /projects/<slug>/.
-    // Gated ones (skin) never do — see CLAUDE.md §13.
-    projectPages: projects.filter((p) => !p.gated),
-    settings: one("settings"),
+    // A gated one (skin) only does while "Publish the skin page" is on, and
+    // is reached through its gate page, never previewed on the Portfolio.
+    projectPages: [
+      ...projects.filter((p) => !p.gated),
+      ...projects.filter((p) => p.gated && settings.publish_skin),
+    ],
+    settings,
     home,
     homeQuotes: picked.length ? picked : home.quotes || [],
     testimonials,
