@@ -22,7 +22,7 @@ property_body: Booked through Lacey Wood Photography. [How that works](/services
 form:
   name_label: Name
   email_label: Email
-  type_label: What are we shooting
+  type_label: Service
   date_label: Date, if you have one
   place_label: Where
   place_placeholder: City, address, or not settled yet
