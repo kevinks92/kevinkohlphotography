@@ -37,8 +37,8 @@
   }
 
   // Lightbox for gallery photographs: whole, uncropped, on white.
-  // Arrow keys, swipe, Esc. Each .gallery is its own sequence.
-  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a.lb"));
+  // Arrow keys, swipe, Esc. Each .gallery / .jgallery is its own sequence.
+  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a.lb, .jgallery a.lb"));
   var previews = Array.prototype.slice.call(document.querySelectorAll("[data-lb-set]"));
   if ((links.length || previews.length) && window.HTMLDialogElement) {
     var dlg = document.createElement("dialog");
@@ -90,7 +90,7 @@
       a.addEventListener("click", function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
-        var list = Array.prototype.slice.call(a.closest(".gallery").querySelectorAll("a.lb"));
+        var list = Array.prototype.slice.call(a.closest(".gallery, .jgallery").querySelectorAll("a.lb"));
         open(list, list.indexOf(a), a, "");
       });
     });
