@@ -238,6 +238,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
   transition:transform 200ms cubic-bezier(.2,.7,.2,1);
 }
 .nav__inquire:hover{color:var(--ink);transform:translateY(-2px)}
+.nav__inquire[aria-current="page"]{background:var(--ochre-light);color:var(--ink)}
 .site-head a:focus-visible,.site-head button:focus-visible{outline-color:var(--focus-dark)}
 .menu-btn{display:none}
 
