@@ -22,12 +22,14 @@ const UPLOADS_PUBLIC = "/images/uploads/";
 // `sizes` mirrors the responsive rules in base.css (Additions section):
 //   > 1100px  : 24 columns, image is span/24 of the content width
 //   701–1100px: small spans become half width, wide spans full width
-//   ≤ 700px   : everything is full width
-function sizesFor(span) {
+//   ≤ 700px   : everything is full width, except justified rows that stay
+//               side by side on phones (home + portfolio): span/24 of it
+function sizesFor(span, rowOnPhone) {
   const s = Math.max(1, Math.min(24, Number(span) || 24));
   const desk = `calc(min(100vw - 96px, 1264px) * ${s} / 24)`;
   const tab = s >= 14 ? "calc(100vw - 64px)" : "calc((100vw - 80px) / 2)";
-  return `(min-width: 1101px) ${desk}, (min-width: 701px) ${tab}, calc(100vw - 40px)`;
+  const phone = rowOnPhone ? `calc((100vw - 40px) * ${s} / 24)` : "calc(100vw - 40px)";
+  return `(min-width: 1101px) ${desk}, (min-width: 701px) ${tab}, ${phone}`;
 }
 
 function esc(s) {
@@ -153,7 +155,7 @@ module.exports = function (eleventyConfig) {
 
     const html = generateHTML(metadata, {
       alt: img.alt || "",
-      sizes: sizesFor(opts.span ?? img.span),
+      sizes: sizesFor(opts.span ?? img.span, opts.rowOnPhone),
       loading: opts.eager ? "eager" : "lazy",
       decoding: opts.eager ? "auto" : "async",
       ...(opts.eager ? { fetchpriority: "high" } : {}),

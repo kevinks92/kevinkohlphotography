@@ -279,6 +279,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
   .jrow{flex-direction:column;gap:20px;align-items:stretch}
   .jrow>figure{flex:none!important}
   .jfill{display:none}
+  /* Home + Portfolio galleries: keep the desktop rows on phones, just smaller, so the page
+     scrolls like a contact sheet instead of one huge photo per screen. */
+  .jgallery--rows{gap:6px}
+  .jgallery--rows .jrow{flex-direction:row;gap:6px;align-items:flex-start}
+  .jgallery--rows .jrow>figure,.jgallery--rows .jfill{flex:var(--r) 1 0!important}
+  .jgallery--rows .jfill{display:block}
+  .jgallery--rows .cap{display:none}
 }
 
 /* --- Project rows on the --water band ---------------------------------- */

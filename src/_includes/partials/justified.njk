@@ -1,18 +1,19 @@
 {#- Justified rows (cms.js toRows): each row fills the width, every photo in
     it the same height and whole at its true shape. flex-grow is the photo's
     width ÷ height, so widths come out in exact proportion.
-    Expects: rows, eagerCount (default 0) -#}
-<div class="jgallery">
+    Expects: rows, eagerCount (default 0), keepRows (optional: phones keep
+    the rows side by side instead of stacking one photo per line) -#}
+<div class="jgallery{{ ' jgallery--rows' if keepRows }}">
 {%- asyncEach row in rows %}
 {%- set outer = loop.index0 %}
 <div class="jrow">
 {%- asyncEach img in row.items %}
-<figure class="rv" style="flex:{{ img.r }} 1 0">
-{% plate img, { eager: outer == 0 and loop.index0 < (eagerCount or 0), span: img.span, link: true } %}
+<figure class="rv" style="--r:{{ img.r }};flex:{{ img.r }} 1 0">
+{% plate img, { eager: outer == 0 and loop.index0 < (eagerCount or 0), span: img.span, link: true, rowOnPhone: keepRows } %}
 {%- if img.caption %}<figcaption class="micro cap">{{ img.caption }}</figcaption>{% endif %}
 </figure>
 {%- endeach %}
-{%- if row.fill %}<span class="jfill" style="flex:{{ row.fill }} 1 0" aria-hidden="true"></span>{% endif %}
+{%- if row.fill %}<span class="jfill" style="--r:{{ row.fill }};flex:{{ row.fill }} 1 0" aria-hidden="true"></span>{% endif %}
 </div>
 {%- endeach %}
 </div>

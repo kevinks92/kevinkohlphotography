@@ -26,7 +26,7 @@ eleventyComputed:
 
 <section class="wrap" style="padding-bottom:88px">
 <div style="border-top:1.5px solid var(--ink);margin-bottom:28px"></div>
-{%- set images = gal.images %}{% set rows = gal.rows %}{% set eagerCount = 2 %}
+{%- set images = gal.images %}{% set rows = gal.rows %}{% set eagerCount = 2 %}{% set keepRows = true %}
 {% include ("partials/justified.njk" if rows else "partials/gallery.njk") %}
 </section>
 
