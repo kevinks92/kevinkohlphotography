@@ -406,7 +406,9 @@ main:has(> .band-sand:last-child) + .foot-ground{background:var(--sand)}
   .plate img{transition:filter 360ms ease}
   a.lb:hover .plate img,a.lb:focus-visible .plate img{filter:brightness(1.06)}
   .proj h3{transition:transform 320ms cubic-bezier(.2,.7,.2,1)}
-  .proj:hover h3,.proj:focus-within h3{transform:translateX(8px)}
+  /* :focus-visible, not :focus-within: closing the preview hands focus back
+     to the title, and :focus-within then held the title shifted. */
+  .proj:hover h3,.proj:has(:focus-visible) h3{transform:translateX(8px)}
 }
 a.lb{display:block;cursor:zoom-in}
 a.lb:focus-visible{outline-offset:4px}
