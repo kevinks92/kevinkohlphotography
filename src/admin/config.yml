@@ -80,6 +80,15 @@ collections:
           - { label: "Name", name: name, widget: string, default: "Kevin Kohl" }
           - { label: "Link preview title", name: site_title, widget: string, required: false, default: "Kevin Kohl · Los Angeles Photographer",
               hint: "The title shown when you text or post a link to the home page, and in the browser tab. Other pages show 'Page · Name'." }
+          - label: "Link preview image"
+            name: share_image
+            widget: object
+            required: false
+            collapsed: true
+            hint: "The picture shown when you text or post a link to the site. Leave empty to keep links as they are now, with no picture set."
+            fields:
+              - { label: "Image", name: src, widget: image, required: false }
+              - { label: "Alt text", name: alt, widget: string, required: false }
           - { label: "Eyebrow line", name: eyebrow, widget: string,
               hint: "The line under the header on the home page." }
           - { label: "Short description", name: description, widget: text,
