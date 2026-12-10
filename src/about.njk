@@ -15,8 +15,8 @@ permalink: /about/
 {{ a.bio | md | safe }}
 </div>
 <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
-<a class="btn b-ink" href="/contact/">Inquire</a>
-<a class="btn b-ghost" href="/portfolio/">See the work</a>
+<a class="btn b-ink" href="{{ a.button_link or '/contact/' }}">{{ a.button or "Inquire" }}</a>
+<a class="btn b-ghost" href="{{ a.secondary_link or '/portfolio/' }}">{{ a.secondary_button or "See the work" }}</a>
 </div>
 </div>
 <div class="about-photo">

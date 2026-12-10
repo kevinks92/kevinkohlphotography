@@ -20,20 +20,20 @@ eleventyExcludeFromCollections: true
 {%- if k.intro %}<p class="lead" style="color:rgba(255,255,255,.92);max-width:40ch">{{ k.intro }}</p>{% endif %}
 {%- if k.note %}<p style="color:rgba(255,255,255,.85);max-width:40ch">{{ k.note }}</p>{% endif %}
 <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:6px">
-{%- if k.series_href %}<a class="btn b-ochre" href="{{ k.series_href }}">View the series</a>{% endif %}
-<a class="btn b-ghost" href="/">Back to the main site</a>
+{%- if k.series_href %}<a class="btn b-ochre" href="{{ k.series_href }}">{{ k.series_button or "View the series" }}</a>{% endif %}
+<a class="btn b-ghost" href="/">{{ k.back_button or "Back to the main site" }}</a>
 </div>
 {%- if k.consent %}<p class="small" style="color:rgba(255,255,255,.8);max-width:46ch">{{ k.consent }}</p>{% endif %}
 </div>
 <div style="grid-column:17 / span 8;display:flex;flex-direction:column;gap:22px;border-top:1px solid rgba(255,255,255,.22);padding-top:20px">
-<p class="label" style="color:var(--ochre-light)">Commissioning a session</p>
+<p class="label" style="color:var(--ochre-light)">{{ k.terms_label or "Commissioning a session" }}</p>
 {%- set terms = (k.session_terms or []) | select %}{% set terms = terms | list %}
 {%- if terms.length %}
 <ul style="padding-left:18px;list-style:disc;color:rgba(255,255,255,.88);display:flex;flex-direction:column;gap:10px" class="small">
 {%- for t in terms %}<li>{{ t }}</li>{% endfor %}
 </ul>
 {%- endif %}
-<a class="ui" href="/contact/?type=Something%20else">Ask about a session →</a>
+<a class="ui" href="/contact/?type=Something%20else">{{ k.ask_link or "Ask about a session →" }}</a>
 </div>
 </div>
 </div>

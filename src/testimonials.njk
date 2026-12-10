@@ -51,8 +51,8 @@ description: "What clients say about being photographed by Kevin Kohl."
   {%- set formKey = s.web3forms_key_testimonial %}{% set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}
   data-success="{{ tp.success }}">
 <div class="f"><label for="t-name">{{ tp.name_label or "Your name" }}</label><input id="t-name" name="name" type="text" autocomplete="name" required></div>
-<div class="f"><label for="t-email">{{ tp.email_label or "Email" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">(not published)</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
-<div class="f"><label for="t-role">{{ tp.role_label or "Role or city" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">(optional)</span></label><input id="t-role" name="role" type="text" placeholder="{{ tp.role_placeholder }}"></div>
+<div class="f"><label for="t-email">{{ tp.email_label or "Email" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">{{ tp.email_note or "(not published)" }}</span></label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
+<div class="f"><label for="t-role">{{ tp.role_label or "Role or city" }} <span style="text-transform:none;letter-spacing:0;font-weight:400">{{ tp.role_note or "(optional)" }}</span></label><input id="t-role" name="role" type="text" placeholder="{{ tp.role_placeholder }}"></div>
 {%- set shotOptions = tp.session_options if (tp.session_options and tp.session_options.length) else c.subjects %}
 {%- if shotOptions and shotOptions.length %}
 <div class="f"><label for="t-type">{{ tp.session_label or "What we shot" }}</label>

@@ -22,7 +22,7 @@ eleventyComputed:
 <section class="wrap" style="padding-top:48px;padding-bottom:40px">
 <div class="g24" style="align-items:end;row-gap:26px">
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:20px">
-<p class="label" style="color:var(--ink2)"><a href="/portfolio/#projects" style="color:inherit">Projects</a></p>
+<p class="label" style="color:var(--ink2)"><a href="/portfolio/#projects" style="color:inherit">{{ cms.portfolio.projects_label or "Projects" }}</a></p>
 <h1 class="d0">{{ project.title }}</h1>
 </div>
 <p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ project.blurb }}</p>
@@ -46,10 +46,10 @@ eleventyComputed:
 <nav class="wrap" aria-label="More projects" style="padding-bottom:24px">
 <div style="display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding-top:28px">
 {%- set prev = pages[i - 1] if (i > 0 and not project.gated) else null %}{% set next = pages[i + 1] if (i + 1 < pages.length and not project.gated) else null %}
-{%- if prev %}<a class="ui" href="/projects/{{ prev.slug }}/">← {{ prev.title }}</a>{% else %}<a class="ui" href="/portfolio/#projects">← All projects</a>{% endif %}
-{%- if next %}<a class="ui" href="/projects/{{ next.slug }}/">{{ next.title }} →</a>{% else %}<a class="ui" href="/portfolio/#projects">All projects →</a>{% endif %}
+{%- if prev %}<a class="ui" href="/projects/{{ prev.slug }}/">← {{ prev.title }}</a>{% else %}<a class="ui" href="/portfolio/#projects">← {{ cms.portfolio.all_projects or "All projects" }}</a>{% endif %}
+{%- if next %}<a class="ui" href="/projects/{{ next.slug }}/">{{ next.title }} →</a>{% else %}<a class="ui" href="/portfolio/#projects">{{ cms.portfolio.all_projects or "All projects" }} →</a>{% endif %}
 </div>
 </nav>
 
-{%- set cta = {heading: "Something here like what you need?", body: "Tell me the date, the place and what the pictures are for. A price inside one business day."} %}{% set secondary = {text: "Portfolio", href: "/portfolio/"} %}{% set ruled = false %}{% set maxch = 20 %}
+{%- set cta = cms.portfolio.project_cta or {heading: "Something here like what you need?", body: "Tell me the date, the place and what the pictures are for. A price inside one business day."} %}{% set secondary = {text: "Portfolio", href: "/portfolio/"} %}{% set ruled = false %}{% set maxch = 20 %}
 {% include "partials/cta.njk" %}

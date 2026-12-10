@@ -25,3 +25,5 @@ quote_placeholder: What was it like? What did you think of the pictures?
 consent: Kevin may publish this on his website with my name and the detail above.
 button: Send
 success: Thank you — that means a lot. I hope to work with you again!
+email_note: (not published)
+role_note: (optional)

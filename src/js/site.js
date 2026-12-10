@@ -189,7 +189,7 @@
     e.preventDefault();
     var button = form.querySelector("button[type=submit]");
     button.disabled = true;
-    status.textContent = "Sending…";
+    status.textContent = form.getAttribute("data-sending") || "Sending…";
     fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
@@ -201,7 +201,7 @@
       })
       .catch(function () {
         button.disabled = false;
-        status.textContent = "That didn't send. Please try again, or email me directly.";
+        status.textContent = form.getAttribute("data-error") || "That didn't send. Please try again, or email me directly.";
       });
   });
 })();

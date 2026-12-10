@@ -2,12 +2,12 @@
 <header class="site-head">
 <div class="wrap site-head__in">
 <a href="/" class="disp wordmark">{{ cms.settings.name | upper }}</a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav">{{ cms.settings.menu_label or "Menu" }}</button>
 <nav id="primary-nav" class="nav" aria-label="Primary">
 {%- for item in nav %}
-<a class="nav__link" href="{{ item.href }}"{% if item.key == section %} aria-current="page"{% endif %}>{{ item.text }}</a>
+<a class="nav__link" href="{{ item.href }}"{% if item.key == section %} aria-current="page"{% endif %}>{{ (cms.settings.nav_labels and cms.settings.nav_labels[item.key]) or item.text }}</a>
 {%- endfor %}
-<a class="nav__inquire" href="/contact/">Inquire</a>
+<a class="nav__inquire" href="/contact/">{{ cms.settings.inquire_label or "Inquire" }}</a>
 </nav>
 </div>
 </header>

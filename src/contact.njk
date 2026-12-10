@@ -6,7 +6,7 @@ permalink: /contact/
 ---
 {#- Ported from the v1 contact board and normalised to tokens + type scale
     (the board had 39 literal hex values and an inline 76px h1). -#}
-{%- set c = cms.contact -%}{%- set s = cms.settings -%}
+{%- set c = cms.contact -%}{%- set s = cms.settings -%}{%- set f = c.form or {} -%}
 <section class="wrap" style="padding-top:56px;padding-bottom:56px">
 <div class="g24" style="align-items:end;row-gap:30px">
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:22px">
@@ -25,18 +25,20 @@ permalink: /contact/
 
 <form class="inq" style="grid-column:1 / span 14"
   {%- set formKey = s.web3forms_key_inquiry %}{% set mailSubject = "New inquiry" %}{% include "partials/form-attrs.njk" %}
-  data-success="{{ c.success }}">
-<div class="f"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-<div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-<div class="f"><label for="f-type">What are we shooting</label>
+  data-success="{{ c.success }}"
+  data-sending="{{ f.sending or "Sending…" }}"
+  data-error="{{ f.error or "That didn't send. Please try again, or email me directly." }}">
+<div class="f"><label for="f-name">{{ f.name_label or "Name" }}</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="f"><label for="f-email">{{ f.email_label or "Email" }}</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+<div class="f"><label for="f-type">{{ f.type_label or "What are we shooting" }}</label>
 <select id="f-type" name="type">
 {%- for subj in c.subjects %}<option>{{ subj }}</option>{% endfor %}
 </select></div>
-<div class="f"><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
-<div class="f f--full"><label for="f-place">Where</label><input id="f-place" name="place" type="text" placeholder="City, address, or not settled yet"></div>
-<div class="f f--full"><label for="f-note">Anything else</label><textarea id="f-note" name="message" rows="5" placeholder="How many people, where the pictures will be used."></textarea></div>
+<div class="f"><label for="f-date">{{ f.date_label or "Date, if you have one" }}</label><input id="f-date" name="date" type="date"></div>
+<div class="f f--full"><label for="f-place">{{ f.place_label or "Where" }}</label><input id="f-place" name="place" type="text" placeholder="{{ f.place_placeholder or 'City, address, or not settled yet' }}"></div>
+<div class="f f--full"><label for="f-note">{{ f.note_label or "Anything else" }}</label><textarea id="f-note" name="message" rows="5" placeholder="{{ f.note_placeholder or 'How many people, where the pictures will be used.' }}"></textarea></div>
 {% include "partials/form-hidden.njk" %}
-<div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">Send inquiry</button></div>
+<div class="f f--full"><button type="submit" class="btn b-ochre btn-lg">{{ f.button or "Send inquiry" }}</button></div>
 <p class="f f--full inq__status small" role="status" aria-live="polite"></p>
 </form>
 
@@ -73,7 +75,9 @@ permalink: /contact/
 <h2 class="d2">{{ c.helper_heading }}</h2>
 <p style="color:var(--ink2);max-width:40ch">{{ c.helper_body }}</p>
 </div>
-<a href="/services/" class="btn b-ghost">See the rate card</a>
+{%- if c.helper_button %}
+<a href="{{ c.helper_link or '/services/' }}" class="btn b-ghost">{{ c.helper_button }}</a>
+{%- endif %}
 </div>
 </section>
 {%- endif %}

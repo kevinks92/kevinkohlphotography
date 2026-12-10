@@ -96,6 +96,7 @@ collections:
           - { label: "Business line", name: phone, widget: string }
           - { label: "Instagram URL", name: instagram, widget: string, required: false,
               hint: "Full link, e.g. https://www.instagram.com/yourname. Empty hides it." }
+          - { label: "Instagram link text", name: instagram_label, widget: string, required: false, default: "Instagram", hint: "The word shown for the Instagram link in the footer." }
           - { label: "City line", name: city, widget: string,
               default: "Culver City, Los Angeles, and on location" }
           - { label: "Street address", name: address, widget: string, required: false }
@@ -121,6 +122,23 @@ collections:
             required: false
             hint: "Where 'Book through Lacey Wood' goes. Full https:// link."
           - { label: "Show the Projects section", name: show_projects, widget: boolean, default: true }
+          - label: "Menu"
+            name: nav_labels
+            widget: object
+            collapsed: true
+            required: false
+            hint: "The words in the menu at the top of every page (and the footer's list of pages)."
+            fields:
+              - { label: "Home", name: home, widget: string, required: false, default: "Home" }
+              - { label: "Services", name: services, widget: string, required: false, default: "Services" }
+              - { label: "Portfolio", name: portfolio, widget: string, required: false, default: "Portfolio" }
+              - { label: "About", name: about, widget: string, required: false, default: "About" }
+              - { label: "Testimonials", name: testimonials, widget: string, required: false, default: "Testimonials" }
+              - { label: "Contact", name: contact, widget: string, required: false, default: "Contact" }
+          - { label: "Menu button (header)", name: inquire_label, widget: string, required: false, default: "Inquire", hint: "The pill button at the right end of the menu. Goes to the Contact page." }
+          - { label: "Phone menu button", name: menu_label, widget: string, required: false, default: "Menu", hint: "The button that opens the menu on phones." }
+          - { label: "Footer: pages heading", name: footer_site_label, widget: string, required: false, default: "Site" }
+          - { label: "Footer: contact heading", name: footer_contact_label, widget: string, required: false, default: "Contact" }
           - label: "Publish the skin page"
             name: publish_skin
             widget: boolean
@@ -145,6 +163,7 @@ collections:
           - { label: "Show the quotes band", name: show_quotes, widget: boolean, default: true, required: false, hint: "Off hides the green quotes band (with the clients/publications/credentials row); its content is kept." }
           - { label: "Quotes label", name: quotes_label, widget: string, default: "In their words" }
           - { label: "Quotes heading", name: quotes_heading, widget: string }
+          - { label: "Link to all testimonials", name: quotes_more, widget: string, required: false, default: "Read more of them →", hint: "Shown under the heading when there are more than three approved testimonials." }
           - label: "Featured testimonials"
             name: featured_testimonials
             widget: relation
@@ -171,10 +190,13 @@ collections:
               - { label: "Role or city", name: role, widget: string, required: false }
 
           - { label: "Show selected clients", name: show_clients, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
+          - { label: "Clients heading", name: clients_label, widget: string, required: false, default: "Selected clients" }
           - { label: "Selected clients", name: clients, widget: list, required: false, field: { label: Client, name: name, widget: string } }
           - { label: "Show published in", name: show_publications, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
+          - { label: "Publications heading", name: publications_label, widget: string, required: false, default: "Published in" }
           - { label: "Published in", name: publications, widget: list, required: false, field: { label: Publication, name: name, widget: string } }
           - { label: "Show credentials", name: show_credentials, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
+          - { label: "Credentials heading", name: credentials_label, widget: string, required: false, default: "Credentials" }
           - { label: "Credentials", name: credentials, widget: list, required: false, field: { label: Credential, name: name, widget: string } }
 
           - { label: "Show booking routes", name: show_routes, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
@@ -202,6 +224,9 @@ collections:
             fields:
               - { label: "Heading", name: heading, widget: string, default: "Books are open." }
               - { label: "Body", name: body, widget: text }
+              - { label: "Main button text", name: button, widget: string, required: false, default: "Inquire", hint: "Goes to the Contact page." }
+              - { label: "Second button text", name: secondary_text, widget: string, required: false }
+              - { label: "Second button link", name: secondary_link, widget: string, required: false, hint: "e.g. /services/ or /portfolio/" }
 
   # ---------------------------------------------------------------- services
   - name: services
@@ -214,6 +239,8 @@ collections:
           - { label: "Label", name: label, widget: string, default: "Services" }
           - { label: "Page heading", name: heading, widget: string }
           - { label: "Intro", name: intro, widget: text, required: false }
+          - { label: "Price 'Inquire' button", name: inquire_button, widget: string, required: false, default: "Inquire",
+              hint: "The small button under each 'Sessions from' price." }
 
           - label: "Booking categories"
             name: categories
@@ -336,6 +363,9 @@ collections:
             fields:
               - { label: "Heading", name: heading, widget: string }
               - { label: "Body", name: body, widget: text }
+              - { label: "Main button text", name: button, widget: string, required: false, default: "Inquire", hint: "Goes to the Contact page." }
+              - { label: "Second button text", name: secondary_text, widget: string, required: false }
+              - { label: "Second button link", name: secondary_link, widget: string, required: false, hint: "e.g. /services/ or /portfolio/" }
 
   # --------------------------------------------------------------- portfolio
   - name: portfolio
@@ -351,6 +381,19 @@ collections:
           - { label: "Projects band heading", name: projects_heading, widget: string }
           - { label: "Projects band intro", name: projects_intro, widget: text, required: false,
               hint: "The short paragraph at the top right of the green Projects band. Each project row is edited under Projects." }
+          - { label: "'All projects' link text", name: all_projects, widget: string, required: false, default: "All projects", hint: "At the bottom of each project page." }
+          - { label: "'Ask to see it' button", name: ask_to_see, widget: string, required: false, default: "Ask to see it", hint: "Only shown on skin while the skin page is unpublished." }
+          - label: "Project pages: closing call to action"
+            name: project_cta
+            widget: object
+            required: false
+            hint: "The closing section at the bottom of every project page."
+            fields:
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Body", name: body, widget: text }
+              - { label: "Main button text", name: button, widget: string, required: false, default: "Inquire", hint: "Goes to the Contact page." }
+              - { label: "Second button text", name: secondary_text, widget: string, required: false }
+              - { label: "Second button link", name: secondary_link, widget: string, required: false, hint: "e.g. /services/ or /portfolio/" }
           - { label: "Show closing call to action", name: show_cta, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Closing call to action"
             name: cta
@@ -358,6 +401,9 @@ collections:
             fields:
               - { label: "Heading", name: heading, widget: string }
               - { label: "Body", name: body, widget: text }
+              - { label: "Main button text", name: button, widget: string, required: false, default: "Inquire", hint: "Goes to the Contact page." }
+              - { label: "Second button text", name: secondary_text, widget: string, required: false }
+              - { label: "Second button link", name: secondary_link, widget: string, required: false, hint: "e.g. /services/ or /portfolio/" }
 
   # --------------------------------------------------------------- galleries
   # One file per portfolio section. Folder collection so Kevin can add a
@@ -456,9 +502,11 @@ collections:
           - { label: "Form text", name: form_body, widget: text }
           - { label: "Name field label", name: name_label, widget: string, required: false, default: "Your name" }
           - { label: "Email field label", name: email_label, widget: string, required: false, default: "Email",
-              hint: "'(not published)' is added after it." }
+              hint: "The note after it is set just below." }
+          - { label: "Email field note", name: email_note, widget: string, required: false, default: "(not published)" }
           - { label: "Role field label", name: role_label, widget: string, required: false, default: "Role or city",
-              hint: "'(optional)' is added after it." }
+              hint: "The note after it is set just below." }
+          - { label: "Role field note", name: role_note, widget: string, required: false, default: "(optional)" }
           - { label: "Role field example", name: role_placeholder, widget: string, required: false,
               hint: "Grey example text inside the box, e.g. 'e.g. Architect, Culver City'." }
           - { label: "'What we shot' label", name: session_label, widget: string, required: false, default: "What we shot" }
@@ -518,6 +566,10 @@ collections:
               hint: "Short paragraphs read better here than long ones." }
           - { label: "Portrait", name: portrait, widget: object, fields: *image_fields }
 
+          - { label: "Main button text", name: button, widget: string, required: false, default: "Inquire" }
+          - { label: "Main button link", name: button_link, widget: string, required: false, default: "/contact/" }
+          - { label: "Second button text", name: secondary_button, widget: string, required: false, default: "See the work" }
+          - { label: "Second button link", name: secondary_link, widget: string, required: false, default: "/portfolio/" }
   # ----------------------------------------------------------------- contact
   - name: contact
     label: "Contact page"
@@ -531,13 +583,11 @@ collections:
           - { label: "Intro", name: intro, widget: text, required: false }
           - { label: "Availability line", name: availability, widget: string, required: false,
               hint: "e.g. 'Three dates left in March.' Keep it only while it is true; empty hides it." }
-          - { label: "Response promise", name: promise, widget: string,
-              default: "A price inside one business day." }
           - label: "Enquiry subjects"
             name: subjects
             widget: list
             field: { label: Subject, name: name, widget: string }
-            hint: "Options in the form's 'What are we shooting' dropdown. Property is booked through Lacey Wood, so it is not listed."
+            hint: "Options in the form's 'What are we shooting' dropdown."
           - { label: "Write-to-me heading", name: direct_label, widget: string, required: false, default: "Or just write to me",
               hint: "Heading above your email and phone beside the form. The email, phone and address come from Site settings." }
           - { label: "What-happens-next heading", name: next_label, widget: string, required: false, default: "What happens next" }
@@ -551,10 +601,31 @@ collections:
               hint: "Last note beside the form. Leave heading and text empty to hide it." }
           - { label: "Property note text", name: property_body, widget: string, required: false,
               hint: "Links work like this: [How that works](/services/#property-architecture)" }
+          - label: "Form wording"
+            name: form
+            widget: object
+            collapsed: true
+            required: false
+            hint: "Every label, example and message in the inquiry form."
+            fields:
+              - { label: "Name field", name: name_label, widget: string, required: false, default: "Name" }
+              - { label: "Email field", name: email_label, widget: string, required: false, default: "Email" }
+              - { label: "Shoot type field", name: type_label, widget: string, required: false, default: "What are we shooting" }
+              - { label: "Date field", name: date_label, widget: string, required: false, default: "Date, if you have one" }
+              - { label: "Place field", name: place_label, widget: string, required: false, default: "Where" }
+              - { label: "Place field example", name: place_placeholder, widget: string, required: false, default: "City, address, or not settled yet",
+                  hint: "Grey example text inside the box." }
+              - { label: "Message field", name: note_label, widget: string, required: false, default: "Anything else" }
+              - { label: "Message field example", name: note_placeholder, widget: string, required: false, default: "How many people, where the pictures will be used." }
+              - { label: "Send button", name: button, widget: string, required: false, default: "Send inquiry" }
+              - { label: "While sending", name: sending, widget: string, required: false, default: "Sending…" }
+              - { label: "If sending fails", name: error, widget: string, required: false, default: "That didn't send. Please try again, or email me directly." }
           - { label: "Message after sending", name: success, widget: string }
           - { label: "Show the bottom helper band", name: show_helper, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Helper heading", name: helper_heading, widget: string }
           - { label: "Helper body", name: helper_body, widget: text }
+          - { label: "Helper button text", name: helper_button, widget: string, required: false, default: "See the rate card", hint: "Empty hides the button." }
+          - { label: "Helper button link", name: helper_link, widget: string, required: false, default: "/services/" }
 
   # -------------------------------------------------------------------- skin
   - name: skin
@@ -571,12 +642,16 @@ collections:
           - { label: "Note", name: note, widget: text, required: false }
           - { label: "Series link", name: series_href, widget: string, required: false,
               hint: "Where 'View the series' goes. Empty hides the button." }
+          - { label: "Series button text", name: series_button, widget: string, required: false, default: "View the series" }
+          - { label: "Back button text", name: back_button, widget: string, required: false, default: "Back to the main site" }
           - { label: "Consent line", name: consent, widget: text, required: false }
+          - { label: "Session terms heading", name: terms_label, widget: string, required: false, default: "Commissioning a session" }
           - label: "Session terms"
             name: session_terms
             widget: list
             required: false
             hint: "Empty hides the terms list."
             field: { label: Term, name: term, widget: string }
+          - { label: "Ask-about-a-session link", name: ask_link, widget: string, required: false, default: "Ask about a session →" }
           - { label: "Note while unpublished", name: unpublished_note, widget: string, required: false,
               default: "Available to view on request." }

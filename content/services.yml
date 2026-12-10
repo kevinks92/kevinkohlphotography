@@ -129,5 +129,9 @@ prints:
     pos: 50% 50%
 show_cta: true
 cta:
+  button: Inquire
+  secondary_text: See the work
+  secondary_link: /portfolio/
   heading: Don't see what you need?
   body: Reach out for a custom quote. Let me know the type of photography you're looking for, your budget, and preferred dates. We'll create something together.
+inquire_button: Inquire

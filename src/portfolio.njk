@@ -15,7 +15,7 @@ permalink: /portfolio/
 {%- for g in cms.galleries %}
 <a class="btn b-ghost btn-sm" href="#{{ g.slug }}">{{ g.short_title or g.title }}</a>
 {%- endfor %}
-{%- if s.show_projects %}<a class="btn b-ghost btn-sm" href="#projects">Projects</a>{% endif %}
+{%- if s.show_projects %}<a class="btn b-ghost btn-sm" href="#projects">{{ pf.projects_label or "Projects" }}</a>{% endif %}
 </nav>
 </div>
 </section>
@@ -68,7 +68,7 @@ permalink: /portfolio/
 <p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
 </div>
 {%- if hidden %}
-<a class="btn b-ghost" href="/contact/?type=Something%20else">Ask to see it</a>
+<a class="btn b-ghost" href="/contact/?type=Something%20else">{{ pf.ask_to_see or "Ask to see it" }}</a>
 {%- elif gate %}
 <a class="btn b-ghost" href="{{ p.href or '/skin/' }}">{{ p.link_text or "Enter the series" }}</a>
 {%- else %}

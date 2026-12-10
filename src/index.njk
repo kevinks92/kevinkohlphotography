@@ -39,7 +39,7 @@ section: home
 <div style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;margin-bottom:56px">
 <p class="label" style="color:var(--ochre-light)">{{ h.quotes_label }}</p>
 <h2 class="d2" style="color:var(--paper);max-width:22ch">{{ h.quotes_heading }}</h2>
-{%- if cms.testimonials.length > 3 %}<a class="ui" href="/testimonials/">Read more of them →</a>{% endif %}
+{%- if cms.testimonials.length > 3 %}<a class="ui" href="/testimonials/">{{ h.quotes_more or "Read more of them →" }}</a>{% endif %}
 </div>
 <div class="g24 thirds" style="gap:44px 24px">
 {%- for q in cms.homeQuotes %}
@@ -53,9 +53,9 @@ section: home
 {#- Each list has its own Show switch in /admin (Home page); the row only
     appears when at least one shown list has entries. -#}
 {%- set lists = [] %}
-{%- if h.show_clients and h.clients and h.clients.length %}{% set lists = (lists.push(["Selected clients", h.clients]), lists) %}{% endif %}
-{%- if h.show_publications and h.publications and h.publications.length %}{% set lists = (lists.push(["Published in", h.publications]), lists) %}{% endif %}
-{%- if h.show_credentials and h.credentials and h.credentials.length %}{% set lists = (lists.push(["Credentials", h.credentials]), lists) %}{% endif %}
+{%- if h.show_clients and h.clients and h.clients.length %}{% set lists = (lists.push([h.clients_label or "Selected clients", h.clients]), lists) %}{% endif %}
+{%- if h.show_publications and h.publications and h.publications.length %}{% set lists = (lists.push([h.publications_label or "Published in", h.publications]), lists) %}{% endif %}
+{%- if h.show_credentials and h.credentials and h.credentials.length %}{% set lists = (lists.push([h.credentials_label or "Credentials", h.credentials]), lists) %}{% endif %}
 {%- if lists.length %}
 <div class="g24 thirds" style="gap:30px 24px;margin-top:72px;border-top:1px solid rgba(255,255,255,.22);padding-top:44px">
 {%- for l in lists %}

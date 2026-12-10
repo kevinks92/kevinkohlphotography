@@ -4,6 +4,17 @@ projects_label: Projects
 projects_heading: Personal work, commissions, and publications.
 projects_intro: Limited collections and long-running series.
 cta:
+  button: Inquire
+  secondary_text: Services
+  secondary_link: /services/
   heading: See something you want to shoot together?
   body: Tell me the date, the place, and what the pictures are for and we can create a custom quote.
 show_cta: true
+all_projects: All projects
+ask_to_see: Ask to see it
+project_cta:
+  heading: Something here like what you need?
+  body: Tell me the date, the place and what the pictures are for. A price inside one business day.
+  button: Inquire
+  secondary_text: Portfolio
+  secondary_link: /portfolio/

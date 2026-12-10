@@ -14,3 +14,15 @@ agency_line: Property & Architecture represented by Lacey Wood Photography
 agency_url: https://laceywoodphoto.com/contact
 show_projects: true
 publish_skin: true
+instagram_label: Instagram
+nav_labels:
+  home: Home
+  services: Services
+  portfolio: Portfolio
+  about: About
+  testimonials: Testimonials
+  contact: Contact
+inquire_label: Inquire
+menu_label: Menu
+footer_site_label: Site
+footer_contact_label: Contact

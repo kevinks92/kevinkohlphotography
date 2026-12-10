@@ -144,5 +144,12 @@ routes:
         style: ghost
 show_cta: true
 cta:
+  button: Inquire
+  secondary_text: Services
+  secondary_link: /services/
   heading: Books are open.
   body: Tell me the date, place, and what the photos are for. I'd love to work with you.
+quotes_more: Read more of them →
+clients_label: Selected clients
+publications_label: Published in
+credentials_label: Credentials
