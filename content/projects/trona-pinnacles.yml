@@ -3,15 +3,12 @@ order: 3
 show: true
 blurb: Tufa spires left by a lake that drained ten thousand years ago, photographed across several winters.
 cover:
-  src: /images/uploads/trona-pinnacles/trona-22.jpg
+  src: /images/uploads/trona-pinnacles/trona-10.jpg
   alt: Gathering at the Trona Pinnacles
   caption: ''
   span: 6
   ar: 3/2
   pos: 50% 50%
-href: ''
-link_text: View the whole series
-gated: false
 intro: ''
 images:
   - src: /images/uploads/trona-pinnacles/trona-02.jpg
@@ -152,3 +149,6 @@ images:
     span: 12
     ar: 3/2
     pos: 50% 50%
+href: ''
+link_text: View the whole series
+gated: false
