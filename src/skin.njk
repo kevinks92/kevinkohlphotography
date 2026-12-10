@@ -21,7 +21,7 @@ eleventyExcludeFromCollections: true
 {%- if k.note %}<p style="color:rgba(255,255,255,.85);max-width:40ch">{{ k.note }}</p>{% endif %}
 <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:6px">
 {%- if k.series_href %}<a class="btn b-ochre" href="{{ k.series_href }}">{{ k.series_button or "View the series" }}</a>{% endif %}
-<a class="btn b-ghost" href="/">{{ k.back_button or "Back to the main site" }}</a>
+<a class="btn b-ghost" href="/portfolio/#projects">{{ k.back_button or "Back to the main site" }}</a>
 </div>
 {%- if k.consent %}<p class="small" style="color:rgba(255,255,255,.8);max-width:46ch">{{ k.consent }}</p>{% endif %}
 </div>
