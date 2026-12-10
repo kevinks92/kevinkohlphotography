@@ -27,6 +27,12 @@ photos:
   - /images/uploads/portraits/portrait-05.jpg
   - /images/uploads/portraits/portrait-06.jpg
   - /images/uploads/portraits/portrait-09.jpg
+  - /images/uploads/saline-valley/saline-14.jpg
+  - /images/uploads/saline-valley/saline-16.jpg
+  - /images/uploads/saline-valley/saline-21.jpg
+  - /images/uploads/saline-valley/saline-22.jpg
+  - /images/uploads/saline-valley/saline-25.jpg
+  - /images/uploads/saline-valley/saline-26.jpg
 images:
   - src: /images/uploads/portraits/portrait-01.jpg
     alt: Portrait
