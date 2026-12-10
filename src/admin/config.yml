@@ -384,6 +384,7 @@ collections:
           - { label: "Projects band heading", name: projects_heading, widget: string }
           - { label: "Projects band intro", name: projects_intro, widget: text, required: false,
               hint: "The short paragraph at the top right of the green Projects band. Each project row is edited under Projects." }
+          - { label: "'Back to projects' link", name: projects_back, widget: string, required: false, default: "Back to projects", hint: "The small link at the top of each project page, above its title." }
           - { label: "'All projects' link text", name: all_projects, widget: string, required: false, default: "All projects", hint: "At the bottom of each project page." }
           - { label: "'Ask to see it' button", name: ask_to_see, widget: string, required: false, default: "Ask to see it", hint: "Only shown on skin while the skin page is unpublished." }
           - label: "Project pages: closing call to action"
