@@ -16,7 +16,10 @@ next_steps:
   - A short call or email thread if anything needs settling.
   - A signed contract and deposit to hold the date.
 include_label: Useful to include
-include: Number of people for your session. If the photos are for business or personal use. Any inspiration you might have.
+include: |-
+  · Number of people for your session.
+  · Whether the photos are for business or personal use. 
+  · Any inspiration you might have.
 property_label: Property & architecture
 property_body: Booked through Lacey Wood Photography. [How that works](/services/#property-architecture).
 form:
