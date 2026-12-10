@@ -126,3 +126,6 @@ routes:
 cta:
   heading: Books are open.
   body: Tell me the date, place, and what the photos are for. I'd love to work with you.
+show_clients: false
+show_publications: false
+show_credentials: false

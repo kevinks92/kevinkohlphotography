@@ -144,8 +144,11 @@ collections:
               - { label: "Name", name: name, widget: string }
               - { label: "Role or city", name: role, widget: string, required: false }
 
+          - { label: "Show selected clients", name: show_clients, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
           - { label: "Selected clients", name: clients, widget: list, required: false, field: { label: Client, name: name, widget: string } }
+          - { label: "Show published in", name: show_publications, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
           - { label: "Published in", name: publications, widget: list, required: false, field: { label: Publication, name: name, widget: string } }
+          - { label: "Show credentials", name: show_credentials, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
           - { label: "Credentials", name: credentials, widget: list, required: false, field: { label: Credential, name: name, widget: string } }
 
           - label: "Booking routes"

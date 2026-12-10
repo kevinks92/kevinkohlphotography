@@ -51,15 +51,22 @@ section: home
 </blockquote>
 {%- endfor %}
 </div>
+{#- Each list has its own Show switch in /admin (Home page); the row only
+    appears when at least one shown list has entries. -#}
+{%- set lists = [] %}
+{%- if h.show_clients and h.clients and h.clients.length %}{% set lists = (lists.push(["Selected clients", h.clients]), lists) %}{% endif %}
+{%- if h.show_publications and h.publications and h.publications.length %}{% set lists = (lists.push(["Published in", h.publications]), lists) %}{% endif %}
+{%- if h.show_credentials and h.credentials and h.credentials.length %}{% set lists = (lists.push(["Credentials", h.credentials]), lists) %}{% endif %}
+{%- if lists.length %}
 <div class="g24 thirds" style="gap:30px 24px;margin-top:72px;border-top:1px solid rgba(255,255,255,.22);padding-top:44px">
-{%- set lists = [["Selected clients", h.clients], ["Published in", h.publications], ["Credentials", h.credentials]] %}
-{%- for l in lists %}{% if l[1] and l[1].length %}
+{%- for l in lists %}
 <div style="grid-column:{{ [1, 9, 17][loop.index0] }} / span 7;display:flex;flex-direction:column;gap:12px">
 <p class="label" style="color:var(--ochre-light)">{{ l[0] }}</p>
 <p style="color:rgba(255,255,255,.92);line-height:2">{% for x in l[1] %}{{ x }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
 </div>
-{%- endif %}{% endfor %}
+{%- endfor %}
 </div>
+{%- endif %}
 </div>
 </section>
 
