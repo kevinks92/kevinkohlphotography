@@ -3,9 +3,13 @@ layout: base.njk
 section: home
 ---
 {%- set h = cms.home -%}
-<section class="wrap" style="padding-top:18px;padding-bottom:34px">
+<section class="wrap" style="padding-top:18px;padding-bottom:34px;display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap">
 {#- The board has no h1; the eyebrow line becomes it (one h1 per page). -#}
 <h1 class="label" style="color:var(--ink2)">{{ cms.settings.eyebrow }}</h1>
+{#- Shortcut for visitors who don't want to scroll the gallery (Kevin asked). -#}
+{%- if h.show_top_portfolio_link != false %}
+<a class="ui" href="/portfolio/" style="display:inline-flex;align-items:center;min-height:44px">{{ h.top_portfolio_link or "See the full portfolio →" }}</a>
+{%- endif %}
 </section>
 
 {#- An include containing asyncEach renders nothing inside {% if %}, so

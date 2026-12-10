@@ -3,6 +3,6 @@
 {%- set images = cms.homeGallery %}{% set rows = cms.homeRows %}{% set eagerCount = 2 %}{% set keepRows = true %}
 {% include ("partials/justified.njk" if rows else "partials/gallery.njk") %}
 <div style="display:flex;justify-content:center;margin-top:48px">
-<a class="btn b-ghost" href="/portfolio/">See the full portfolio</a>
+<a class="btn b-ghost" href="/portfolio/">{{ cms.home.portfolio_button or "See the full portfolio" }}</a>
 </div>
 </section>

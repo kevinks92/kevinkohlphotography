@@ -1,3 +1,5 @@
+show_top_portfolio_link: true
+top_portfolio_link: See the full portfolio →
 show_gallery: true
 home_photos:
   - /images/uploads/portraits/portrait-01.jpg
@@ -93,6 +95,7 @@ home_photos:
   - /images/uploads/property-architecture/property-holliston-02.jpg
   - /images/uploads/property-architecture/property-sierra-madre-07.jpg
   - /images/uploads/property-architecture/property-sierra-madre-09.jpg
+portfolio_button: See the full portfolio
 show_quotes: true
 quotes_label: In their words
 quotes_heading: What is it like to work with Kevin?
