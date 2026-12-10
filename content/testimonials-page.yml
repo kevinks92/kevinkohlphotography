@@ -10,7 +10,7 @@ form_heading: Worked with me? Tell me how it went.
 form_body: All I need are a few sentences. I appreciate you!
 name_label: Your name
 email_label: Email
-role_label: Role or city
+role_label: Profession and city
 role_placeholder: e.g. Architect, Culver City
 session_label: Services
 session_options:
