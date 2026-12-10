@@ -371,7 +371,7 @@ collections:
           hint: "Lower numbers come first on the Portfolio page." }
       - { label: "Short note", name: note, widget: string, required: false,
           hint: "Sits on the right of the section rule. [text](/link) makes a link." }
-      - label: "Portfolio page selection"
+      - label: "Portfolio page preview (selection)"
         name: selection
         widget: photo_arranger
         required: false
@@ -383,7 +383,7 @@ collections:
         widget: photo_arranger
         required: false
         hint: "The order of the section's full gallery page. Which photos appear is set by this section's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
-      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true,
+      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true, preview: false,
           hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
           summary: "{{fields.alt}}",
           fields: *image_fields }
@@ -413,7 +413,7 @@ collections:
         widget: photo_arranger
         required: false
         hint: "The order of the project's page, /projects/<name>/. Which photos appear is set by the project's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
-      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true,
+      - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true, preview: false,
           hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
           summary: "{{fields.alt}}",
           fields: *image_fields }

@@ -183,4 +183,12 @@
   }
 
   CMS.registerFieldType("photo_arranger", Arranger, ArrangerPreview);
+
+  // Preview pane: keep any other photo small, so a long entry is easy to scan.
+  if (CMS.registerPreviewStyle) {
+    CMS.registerPreviewStyle(
+      'section[data-field-type="image"] img, section[data-field-type="file"] img { max-height: 160px !important; width: auto !important; }',
+      { raw: true }
+    );
+  }
 })();
