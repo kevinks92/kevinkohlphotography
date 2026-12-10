@@ -20,7 +20,8 @@ permalink: /about/
 </div>
 </div>
 <div class="about-photo">
-{% plate a.portrait, { cls: "rv", span: 9, eager: true } %}
+{#- Above the fold: no fade-in (.rv), so the portrait shows the moment it loads. -#}
+{% plate a.portrait, { span: 9, eager: true } %}
 {%- if a.portrait.caption %}<p class="micro" style="color:var(--ink3);margin-top:14px">{{ a.portrait.caption }}</p>{% endif %}
 </div>
 </div>
