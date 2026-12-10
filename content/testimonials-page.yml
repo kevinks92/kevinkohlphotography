@@ -12,7 +12,7 @@ name_label: Your name
 email_label: Email
 role_label: Profession and city
 role_placeholder: e.g. Architect, Culver City
-session_label: Services
+session_label: Service
 session_options:
   - Portrait
   - Couple, maternity or family
