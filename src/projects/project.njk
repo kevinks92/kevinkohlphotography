@@ -34,8 +34,8 @@ eleventyComputed:
 
 <section class="wrap" style="padding-bottom:88px">
 {%- if not project.intro %}<div style="border-top:1.5px solid var(--ink);margin-bottom:28px"></div>{% endif %}
-{%- set images = project.images %}{% set eagerCount = 2 %}
-{% include "partials/gallery.njk" %}
+{%- set images = project.images %}{% set rows = project.rows %}{% set eagerCount = 2 %}
+{% include ("partials/justified.njk" if rows else "partials/gallery.njk") %}
 </section>
 
 <nav class="wrap" aria-label="More projects" style="padding-bottom:24px">

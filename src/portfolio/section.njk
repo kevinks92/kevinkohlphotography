@@ -26,8 +26,8 @@ eleventyComputed:
 
 <section class="wrap" style="padding-bottom:88px">
 <div style="border-top:1.5px solid var(--ink);margin-bottom:28px"></div>
-{%- set images = gal.images %}{% set eagerCount = 2 %}
-{% include "partials/gallery.njk" %}
+{%- set images = gal.images %}{% set rows = gal.rows %}{% set eagerCount = 2 %}
+{% include ("partials/justified.njk" if rows else "partials/gallery.njk") %}
 </section>
 
 <nav class="wrap" aria-label="More portfolio sections" style="padding-bottom:24px">

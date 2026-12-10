@@ -10,6 +10,25 @@ cover:
   ar: 3/2
   pos: 50% 50%
 intro: ''
+photos:
+  - /images/uploads/new-zealand/new-zealand-01.jpg
+  - /images/uploads/new-zealand/new-zealand-02.jpg
+  - /images/uploads/new-zealand/new-zealand-03.jpg
+  - /images/uploads/new-zealand/new-zealand-04.jpg
+  - /images/uploads/new-zealand/new-zealand-05.jpg
+  - /images/uploads/new-zealand/new-zealand-06.jpg
+  - /images/uploads/new-zealand/new-zealand-07.jpg
+  - /images/uploads/new-zealand/new-zealand-08.jpg
+  - /images/uploads/new-zealand/new-zealand-09.jpg
+  - /images/uploads/new-zealand/new-zealand-10.jpg
+  - /images/uploads/new-zealand/new-zealand-11.jpg
+  - /images/uploads/new-zealand/new-zealand-12.jpg
+  - /images/uploads/new-zealand/new-zealand-13.jpg
+  - /images/uploads/new-zealand/new-zealand-14.jpg
+  - /images/uploads/new-zealand/new-zealand-15.jpg
+  - /images/uploads/new-zealand/new-zealand-16.jpg
+  - /images/uploads/new-zealand/new-zealand-17.jpg
+  - /images/uploads/new-zealand/new-zealand-18.jpg
 images:
   - src: /images/uploads/new-zealand/new-zealand-01.jpg
     alt: New Zealand landscape
