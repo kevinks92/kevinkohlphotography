@@ -3,7 +3,16 @@ show: true
 short_title: Portraits
 order: 1
 note: Headshots, branding sittings and fine-art portraiture.
-selection: ''
+selection:
+  - /images/uploads/portraits/portrait-01.jpg
+  - /images/uploads/portraits/portrait-08.jpg
+  - /images/uploads/portraits/portrait-15.jpg
+  - /images/uploads/portraits/portrait-16.jpg
+  - /images/uploads/portraits/portrait-18.jpg
+  - /images/uploads/portraits/portrait-11.jpg
+  - /images/uploads/portraits/portrait-07.jpg
+  - /images/uploads/portraits/portrait-03.jpg
+  - /images/uploads/portraits/portrait-13.jpg
 more_text: ''
 photos:
   - /images/uploads/portraits/portrait-01.jpg
@@ -15,10 +24,17 @@ photos:
   - /images/uploads/portraits/portrait-07.jpg
   - /images/uploads/portraits/portrait-03.jpg
   - /images/uploads/portraits/portrait-13.jpg
-  - /images/uploads/saline-valley/saline-21.jpg
-  - /images/uploads/saline-valley/saline-22.jpg
-  - /images/uploads/saline-valley/saline-25.jpg
-  - /images/uploads/saline-valley/saline-26.jpg
+  - /images/uploads/portraits/portrait-02.jpg
+  - /images/uploads/portraits/portrait-04.jpg
+  - /images/uploads/portraits/portrait-05.jpg
+  - /images/uploads/portraits/portrait-06.jpg
+  - /images/uploads/portraits/portrait-09.jpg
+  - /images/uploads/portraits/portrait-10.jpg
+  - /images/uploads/portraits/portrait-12.jpg
+  - /images/uploads/portraits/portrait-14.jpg
+  - /images/uploads/portraits/portrait-17.jpg
+  - /images/uploads/portraits/cathedralsfinals-1.webp
+  - /images/uploads/portraits/heidiheadshot-1.webp
 images:
   - src: /images/uploads/portraits/portrait-01.jpg
     alt: Portrait

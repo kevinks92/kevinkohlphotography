@@ -3,7 +3,16 @@ show: true
 short_title: Music & Editorial
 order: 4
 note: Artists on stage, on set and on the record.
-selection: ''
+selection:
+  - /images/uploads/music-editorial/music-electroluxx-01.jpg
+  - /images/uploads/music-editorial/music-electroluxx-02.jpg
+  - /images/uploads/music-editorial/music-electroluxx-03.jpg
+  - /images/uploads/music-editorial/music-electroluxx-04.jpg
+  - /images/uploads/music-editorial/music-electroluxx-05.jpg
+  - /images/uploads/music-editorial/music-electroluxx-06.jpg
+  - /images/uploads/music-editorial/music-electroluxx-07.jpg
+  - /images/uploads/music-editorial/music-electroluxx-08.jpg
+  - /images/uploads/music-editorial/music-electroluxx-09.jpg
 more_text: ''
 photos:
   - /images/uploads/music-editorial/music-electroluxx-01.jpg
@@ -64,6 +73,13 @@ photos:
   - /images/uploads/music-editorial/music-boy2k-cadillac-10.jpg
   - /images/uploads/music-editorial/music-boy2k-cadillac-11.jpg
   - /images/uploads/music-editorial/music-boy2k-cadillac-12.jpg
+  - /images/uploads/music-editorial/cathedrals-1.webp
+  - /images/uploads/music-editorial/cathedrals-2.webp
+  - /images/uploads/music-editorial/cathedrals-3.webp
+  - /images/uploads/music-editorial/cathedrals-4.webp
+  - /images/uploads/music-editorial/cathedrals-5.webp
+  - /images/uploads/music-editorial/cathedrals-6.webp
+  - /images/uploads/music-editorial/cathedrals-7.webp
 images:
   - src: /images/uploads/music-editorial/music-electroluxx-01.jpg
     alt: BOY2K performing at Electroluxx

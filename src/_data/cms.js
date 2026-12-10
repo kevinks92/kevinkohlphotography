@@ -111,44 +111,17 @@ async function autoLayout(srcs) {
   return out;
 }
 
-// --- Sections mirror their Assets folders -----------------------------------
-// Each portfolio section and project shows exactly the photos in its own
-// folder, src/images/uploads/<slug>/ (Assets → uploads → <slug> in /admin).
-// Upload into a folder and the photo joins that gallery; move it to another
-// folder and it moves gallery. Photos already in the entry's Photographs list
-// keep their order, alt text, caption, width and shape (looked up by file
-// name, so a moved photo keeps its alt text). Photos only in the folder come
-// after them, in filename order, laid out automatically at their true shape.
-// A section with no folder at all keeps using its list as before.
-function folderFiles(slug) {
-  const dir = path.join(UPLOADS, slug);
-  if (!slug || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return null;
-  return fs
-    .readdirSync(dir)
-    .filter((f) => !f.startsWith(".") && IMG_RE.test(f))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
-}
-
-async function mirrorFolder(entry, metaByName) {
-  const files = folderFiles(entry.slug);
-  if (!files) return entry.images || [];
-  // An empty folder keeps the list's "photograph to come" placeholders.
-  if (!files.length) return (entry.images || []).filter((i) => i && !i.src);
-  // Order: the arranger (`photos`, set in /admin), then the older Photo
-  // details list, then any other photo in the folder by file name. Every
-  // photo is laid out automatically at its true shape (justified rows).
-  const inFolder = new Set(files);
-  const order = [];
-  const seen = new Set();
-  const add = (src) => {
-    const n = path.basename(String(src || ""));
-    if (n && inFolder.has(n) && !seen.has(n)) { seen.add(n); order.push(n); }
-  };
-  (entry.photos || []).forEach(add);
-  (entry.images || []).forEach((i) => i && add(i.src));
-  files.forEach(add);
-  const base = `/images/uploads/${entry.slug}/`;
-  const laid = await autoLayout(order.map((f) => base + f));
+// --- Section and project galleries ------------------------------------------
+// What /admin shows is what the site shows: a section's or project's gallery
+// is exactly its "All photos, in order" list (`photos`, the arranger), in
+// that order. A photo removed there stays in Assets and can be added back.
+// Alt text, captions and focal points come from the optional Photo details
+// list (by file name). With no photos picked yet, the old "photograph to
+// come" placeholders in Photo details still show.
+async function buildGallery(entry, metaByName) {
+  const picks = (entry.photos || []).filter(Boolean);
+  if (!picks.length) return (entry.images || []).filter((i) => i && !i.src);
+  const laid = await autoLayout(picks);
   return laid.map((p) => {
     const m = metaByName[path.basename(p.src)];
     return m ? { ...p, alt: m.alt || p.alt, caption: m.caption || "", pos: m.pos || p.pos } : p;
@@ -212,13 +185,11 @@ module.exports = async function () {
     // A gated project (skin) only gets its photos once Kevin turns on
     // Site settings → "Publish the skin page". See CLAUDE.md §13.
     if (pr.gated && !settings.publish_skin) continue;
-    pr.images = await mirrorFolder(pr, metaByName);
-    pr.rows = pr.images.some((i) => i.src) && folderFiles(pr.slug) ? toRows(pr.images) : null;
-    // A cover moved out of the folder falls back to the first photo.
-    const names = new Set(pr.images.map((i) => path.basename(i.src)));
-    if (folderFiles(pr.slug) && (!pr.cover?.src || !names.has(path.basename(pr.cover.src))) && pr.images[0]) {
-      pr.cover = { ...pr.images[0] };
-    }
+    pr.images = await buildGallery(pr, metaByName);
+    pr.rows = pr.images.some((i) => i.src) ? toRows(pr.images) : null;
+    // No cover picked (or its file is gone): use the first photo.
+    const coverOk = pr.cover?.src && fs.existsSync(path.join(UPLOADS, findUpload(String(pr.cover.src).replace(/^\/?images\/uploads\//, ""))));
+    if (!coverOk && pr.images[0] && pr.images[0].src) pr.cover = { ...pr.images[0] };
   }
   // Only testimonials Kevin has switched to Approved are ever published.
   const testimonials = readFolder("testimonials")
@@ -241,8 +212,8 @@ module.exports = async function () {
   const galleries = [];
   // A section switched off in /admin (Show on the site) is left out entirely.
   for (const g of rawGalleries.filter((x) => x.show !== false)) {
-    g.images = await mirrorFolder(g, metaByName);
-    g.rows = g.images.some((i) => i.src) && folderFiles(g.slug) ? toRows(g.images) : null;
+    g.images = await buildGallery(g, metaByName);
+    g.rows = g.images.some((i) => i.src) ? toRows(g.images) : null;
     const all = g.images;
     const known = Object.fromEntries(all.map((i) => [path.basename(i.src), i]));
     // Picked photos that have since moved to another folder drop out.

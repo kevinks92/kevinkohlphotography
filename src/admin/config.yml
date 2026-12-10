@@ -41,10 +41,9 @@ backend:
 # responsive derivatives at build time. Content files store the public path.
 # Photos are kept in one subfolder per section (portraits,
 # couples-maternity-family, events, music-editorial, property-architecture,
-# and one per project) and each section's gallery mirrors its folder:
-# upload into a folder to add a photo, move it to another folder to move it
-# to that gallery (see mirrorFolder in src/_data/cms.js). The folder name
-# must match the section's file name (its slug).
+# and one per project) to keep Assets tidy. Folders don't decide what shows:
+# each section's "All photos, in order" arranger does (buildGallery in
+# src/_data/cms.js), so a photo can sit in Assets without being published.
 media_folder: "src/images/uploads"
 public_folder: "/images/uploads"
 
@@ -386,14 +385,14 @@ collections:
         name: selection
         widget: photo_arranger
         required: false
-        hint: "The few photos shown for this section on the Portfolio page, in this order. Select a group (click, Shift-click, or tick) and drag it or use the buttons to move it. Laid out automatically at their true shape. Leave empty to show the first 9 photos below. Every photo below is on the section's full gallery page."
+        hint: "The few photos shown for this section on the Portfolio page, in this order. Select a group (click, Shift-click, or tick) and drag it or use the buttons to move it. Laid out automatically at their true shape. Leave empty to show the first 9 of 'All photos, in order'."
       - { label: "Full gallery button text", name: more_text, widget: string, required: false,
           hint: "Defaults to 'See full gallery'." }
       - label: "All photos, in order"
         name: photos
         widget: photo_arranger
         required: false
-        hint: "The order of the section's full gallery page. Which photos appear is set by this section's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
+        hint: "Exactly the photos on this section's full gallery page, in this order. '+ Add photos' picks from Assets; 'Remove' takes a photo off the site but leaves it in Assets so you can add it back. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
       - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true, preview: false,
           hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
           summary: "{{fields.alt}}",
@@ -423,7 +422,7 @@ collections:
         name: photos
         widget: photo_arranger
         required: false
-        hint: "The order of the project's page, /projects/<name>/. Which photos appear is set by the project's folder in Assets: upload or move photos there and they're added at the end. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
+        hint: "Exactly the photos on the project's page, /projects/<name>/, in this order. '+ Add photos' picks from Assets; 'Remove' takes a photo off the site but leaves it in Assets so you can add it back. Select a group (click, Shift-click or tick) and drag it, or use the buttons. Laid out automatically at their true shape."
       - { label: "Photo details (optional)", name: images, widget: list, required: false, collapsed: true, preview: false,
           hint: "Only for alt text, captions or crop position on particular photos. Order and layout come from 'All photos, in order' above.",
           summary: "{{fields.alt}}",

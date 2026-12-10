@@ -10,7 +10,42 @@ cover:
   ar: 3/2
   pos: 50% 50%
 intro: ''
-photos: ''
+photos:
+  - /images/uploads/skin/skin-01.jpg
+  - /images/uploads/skin/skin-02.jpg
+  - /images/uploads/skin/skin-03.jpg
+  - /images/uploads/skin/skin-04.jpg
+  - /images/uploads/skin/skin-05.jpg
+  - /images/uploads/skin/skin-06.jpg
+  - /images/uploads/skin/skin-07.jpg
+  - /images/uploads/skin/skin-08.jpg
+  - /images/uploads/skin/skin-09.jpg
+  - /images/uploads/skin/skin-10.jpg
+  - /images/uploads/skin/skin-11.jpg
+  - /images/uploads/skin/skin-12.jpg
+  - /images/uploads/skin/skin-13.jpg
+  - /images/uploads/skin/skin-14.jpg
+  - /images/uploads/skin/skin-15.jpg
+  - /images/uploads/skin/skin-16.jpg
+  - /images/uploads/skin/skin-17.jpg
+  - /images/uploads/skin/skin-18.jpg
+  - /images/uploads/skin/skin-19.jpg
+  - /images/uploads/skin/skin-20.jpg
+  - /images/uploads/skin/skin-21.jpg
+  - /images/uploads/skin/skin-22.jpg
+  - /images/uploads/skin/skin-23.jpg
+  - /images/uploads/skin/skin-24.jpg
+  - /images/uploads/skin/skin-25.jpg
+  - /images/uploads/skin/skin-26.jpg
+  - /images/uploads/skin/skin-27.jpg
+  - /images/uploads/skin/skin-28.jpg
+  - /images/uploads/skin/skin-29.jpg
+  - /images/uploads/skin/skin-30.jpg
+  - /images/uploads/skin/skin-31.jpg
+  - /images/uploads/skin/skin-32.jpg
+  - /images/uploads/skin/skin-33.jpg
+  - /images/uploads/skin/skin-34.jpg
+  - /images/uploads/skin/skin-35.jpg
 images: []
 href: /skin/
 link_text: Enter the series

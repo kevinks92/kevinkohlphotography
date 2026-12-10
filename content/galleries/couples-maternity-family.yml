@@ -3,7 +3,16 @@ show: true
 short_title: Couples & Family
 order: 2
 note: Engagements, elopements, maternity and families.
-selection: ''
+selection:
+  - /images/uploads/couples-maternity-family/couples-01.jpg
+  - /images/uploads/couples-maternity-family/couples-03.jpg
+  - /images/uploads/couples-maternity-family/couples-02.jpg
+  - /images/uploads/couples-maternity-family/couples-04.jpg
+  - /images/uploads/couples-maternity-family/couples-05.jpg
+  - /images/uploads/couples-maternity-family/couples-06.jpg
+  - /images/uploads/couples-maternity-family/couples-07.jpg
+  - /images/uploads/couples-maternity-family/couples-22.jpg
+  - /images/uploads/couples-maternity-family/couples-23.jpg
 more_text: ''
 photos:
   - /images/uploads/couples-maternity-family/couples-01.jpg
