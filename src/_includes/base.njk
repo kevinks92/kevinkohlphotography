@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- set siteTitle = s.site_title or (s.name + " · Los Angeles Photographer") -%}
-{%- set pageTitle = (title + " · " + s.name) if title else siteTitle -%}
+{%- set pageTitle = (s.name + " · " + title) if title else siteTitle -%}
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ description or s.description }}">
 <meta property="og:title" content="{{ pageTitle }}">

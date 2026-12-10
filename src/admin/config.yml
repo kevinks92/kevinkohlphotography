@@ -79,7 +79,7 @@ collections:
         fields:
           - { label: "Name", name: name, widget: string, default: "Kevin Kohl" }
           - { label: "Link preview title", name: site_title, widget: string, required: false, default: "Kevin Kohl · Los Angeles Photographer",
-              hint: "The title shown when you text or post a link to the home page, and in the browser tab. Other pages show 'Page · Name'." }
+              hint: "The title shown when you text or post a link to the home page, and in the browser tab. Other pages show 'Name · Page', e.g. 'Kevin Kohl · Services'." }
           - label: "Link preview image"
             name: share_image
             widget: object
