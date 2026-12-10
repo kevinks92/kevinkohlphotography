@@ -1,6 +1,6 @@
 label: Contact
 heading: Books are open.
-intro: Tell me the date, place, and what the photos are for. I'd love to work with you.
+intro: Let me know your preferred date, place, and what the photos are for. I'd love to work with you.
 availability: ''
 promise: Most responses come within one business day.
 subjects:
@@ -20,7 +20,7 @@ show_helper: true
 helper_heading: Not sure what you need?
 helper_body: Describe the job in a few sentences, and I will guide you.
 direct_label: Or just write to me
-next_label: What happens next
 include_label: Useful to include
-property_label: Property & architecture
+next_label: What happens next
 property_body: Booked through Lacey Wood Photography. [How that works](/services/#property-architecture).
+property_label: Property & architecture
