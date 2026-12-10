@@ -205,3 +205,33 @@
       });
   });
 })();
+
+// skin gate as a pop-up on the Portfolio page. Without JS the links go to
+// the /skin/ page instead. The gallery behind it stays noindex.
+(function () {
+  var triggers = document.querySelectorAll("[data-gate]");
+  if (!triggers.length) return;
+  var opener = null;
+  Array.prototype.forEach.call(triggers, function (t) {
+    var dlg = document.getElementById(t.getAttribute("data-gate"));
+    if (!dlg || typeof dlg.showModal !== "function") return;
+    t.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      opener = t;
+      dlg.showModal();
+      document.documentElement.style.overflow = "hidden";
+    });
+    if (dlg.dataset.wired) return;
+    dlg.dataset.wired = "1";
+    Array.prototype.forEach.call(dlg.querySelectorAll("[data-gate-close]"), function (b) {
+      b.addEventListener("click", function () { dlg.close(); });
+    });
+    // A click on the dimmed backdrop (outside the panel) closes it too.
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () {
+      document.documentElement.style.overflow = "";
+      if (opener) opener.focus();
+    });
+  });
+})();
