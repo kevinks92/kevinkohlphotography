@@ -78,6 +78,8 @@ collections:
         file: "content/settings.yml"
         fields:
           - { label: "Name", name: name, widget: string, default: "Kevin Kohl" }
+          - { label: "Link preview title", name: site_title, widget: string, required: false, default: "Kevin Kohl · Los Angeles Photographer",
+              hint: "The title shown when you text or post a link to the home page, and in the browser tab. Other pages show 'Page · Name'." }
           - { label: "Eyebrow line", name: eyebrow, widget: string,
               hint: "The line under the header on the home page." }
           - { label: "Short description", name: description, widget: text,
