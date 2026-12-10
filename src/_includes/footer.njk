@@ -5,7 +5,7 @@
 <div class="g24" style="gap:36px 24px">
 <div style="grid-column:span 8;display:flex;flex-direction:column;gap:14px">
 <p class="disp" style="font-size:22px;font-weight:500;color:var(--paper)">{{ s.name }}</p>
-<p class="small">{{ s.description }}</p>
+<p class="small">{{ s.description | lines | safe }}</p>
 {%- if s.address or s.locality %}
 <p class="micro" style="color:rgba(255,255,255,.72)">{{ s.address }}{% if s.address and s.locality %} · {% endif %}{{ s.locality }}</p>
 {%- endif %}

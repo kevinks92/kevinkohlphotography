@@ -25,7 +25,7 @@ eleventyComputed:
 <p class="label" style="color:var(--ink2)"><a href="/portfolio/#projects" style="color:inherit">{{ cms.portfolio.projects_back or "Back to projects" }}</a></p>
 <h1 class="d0">{{ project.title }}</h1>
 </div>
-<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ project.blurb }}</p>
+<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ project.blurb | lines | safe }}</p>
 </div>
 </section>
 

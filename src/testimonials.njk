@@ -16,7 +16,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 <h1 class="d0">{{ tp.heading }}</h1>
 </div>
 {%- set showLink = tp.intro_link and tp.show_form != false %}
-{%- if tp.intro or showLink %}<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if showLink %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>{% endif %}
+{%- if tp.intro or showLink %}<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro | lines | safe }}{% if showLink %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>{% endif %}
 </div>
 </section>
 
@@ -27,7 +27,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 {%- for t in cms.testimonials %}
 <blockquote class="rv" style="grid-column:{{ 1 if loop.index0 % 2 == 0 else 14 }} / span 11;margin:0;display:flex;flex-direction:column;gap:18px">
 <span aria-hidden="true" style="display:block;width:38px;height:1.5px;background:var(--persimmon)"></span>
-<p class="disp" style="font-size:22px;line-height:1.5;font-weight:400">{{ t.quote }}</p>
+<p class="disp" style="font-size:22px;line-height:1.5;font-weight:400">{{ t.quote | lines | safe }}</p>
 <p class="micro" style="color:var(--ink3)">{{ t.name }}{% if t.role %} · {{ t.role }}{% endif %}{% if t.session %} · {{ t.session }}{% endif %}</p>
 </blockquote>
 {%- endfor %}
@@ -45,7 +45,7 @@ description: "What clients say about being photographed by Kevin Kohl."
 <div style="grid-column:1 / span 9;display:flex;flex-direction:column;gap:16px">
 <p class="label" style="color:var(--persimmon)">{{ tp.form_label }}</p>
 <h2 class="d2">{{ tp.form_heading }}</h2>
-<p style="color:var(--ink2)">{{ tp.form_body }}</p>
+<p style="color:var(--ink2)">{{ tp.form_body | lines | safe }}</p>
 </div>
 <form class="inq" style="grid-column:12 / span 13"
   {%- set formKey = s.web3forms_key_testimonial %}{% set mailSubject = "Testimonial for approval" %}{% include "partials/form-attrs.njk" %}

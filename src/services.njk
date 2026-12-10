@@ -11,7 +11,7 @@ permalink: /services/
 <p class="label" style="color:var(--ink2)">{{ sv.label }}</p>
 <h1 class="d0">{{ sv.heading }}</h1>
 </div>
-{%- if sv.intro %}<p class="lead" style="grid-column:15 / span 10;color:var(--ink2)">{{ sv.intro }}</p>{% endif %}
+{%- if sv.intro %}<p class="lead" style="grid-column:15 / span 10;color:var(--ink2)">{{ sv.intro | lines | safe }}</p>{% endif %}
 </div>
 </section>
 
@@ -24,7 +24,7 @@ permalink: /services/
 <p class="label" style="color:var(--{{ 'clay' if c.represented else 'persimmon' }})">{{ c.label }}</p>
 <h2 class="d2">{{ c.title }}</h2>
 <div class="prose" style="color:var(--ink2)">{{ c.blurb | md | safe }}</div>
-{%- if c.note %}<p class="small" style="color:var(--ink2)">{{ c.note }}</p>{% endif %}
+{%- if c.note %}<p class="small" style="color:var(--ink2)">{{ c.note | lines | safe }}</p>{% endif %}
 {%- if c.represented %}
 <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
 {%- for b in c.buttons %}
@@ -51,12 +51,12 @@ permalink: /services/
 <div class="rv" style="grid-column:1 / span 10;display:flex;flex-direction:column;gap:14px">
 <p class="label" style="color:var(--persimmon)">{{ ad.label }}</p>
 <h2 class="d2">{{ ad.heading }}</h2>
-{%- if ad.intro %}<p style="color:var(--ink2)">{{ ad.intro }}</p>{% endif %}
+{%- if ad.intro %}<p style="color:var(--ink2)">{{ ad.intro | lines | safe }}</p>{% endif %}
 </div>
 <ul class="rv addons" style="grid-column:12 / span 13">
 {%- for it in ad.items %}
 <li>
-<div><p class="d4">{{ it.name }}</p>{% if it.description %}<p class="small" style="color:var(--ink2)">{{ it.description }}</p>{% endif %}</div>
+<div><p class="d4">{{ it.name }}</p>{% if it.description %}<p class="small" style="color:var(--ink2)">{{ it.description | lines | safe }}</p>{% endif %}</div>
 {%- if it.price %}<p class="disp addons__price">{{ it.price }}</p>{% endif %}
 </li>
 {%- endfor %}
@@ -81,7 +81,7 @@ permalink: /services/
 {%- for item in sv.how %}
 <div class="rv" style="display:flex;flex-direction:column;gap:10px">
 <h3 class="d4" style="color:var(--paper)">{{ item.title }}</h3>
-<p class="small" style="color:rgba(255,255,255,.88)">{{ item.body }}</p>
+<p class="small" style="color:rgba(255,255,255,.88)">{{ item.body | lines | safe }}</p>
 </div>
 {%- endfor %}
 </div>
@@ -96,8 +96,8 @@ permalink: /services/
 <div class="rv" style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:16px">
 <p class="label" style="color:var(--ink2)">{{ pr.label }}</p>
 <h2 class="d2">{{ pr.heading }}</h2>
-<p style="color:var(--ink2)">{{ pr.body }}</p>
-{%- if pr.note %}<p class="small" style="color:var(--ink2)">{{ pr.note }}</p>{% endif %}
+<p style="color:var(--ink2)">{{ pr.body | lines | safe }}</p>
+{%- if pr.note %}<p class="small" style="color:var(--ink2)">{{ pr.note | lines | safe }}</p>{% endif %}
 <div style="padding-top:6px"><a class="btn b-ghost" href="/contact/?type=Prints">{{ pr.button or "Ask about prints" }}</a></div>
 </div>
 <div style="grid-column:14 / span 11">{% plate pr.image, { cls: "rv", span: 11 } %}</div>

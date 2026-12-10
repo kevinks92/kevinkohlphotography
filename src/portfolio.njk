@@ -42,7 +42,7 @@ permalink: /portfolio/
 <p class="label" style="color:var(--ochre-light)">{{ pf.projects_label or "Projects" }}</p>
 <h2 class="d2" style="color:var(--paper)">{{ pf.projects_heading }}</h2>
 </div>
-{%- if pf.projects_intro %}<p class="small" style="color:rgba(255,255,255,.88);max-width:42ch">{{ pf.projects_intro }}</p>{% endif %}
+{%- if pf.projects_intro %}<p class="small" style="color:rgba(255,255,255,.88);max-width:42ch">{{ pf.projects_intro | lines | safe }}</p>{% endif %}
 </div>
 <div style="border-top:1px solid rgba(255,255,255,.22);padding-top:28px;display:flex;flex-direction:column;gap:26px">
 {%- asyncEach p in cms.projects %}
@@ -66,7 +66,7 @@ permalink: /portfolio/
 {%- endif %}
 <div style="display:flex;flex-direction:column;gap:6px">
 <h3 class="d3">{% if gate %}<span style="color:var(--paper)">{{ p.title }}</span>{% else %}<a class="proj-open proj-title" href="{{ page }}" data-lb-set="{{ p.slug }}">{{ p.title }}</a>{% endif %}</h3>
-<p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
+<p class="small" style="color:rgba(255,255,255,.85);max-width:54ch">{{ p.blurb | lines | safe }}{% if hidden and cms.skin.unpublished_note %} {{ cms.skin.unpublished_note }}{% endif %}</p>
 </div>
 {%- if hidden %}
 <a class="btn b-ghost" href="/contact/?type=Something%20else">{{ pf.ask_to_see or "Ask to see it" }}</a>

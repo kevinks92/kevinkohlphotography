@@ -69,6 +69,11 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("md", (s) => md.render(String(s || "")));
   eleventyConfig.addFilter("mdInline", (s) => md.renderInline(String(s || "")));
+  // Multi-line text from /admin: keep the line breaks Kevin types.
+  eleventyConfig.addFilter("lines", (s) =>
+    String(s || "").trim()
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+      .replace(/\r?\n/g, "<br>"));
   eleventyConfig.addFilter("sortByOrder", (arr) =>
     [...(arr || [])].sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || String(a.title).localeCompare(String(b.title)))
   );

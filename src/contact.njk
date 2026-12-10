@@ -12,7 +12,7 @@ permalink: /contact/
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:22px">
 <p class="label" style="color:var(--ink2)">{{ c.label or "Contact" }}</p>
 <h1 class="d0">{{ c.heading }}</h1>
-{%- if c.intro %}<p class="lead" style="color:var(--ink2);max-width:40ch">{{ c.intro }}</p>{% endif %}
+{%- if c.intro %}<p class="lead" style="color:var(--ink2);max-width:40ch">{{ c.intro | lines | safe }}</p>{% endif %}
 </div>
 {%- if c.availability %}
 <p class="small" style="grid-column:17 / span 8;color:var(--ink3)">{{ c.availability }}</p>
@@ -56,7 +56,7 @@ permalink: /contact/
 </div>
 <div>
 <p class="label">{{ c.include_label or "Useful to include" }}</p>
-<p style="color:var(--ink2);margin-top:14px">{{ c.include }}</p>
+<p style="color:var(--ink2);margin-top:14px">{{ c.include | lines | safe }}</p>
 </div>
 {%- if c.property_label or c.property_body %}
 <div>
@@ -74,7 +74,7 @@ permalink: /contact/
 <div class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px">
 <h2 class="d2">{{ c.helper_heading }}</h2>
-<p style="color:var(--ink2);max-width:40ch">{{ c.helper_body }}</p>
+<p style="color:var(--ink2);max-width:40ch">{{ c.helper_body | lines | safe }}</p>
 </div>
 {%- if c.helper_button %}
 <a href="{{ c.helper_link or '/services/' }}" class="btn b-ghost">{{ c.helper_button }}</a>

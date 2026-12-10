@@ -3,7 +3,7 @@
 <section class="wrap" style="{% if not ruled %}padding-top:80px;{% endif %}padding-bottom:104px">
 <div class="rv" style="display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;{% if ruled %}border-top:1px solid var(--rule);padding-top:72px{% endif %}">
 <h2 class="d1" style="max-width:{{ maxch or 20 }}ch">{{ cta.heading }}</h2>
-<p class="lead" style="color:var(--ink2);max-width:44ch">{{ cta.body }}</p>
+<p class="lead" style="color:var(--ink2);max-width:44ch">{{ cta.body | lines | safe }}</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;padding-top:4px">
 <a class="btn b-ink btn-lg" href="/contact/">{{ cta.button or "Inquire" }}</a>
 {%- set secText = cta.secondary_text or secondary.text %}

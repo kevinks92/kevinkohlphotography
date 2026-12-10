@@ -6,13 +6,13 @@
 <div style="grid-column:1 / span 14;display:flex;flex-direction:column;gap:26px">
 {%- if k.label %}<p class="label" style="color:var(--ochre-light)">{{ k.label }}</p>{% endif %}
 {%- if inDialog %}<h2 class="d1" id="skin-gate-title" style="color:var(--paper);font-weight:300;letter-spacing:.02em">{{ k.heading or "skin" }}</h2>{% else %}<h1 class="d0" style="color:var(--paper);font-weight:300;letter-spacing:.02em">{{ k.heading or "skin" }}</h1>{% endif %}
-{%- if k.intro %}<p class="lead" style="color:rgba(255,255,255,.92);max-width:40ch">{{ k.intro }}</p>{% endif %}
-{%- if k.note %}<p style="color:rgba(255,255,255,.85);max-width:40ch">{{ k.note }}</p>{% endif %}
+{%- if k.intro %}<p class="lead" style="color:rgba(255,255,255,.92);max-width:40ch">{{ k.intro | lines | safe }}</p>{% endif %}
+{%- if k.note %}<p style="color:rgba(255,255,255,.85);max-width:40ch">{{ k.note | lines | safe }}</p>{% endif %}
 <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:6px">
 {%- if k.series_href %}<a class="btn b-ochre" href="{{ k.series_href }}">{{ k.series_button or "View the series" }}</a>{% endif %}
 {%- if inDialog %}<button class="btn b-ghost" type="button" data-gate-close>{{ k.back_button or "Back to portfolio" }}</button>{% else %}<a class="btn b-ghost" href="/portfolio/#projects">{{ k.back_button or "Back to portfolio" }}</a>{% endif %}
 </div>
-{%- if k.consent %}<p class="small" style="color:rgba(255,255,255,.8);max-width:46ch">{{ k.consent }}</p>{% endif %}
+{%- if k.consent %}<p class="small" style="color:rgba(255,255,255,.8);max-width:46ch">{{ k.consent | lines | safe }}</p>{% endif %}
 </div>
 <div style="grid-column:17 / span 8;display:flex;flex-direction:column;gap:22px;border-top:1px solid rgba(255,255,255,.22);padding-top:20px">
 <p class="label" style="color:var(--ochre-light)">{{ k.terms_label or "Commissioning a session" }}</p>

@@ -24,7 +24,7 @@ section: home
 <div class="rv" style="grid-column:{{ [1, 14][loop.index0] }} / span 11;display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--rule);padding-top:26px">
 <p class="label" style="color:var(--{{ 'persimmon' if loop.first else 'clay' }})">{{ r.label }}</p>
 <h3 class="d3">{{ r.heading }}</h3>
-<p class="small" style="color:var(--ink2)">{{ r.blurb }}</p>
+<p class="small" style="color:var(--ink2)">{{ r.blurb | lines | safe }}</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
 {%- for b in r.buttons %}
 <a class="btn b-{{ b.style or 'ghost' }}" href="{{ b.href }}">{{ b.text }}</a>
@@ -49,7 +49,7 @@ section: home
 {%- for q in cms.homeQuotes %}
 <blockquote class="rv" style="grid-column:{{ [1, 9, 17][loop.index0] }} / span 7;margin:0;display:flex;flex-direction:column;gap:18px">
 <span aria-hidden="true" style="display:block;width:38px;height:1.5px;background:var(--ochre-light)"></span>
-<p class="disp" style="font-size:21px;line-height:1.5;font-weight:400;color:var(--paper)">{{ q.quote }}</p>
+<p class="disp" style="font-size:21px;line-height:1.5;font-weight:400;color:var(--paper)">{{ q.quote | lines | safe }}</p>
 <p class="micro" style="color:rgba(255,255,255,.72)">{{ q.name }}{% if q.role %} · {{ q.role }}{% endif %}</p>
 </blockquote>
 {%- endfor %}
