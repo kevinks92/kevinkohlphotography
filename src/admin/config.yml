@@ -501,15 +501,19 @@ collections:
           - { label: "Form heading", name: form_heading, widget: string }
           - { label: "Form text", name: form_body, widget: text }
           - { label: "Name field label", name: name_label, widget: string, required: false, default: "Your name" }
+          - { label: "Name field example", name: name_placeholder, widget: string, required: false, hint: "Grey example text inside the box. Empty = none." }
           - { label: "Email field label", name: email_label, widget: string, required: false, default: "Email",
               hint: "The note after it is set just below." }
           - { label: "Email field note", name: email_note, widget: string, required: false, default: "(not published)" }
+          - { label: "Email field example", name: email_placeholder, widget: string, required: false, hint: "Grey example text inside the box. Empty = none." }
           - { label: "Role field label", name: role_label, widget: string, required: false, default: "Role or city",
               hint: "The note after it is set just below." }
           - { label: "Role field note", name: role_note, widget: string, required: false, default: "(optional)" }
           - { label: "Role field example", name: role_placeholder, widget: string, required: false,
               hint: "Grey example text inside the box, e.g. 'e.g. Architect, Culver City'." }
           - { label: "'What we shot' label", name: session_label, widget: string, required: false, default: "What we shot" }
+          - { label: "'What we shot' drop-down prompt", name: session_placeholder, widget: string, required: false,
+              hint: "Grey text shown in the drop-down before a choice is made, e.g. 'Choose one'. Empty = the first option is pre-selected." }
           - label: "'What we shot' options"
             name: session_options
             widget: list
@@ -517,7 +521,7 @@ collections:
             field: { label: Option, name: option, widget: string }
             hint: "The choices in the drop-down, in order. Leave empty to use the Contact page's enquiry subjects."
           - { label: "Testimonial field label", name: quote_label, widget: string, required: false, default: "Your words" }
-          - { label: "Testimonial field example", name: quote_placeholder, widget: string, required: false }
+          - { label: "Testimonial field example", name: quote_placeholder, widget: string, required: false, hint: "Grey example text inside the box. Empty = none." }
           - { label: "Permission checkbox wording", name: consent, widget: string }
           - { label: "Button text", name: button, widget: string, default: "Send" }
           - { label: "Message after sending", name: success, widget: string }
@@ -590,14 +594,18 @@ collections:
             hint: "Every label, example and message in the inquiry form, including the 'What are we shooting' heading."
             fields:
               - { label: "Name field", name: name_label, widget: string, required: false, default: "Name" }
+              - { label: "Name field example", name: name_placeholder, widget: string, required: false, hint: "Grey example text inside the box. Empty = none." }
               - { label: "Email field", name: email_label, widget: string, required: false, default: "Email" }
+              - { label: "Email field example", name: email_placeholder, widget: string, required: false, hint: "Grey example text inside the box. Empty = none." }
               - { label: "'What are we shooting' heading", name: type_label, widget: string, required: false, default: "What are we shooting" }
+              - { label: "'What are we shooting' drop-down prompt", name: type_placeholder, widget: string, required: false,
+                  hint: "Grey text shown in the drop-down before a choice is made, e.g. 'Choose one'. Empty = the first subject is pre-selected." }
               - { label: "Date field", name: date_label, widget: string, required: false, default: "Date, if you have one" }
               - { label: "Place field", name: place_label, widget: string, required: false, default: "Where" }
               - { label: "Place field example", name: place_placeholder, widget: string, required: false, default: "City, address, or not settled yet",
-                  hint: "Grey example text inside the box." }
+                  hint: "Grey example text inside the box. Empty = none." }
               - { label: "Message field", name: note_label, widget: string, required: false, default: "Anything else" }
-              - { label: "Message field example", name: note_placeholder, widget: string, required: false, default: "How many people, where the pictures will be used." }
+              - { label: "Message field example", name: note_placeholder, widget: string, required: false, default: "How many people, where the pictures will be used.", hint: "Grey example text inside the box. Empty = none." }
               - { label: "Send button", name: button, widget: string, required: false, default: "Send inquiry" }
               - { label: "While sending", name: sending, widget: string, required: false, default: "Sending…" }
               - { label: "If sending fails", name: error, widget: string, required: false, default: "That didn't send. Please try again, or email me directly." }
