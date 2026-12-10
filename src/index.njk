@@ -8,14 +8,11 @@ section: home
 <h1 class="label" style="color:var(--ink2)">{{ cms.settings.eyebrow }}</h1>
 </section>
 
-<section class="wrap" style="padding-bottom:96px">
-{%- set images = cms.homeGallery %}{% set rows = cms.homeRows %}{% set eagerCount = 2 %}
-{% include ("partials/justified.njk" if rows else "partials/gallery.njk") %}
-<div style="display:flex;justify-content:center;margin-top:48px">
-<a class="btn b-ghost" href="/portfolio/">See the full portfolio</a>
-</div>
-</section>
+{#- An include containing asyncEach renders nothing inside {% if %}, so
+    hidden sections swap in an empty partial instead. -#}
+{% include ("partials/home-gallery.njk" if h.show_gallery != false else "partials/empty.njk") %}
 
+{%- if h.show_routes != false %}
 <section style="background:var(--sand)">
 <div class="wrap" style="padding-top:80px;padding-bottom:88px">
 <div class="g24" style="gap:40px 24px">
@@ -34,7 +31,9 @@ section: home
 </div>
 </div>
 </section>
+{%- endif %}
 
+{%- if h.show_quotes != false %}
 <section class="on-dark" style="background:var(--moss);color:var(--paper)">
 <div class="wrap" style="padding-top:92px;padding-bottom:96px">
 <div style="display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;margin-bottom:56px">
@@ -69,7 +68,8 @@ section: home
 {%- endif %}
 </div>
 </section>
+{%- endif %}
 
 
 {%- set cta = h.cta %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = true %}{% set maxch = 17 %}{% set showContact = true %}
-{% include "partials/cta.njk" %}
+{% if h.show_cta != false %}{% include "partials/cta.njk" %}{% endif %}

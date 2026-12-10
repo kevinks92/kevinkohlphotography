@@ -111,12 +111,14 @@ collections:
         label: "Home"
         file: "content/home.yml"
         fields:
+          - { label: "Show the photo gallery", name: show_gallery, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Home photos"
             name: home_photos
             widget: photo_arranger
             required: false
             hint: "Pick any photos you've already uploaded with '+ Add photos'. Click, Shift-click or tick photos to select a group, then drag it or use the buttons to move it. They appear on the home page in this order, laid out automatically at their true shape."
 
+          - { label: "Show the quotes band", name: show_quotes, widget: boolean, default: true, required: false, hint: "Off hides the green quotes band (with the clients/publications/credentials row); its content is kept." }
           - { label: "Quotes label", name: quotes_label, widget: string, default: "In their words" }
           - { label: "Quotes heading", name: quotes_heading, widget: string }
           - label: "Featured testimonials"
@@ -151,6 +153,7 @@ collections:
           - { label: "Show credentials", name: show_credentials, widget: boolean, default: false, required: false, hint: "Off hides this list on the home page; what you've written below is kept." }
           - { label: "Credentials", name: credentials, widget: list, required: false, field: { label: Credential, name: name, widget: string } }
 
+          - { label: "Show booking routes", name: show_routes, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Booking routes"
             name: routes
             widget: list
@@ -168,6 +171,7 @@ collections:
                   - { label: "Link", name: href, widget: string }
                   - { label: "Style", name: style, widget: select, options: [ink, ghost], default: ghost }
 
+          - { label: "Show closing call to action", name: show_cta, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Closing call to action"
             name: cta
             widget: object
@@ -192,6 +196,7 @@ collections:
             widget: list
             summary: "{{fields.title}} — {{fields.from_price}}"
             fields:
+              - { label: "Show on the site", name: show, widget: boolean, default: true, required: false, hint: "Off hides this booking category; its content is kept." }
               - { label: "Anchor", name: id, widget: string, hint: "Short web name, e.g. portraits. Used in links to this section." }
               - { label: "Label", name: label, widget: string, hint: "e.g. Direct · 01" }
               - { label: "Title", name: title, widget: string }
@@ -277,6 +282,7 @@ collections:
                   - { label: "Description", name: description, widget: string, required: false }
                   - { label: "Price", name: price, widget: string, required: false, hint: "e.g. $150, or 'from $150'. Empty hides the price." }
 
+          - { label: "Show How booking works", name: show_how, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "How-it-works label", name: how_label, widget: string }
           - { label: "How-it-works heading", name: how_heading, widget: string }
           - label: "How booking works"
@@ -287,6 +293,7 @@ collections:
               - { label: "Title", name: title, widget: string }
               - { label: "Body", name: body, widget: text }
 
+          - { label: "Show the prints section", name: show_prints, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Prints section"
             name: prints
             widget: object
@@ -298,6 +305,7 @@ collections:
               - { label: "Button text", name: button, widget: string, default: "Ask about prints" }
               - { label: "Photograph", name: image, widget: object, fields: *image_fields }
 
+          - { label: "Show closing call to action", name: show_cta, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Closing call to action"
             name: cta
             widget: object
@@ -319,6 +327,7 @@ collections:
           - { label: "Projects band heading", name: projects_heading, widget: string }
           - { label: "Projects band intro", name: projects_intro, widget: text,
               hint: "The short paragraph at the top right of the green Projects band. Each project row is edited under Projects." }
+          - { label: "Show closing call to action", name: show_cta, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - label: "Closing call to action"
             name: cta
             widget: object
@@ -341,6 +350,7 @@ collections:
     sortable_fields: [order, title]
     fields:
       - { label: "Title", name: title, widget: string }
+      - { label: "Show on the site", name: show, widget: boolean, default: true, required: false, hint: "Off hides this section from the Portfolio page and its own gallery page; its photos and text are kept." }
       - { label: "Short title", name: short_title, widget: string, required: false,
           hint: "For the jump buttons at the top of the Portfolio page." }
       - { label: "Order", name: order, widget: number, value_type: int, default: 10,
@@ -400,11 +410,13 @@ collections:
         label: "Testimonials page text"
         file: "content/testimonials-page.yml"
         fields:
+          - { label: "Show approved testimonials", name: show_list, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Label", name: label, widget: string, default: "Testimonials" }
           - { label: "Heading", name: heading, widget: string }
           - { label: "Intro", name: intro, widget: text }
           - { label: "Link to the form", name: intro_link, widget: string, required: false, hint: "Shown after the intro; jumps to the form." }
           - { label: "Shown when none are approved yet", name: empty, widget: string }
+          - { label: "Show the testimonial form", name: show_form, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Form label", name: form_label, widget: string }
           - { label: "Form heading", name: form_heading, widget: string }
           - { label: "Form text", name: form_body, widget: text }
@@ -482,6 +494,7 @@ collections:
             field: { label: Step, name: step, widget: string }
           - { label: "Useful to include", name: include, widget: text }
           - { label: "Message after sending", name: success, widget: string }
+          - { label: "Show the bottom helper band", name: show_helper, widget: boolean, default: true, required: false, hint: "Off hides this section on the site; its content is kept." }
           - { label: "Helper heading", name: helper_heading, widget: string }
           - { label: "Helper body", name: helper_body, widget: text }
 

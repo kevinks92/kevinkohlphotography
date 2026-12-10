@@ -82,4 +82,4 @@ permalink: /portfolio/
 {%- endif %}
 
 {%- set cta = pf.cta %}{% set secondary = {text: "Services", href: "/services/"} %}{% set ruled = false %}{% set maxch = 20 %}
-{% include "partials/cta.njk" %}
+{% if pf.show_cta != false %}{% include "partials/cta.njk" %}{% endif %}

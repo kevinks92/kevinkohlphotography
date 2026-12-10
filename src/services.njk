@@ -66,6 +66,7 @@ permalink: /services/
 {%- endif %}
 </section>
 
+{%- if sv.show_how != false %}
 <section class="on-dark" style="background:var(--moss);color:var(--paper)">
 <div class="wrap" style="padding-top:92px;padding-bottom:96px">
 <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:52px;align-items:center;text-align:center">
@@ -86,8 +87,10 @@ permalink: /services/
 </div>
 </div>
 </section>
+{%- endif %}
 
 {%- set pr = sv.prints %}
+{%- if sv.show_prints != false %}
 <section class="wrap" style="padding-top:80px;padding-bottom:88px">
 <div class="g24" style="gap:40px 24px;align-items:center">
 <div class="rv" style="grid-column:1 / span 11;display:flex;flex-direction:column;gap:16px">
@@ -100,6 +103,7 @@ permalink: /services/
 <div style="grid-column:14 / span 11">{% plate pr.image, { cls: "rv", span: 11 } %}</div>
 </div>
 </section>
+{%- endif %}
 
 {%- set cta = sv.cta %}{% set secondary = {text: "See the work", href: "/portfolio/"} %}{% set ruled = true %}{% set maxch = 20 %}
-{% include "partials/cta.njk" %}
+{% if sv.show_cta != false %}{% include "partials/cta.njk" %}{% endif %}

@@ -1,6 +1,7 @@
 title: Events
 short_title: Events
 order: 3
+show: true
 note: Concerts, gatherings, galas, and everything inbetween.
 images:
   - src: ''

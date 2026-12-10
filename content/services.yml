@@ -2,7 +2,8 @@ label: Services
 heading: Current offerings
 intro: Tell me what you need, and I'll send you a quote within one business day.
 categories:
-  - id: portraits
+  - show: true
+    id: portraits
     label: BOOK WITH ME
     title: Portraits
     blurb: Headshots, branding sittings and fine-art portraiture. Studio or location, natural or strobe light. One hour to a full day.
@@ -18,7 +19,8 @@ categories:
       ar: 4/5
       pos: 50% 50%
     buttons: []
-  - id: couples-maternity-family
+  - show: true
+    id: couples-maternity-family
     label: BOOK WITH ME
     title: Couples, Maternity & Family
     blurb: Engagements, anniversaries, elopements, maternity, families. One hour to half a day, usually on-location; studio optional.
@@ -34,7 +36,8 @@ categories:
       ar: 4/5
       pos: 50% 50%
     buttons: []
-  - id: events
+  - show: true
+    id: events
     label: BOOK WITH ME
     title: Events
     blurb: Parties, concerts, product launches, galas and conferences, among others. Two hours to a full day.
@@ -50,7 +53,8 @@ categories:
       ar: 4/5
       pos: 50% 50%
     buttons: []
-  - id: property-architecture
+  - show: true
+    id: property-architecture
     label: Represented
     title: Property & Architecture
     blurb: Interior and exterior, twilight, drone and matterport. This work is represented by **Lacey Wood Photography**, which handles scheduling, processing, and billing. My photography, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
@@ -127,3 +131,6 @@ prints:
 cta:
   heading: Don't see what you need?
   body: Reach out for a custom quote. Let me know the type of photography you're looking for, your budget, and preferred dates. We'll create something together.
+show_how: true
+show_prints: true
+show_cta: true

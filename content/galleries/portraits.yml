@@ -1,6 +1,7 @@
 title: Portraits
 short_title: Portraits
 order: 1
+show: true
 note: Headshots, branding sittings and fine-art portraiture.
 images:
   - src: /images/uploads/portraits/portrait-01.jpg

@@ -18,3 +18,4 @@ include: Number of people for a session. Where the pictures will run, if it is a
 success: Thank you — your inquiry has been sent. I'll be in touch soon.
 helper_heading: Not sure which booking you need?
 helper_body: Describe the job in a few sentences, and I will guide you.
+show_helper: true

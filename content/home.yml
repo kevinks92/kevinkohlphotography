@@ -129,3 +129,7 @@ cta:
 show_clients: false
 show_publications: false
 show_credentials: false
+show_gallery: true
+show_quotes: true
+show_routes: true
+show_cta: true

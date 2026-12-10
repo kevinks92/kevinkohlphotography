@@ -15,10 +15,11 @@ description: "What clients say about being photographed by Kevin Kohl."
 <p class="label" style="color:var(--ink2)">{{ tp.label }}</p>
 <h1 class="d0">{{ tp.heading }}</h1>
 </div>
-<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if tp.intro_link %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>
+<p class="lead" style="grid-column:16 / span 9;color:var(--ink2)">{{ tp.intro }}{% if tp.intro_link and tp.show_form != false %} <a href="#share">{{ tp.intro_link }}</a>{% endif %}</p>
 </div>
 </section>
 
+{%- if tp.show_list != false %}
 <section class="wrap" style="padding-bottom:96px">
 {%- if cms.testimonials.length %}
 <div class="g24" style="gap:56px 24px;border-top:1.5px solid var(--ink);padding-top:48px">
@@ -34,7 +35,9 @@ description: "What clients say about being photographed by Kevin Kohl."
 <p class="lead" style="color:var(--ink2);border-top:1.5px solid var(--ink);padding-top:40px">{{ tp.empty }}</p>
 {%- endif %}
 </section>
+{%- endif %}
 
+{%- if tp.show_form != false %}
 <section id="share" style="background:var(--sand)">
 <div class="wrap" style="padding-top:80px;padding-bottom:88px">
 <div class="g24" style="gap:48px 24px;align-items:start">
@@ -64,3 +67,4 @@ description: "What clients say about being photographed by Kevin Kohl."
 </div>
 </div>
 </section>
+{%- endif %}

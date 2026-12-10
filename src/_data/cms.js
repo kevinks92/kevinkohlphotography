@@ -231,7 +231,8 @@ module.exports = async function () {
   // The whole list, with its own widths, lives on /portfolio/<slug>/.
   const PREVIEW_COUNT = 9;
   const galleries = [];
-  for (const g of rawGalleries) {
+  // A section switched off in /admin (Show on the site) is left out entirely.
+  for (const g of rawGalleries.filter((x) => x.show !== false)) {
     g.images = await mirrorFolder(g, metaByName);
     const all = g.images;
     const known = Object.fromEntries(all.map((i) => [path.basename(i.src), i]));
@@ -260,7 +261,12 @@ module.exports = async function () {
     home,
     homeQuotes: picked.length ? picked : home.quotes || [],
     testimonials,
-    services: one("services"),
+    services: (() => {
+      const sv = one("services");
+      // Booking categories switched off in /admin are left out.
+      if (Array.isArray(sv.categories)) sv.categories = sv.categories.filter((c) => c && c.show !== false);
+      return sv;
+    })(),
     about: one("about"),
     portfolio: one("portfolio"),
     testimonialsPage: one("testimonials-page"),
