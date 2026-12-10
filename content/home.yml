@@ -228,7 +228,7 @@ routes:
         style: ghost
   - label: Represented
     heading: Property & Architecture
-    blurb: All of my property work is represented by <b>Lacey Wood Photography</b>, who handles scheduling, processing, and billing. My photography, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
+    blurb: All of my property work is represented by Lacey Wood Photography, who handles scheduling, processing, and billing. My photography, with a team behind me to ensure next-day delivery. Reach out and ask to book with Kevin.
     buttons:
       - text: Book through Lacey Wood Photography
         href: http://laceywoodphoto.com
